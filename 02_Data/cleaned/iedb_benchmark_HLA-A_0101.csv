@@ -1,0 +1,26 @@
+peptide,allele,n_refs,pmids,methods
+FSEEQLNRY,HLA-A*01:01,6,26783342;31844290;32357974;33592498;33858848;35318648,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+TTEVHPELY,HLA-A*01:01,6,26783342;30315122;32357974;33592498;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+YLDDPDLKY,HLA-A*01:01,6,25880248;31844290;32357974;32502341;35318648;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+DLDSRVLYY,HLA-A*01:01,6,26375851;28228285;30315122;31844290;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+LSEPSSLQY,HLA-A*01:01,6,26783342;28228285;30315122;32357974;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+DTEFPNFKY,HLA-A*01:01,6,26375851;26768311;26783342;28228285;33592498;35580925,cellular MHC/mass spectrometry;secreted MHC/mass spectrometry
+PTDPKVVVY,HLA-A*01:01,6,26375851;27841757;32502341;33858848;35318648;35580925,cellular MHC/mass spectrometry;secreted MHC/mass spectrometry
+ATDLTREVY,HLA-A*01:01,6,25880248;26375851;26783342;27841757;33858848;35580925,cellular MHC/mass spectrometry;secreted MHC/mass spectrometry
+LIDVGTGYY,HLA-A*01:01,6,30315122;31844290;32502341;33592498;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry
+ATDFDVLSY,HLA-A*01:01,5,26783342;27841757;28228285;31844290;33858848,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+VSDYLRQSY,HLA-A*01:01,5,26375851;26768311;32357974;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+YVDPQFLTY,HLA-A*01:01,5,25880248;30315122;31844290;32357974;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+YTELEAIMY,HLA-A*01:01,5,30315122;31844290;32502341;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+MLDHQPPQY,HLA-A*01:01,5,25880248;26783342;32357974;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+FSDVNMQEY,HLA-A*01:01,5,27841757;30315122;32357974;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+TSDVDLDKY,HLA-A*01:01,5,26783342;32357974;33858848;35318648;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+VSDSKQFTY,HLA-A*01:01,5,25880248;26783342;32357974;32502341;33858848,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+QLDTHMELY,HLA-A*01:01,5,32357974;32502341;33592498;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+HSDQQVFEY,HLA-A*01:01,5,32357974;33592498;33858848;35318648;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+STDLQDYTY,HLA-A*01:01,5,30315122;32357974;33592498;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+YLETVAAYY,HLA-A*01:01,5,26783342;32357974;32502341;33858848;35580925,cellular MHC/mass spectrometry;mass spectrometry;secreted MHC/mass spectrometry
+VTEIDQDKY,HLA-A*01:01,5,26768311;30315122;33592498;33858848;35580925,cellular MHC/mass spectrometry;secreted MHC/mass spectrometry
+IADMGHLKY,HLA-A*01:01,5,25880248;32357974;32502341;33592498;33858848,cellular MHC/mass spectrometry;mass spectrometry
+LLDEHHISY,HLA-A*01:01,5,26375851;30315122;31844290;32502341;35580925,cellular MHC/mass spectrometry;mass spectrometry
+FLEQVHQLY,HLA-A*01:01,5,25880248;30315122;33858848;35318648;35580925,cellular MHC/mass spectrometry;secreted MHC/mass spectrometry
