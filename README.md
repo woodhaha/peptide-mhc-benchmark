@@ -8,7 +8,7 @@
 
 Systematic benchmarking of six deep-learning architectures (with multi-seed estimates) for HLA-A\*02:01 peptide-MHC-I binding prediction, external validation against 42 IEDB epitopes (after re-verification excluded seven mis-annotated peptides), and a data-integrity re-analysis that corrected two benchmark artifacts.
 
-**Manuscript**: submitted to *PLOS Computational Biology* (manuscript ID `PCOMPBIOL-D-26-02715`). Data and code archived at Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23615309.svg)](https://doi.org/10.5281/zenodo.23615309)
+**Manuscript**: submitted to *PLOS Computational Biology* (manuscript ID `PCOMPBIOL-D-26-02715`). Data and code archived at Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23615308.svg)](https://doi.org/10.5281/zenodo.23615308)
 
 ---
 
