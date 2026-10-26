@@ -31,10 +31,10 @@ desktop.ini
 # Legacy path junctions (backwards compatibility)
 data/
 
-# State directories
-.claude/state/
-.claude/sessions/
+# State directories + withdrawn artifacts
+.claude/
 .omc/
+docking/
 md results/
 05_Submission/supplementary/
 .venv_mhcflurry/
