@@ -40,7 +40,7 @@ fpr1, tpr1, _ = roc_curve(true, deep); a1 = auc(fpr1, tpr1)
 ax.plot(fpr1, tpr1, color=BLUE, lw=1.5, label=f"Deep FFN (AUC {a1:.3f})")
 # MHCflurry
 fpr2, tpr2, _ = roc_curve(true, -aff); a2 = auc(fpr2, tpr2)
-ax.plot(fpr2, tpr2, color=ORANGE, lw=1.5, label=f"MHCflurry 2.3 (AUC {a2:.3f})")
+ax.plot(fpr2, tpr2, color=ORANGE, lw=1.5, label=f"MHCflurry 2.x (AUC {a2:.3f})")
 # diagonal
 ax.plot([0, 1], [0, 1], color=GREY, ls="--", lw=0.8)
 # NetMHCpan annotation (not re-run)
