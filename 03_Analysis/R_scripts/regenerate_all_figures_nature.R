@@ -85,7 +85,7 @@ p1a <- ggplot(mhcflurry, aes(x = Accuracy, y = Model, fill = Model)) +
   theme_minimal(base_size = 13) +
   theme(plot.title = element_text(face = "bold"),
         panel.grid.major.y = element_blank())
-save_both(p1a, "Figure1_model_comparison", w = 10, h = 5)
+save_both(p1a, "Figure1_model_comparison", w = 7.2, h = 4.5)
 
 # Panel B: Per-class F1 for Deep FFN
 deep_f1 <- mhcflurry %>% filter(Model == "Deep FFN") %>%
@@ -132,7 +132,7 @@ p2 <- ggplot(label_df, aes(x = Accuracy, y = Label_Source, fill = Label_Source))
   theme_minimal(base_size = 13) +
   theme(plot.title = element_text(face = "bold"),
         panel.grid.major.y = element_blank())
-save_both(p2, "Figure2_label_comparison", w = 8, h = 4.5)
+save_both(p2, "Figure2_label_comparison", w = 7.2, h = 4.5)
 
 # ============================================================
 # FIGURE 3: IEDB Benchmark
@@ -276,7 +276,7 @@ p4 <- scan %>%
   coord_flip() +
   theme_minimal(base_size = 13) +
   theme(plot.title = element_text(face = "bold"), legend.position = "bottom")
-save_both(p4, "Figure4_protein_scan", w = 10, h = 6)
+save_both(p4, "Figure4_protein_scan", w = 7.2, h = 5)
 
 # ============================================================
 # FIGURE 5: Mutation Analysis
@@ -311,7 +311,7 @@ p5 <- ggplot(delta, aes(x = reorder(label, delta_score), y = delta_score, fill =
   theme(plot.title = element_text(face = "bold", size = 15),
         panel.grid.major.y = element_blank(),
         legend.position = "bottom")
-save_both(p5, "Figure5_mutation_delta", w = 12, h = 5.5)
+save_both(p5, "Figure5_mutation_delta", w = 7.2, h = 4.5)
 
 # Paired WT vs mutant
 paired <- delta %>%
@@ -337,7 +337,7 @@ p5_paired <- ggplot(paired, aes(x = type, y = score, group = label)) +
   theme(plot.title = element_text(face = "bold", size = 15),
         strip.text = element_text(size = 8.5, face = "bold"),
         legend.position = "bottom")
-save_both(p5_paired, "Figure5_mutation_paired", w = 14, h = 7)
+save_both(p5_paired, "Figure5_mutation_paired", w = 7.2, h = 5)
 
 # ============================================================
 # FIGURE 6: Feature Representations
@@ -487,7 +487,7 @@ p7 <- ggplot(esm_data, aes(x = Accuracy, y = Encoding, fill = Type)) +
   theme(plot.title = element_text(face = "bold"),
         panel.grid.major.y = element_blank(),
         legend.position = "bottom")
-save_both(p7, "Figure7_esm2_comparison", w = 11, h = 5)
+save_both(p7, "Figure7_esm2_comparison", w = 7.2, h = 4.5)
 
 # ============================================================
 # SUPPLEMENTARY FIGURES
@@ -508,7 +508,7 @@ p_s1 <- ggplot(cv_data, aes(x = factor(Fold), y = Accuracy, color = Source, grou
        x = "CV Fold", y = "Accuracy (%)", color = "Label Source") +
   ylim(87, 93) + theme_minimal(base_size = 13) +
   theme(plot.title = element_text(face = "bold"), legend.position = "bottom")
-save_both(p_s1, "FigureS1_per_class_f1", w = 8, h = 5)
+save_both(p_s1, "FigureS1_per_class_f1", w = 7.2, h = 5)
 
 # S2: Per-class F1 across all models
 all_f1 <- mhcflurry %>%
@@ -525,7 +525,7 @@ p_s2 <- ggplot(all_f1, aes(x = F1, y = Model, fill = Class)) +
        x = "F1 Score", y = NULL, fill = "Class") +
   theme_minimal(base_size = 13) +
   theme(plot.title = element_text(face = "bold"), legend.position = "bottom")
-save_both(p_s2, "FigureS2_cv_folds", w = 9, h = 5)
+save_both(p_s2, "FigureS2_cv_folds", w = 7.2, h = 5)
 
 # S3: Protein scan per-class for top 5 proteins
 top5_proteins <- scan %>%
@@ -539,7 +539,7 @@ p_s3 <- ggplot(top5_proteins, aes(x = protein, y = n, fill = bind_class)) +
        x = NULL, y = "Number of 9-mers", fill = "Class") +
   coord_flip() + theme_minimal(base_size = 13) +
   theme(plot.title = element_text(face = "bold"), legend.position = "bottom")
-save_both(p_s3, "FigureS3_confusion_matrix", w = 8, h = 4.5)
+save_both(p_s3, "FigureS3_confusion_matrix", w = 7.2, h = 4.5)
 
 # S4: Mutation protein map
 p53_pos <- c(175, 220, 245, 248, 249, 273, 282)
@@ -567,7 +567,7 @@ p_s4 <- ggplot(map_df, aes(x = pos, y = protein, color = has_effect)) +
        x = "Amino Acid Position", y = NULL) +
   theme_minimal(base_size = 13) +
   theme(plot.title = element_text(face = "bold"), legend.position = "bottom")
-save_both(p_s4, "FigureS4_mutation_paired", w = 12, h = 3.5)
+save_both(p_s4, "FigureS4_mutation_paired", w = 7.2, h = 4.5)
 
 # S5: TCGA/IARC mutation frequency — p53 R248W and KRAS G12V
 s5_data <- tribble(
@@ -609,7 +609,7 @@ p_s5 <- ggplot(s5_data, aes(x = Frequency, y = reorder(Cancer_Type, Frequency)))
         strip.text = element_text(face = "bold", size = 14, color = "white"),
         strip.background = element_rect(fill = "#3C5488", color = NA),
         panel.spacing = unit(1.5, "lines"))
-save_both(p_s5, "FigureS5_tcga_frequency", w = 10, h = 5.5)
+save_both(p_s5, "FigureS5_tcga_frequency", w = 7.2, h = 5.5)
 
 # ============================================================
 # DONE

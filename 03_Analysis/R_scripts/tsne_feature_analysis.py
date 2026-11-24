@@ -104,7 +104,7 @@ print(f"  t-SNE done: {coords.shape}")
 # Step 4: Plot – t-SNE colored by true class
 # ══════════════════════════════════════════════════════════════
 print("Plotting Figure6B_tsne_by_class ...")
-fig, ax = plt.subplots(figsize=(8, 6))
+fig, ax = plt.subplots(figsize=(7.2, 5.4))
 for cls in range(3):
     mask = y_test == cls
     ax.scatter(coords[mask, 0], coords[mask, 1],
@@ -127,7 +127,7 @@ print("  Saved Figure6B_tsne_by_class.{png,pdf}")
 # Step 5: Plot – t-SNE colored by prediction correctness
 # ══════════════════════════════════════════════════════════════
 print("Plotting Figure6C_tsne_by_accuracy ...")
-fig, ax = plt.subplots(figsize=(8, 6))
+fig, ax = plt.subplots(figsize=(7.2, 5.4))
 colors_correct = [NATURE["green"], NATURE["red"]]
 labels_correct = ["Correct", "Incorrect"]
 for val in [1, 0]:

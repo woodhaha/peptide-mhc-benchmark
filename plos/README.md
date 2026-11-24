@@ -31,7 +31,7 @@
 - [x] Data & code availability, Author contributions (CRediT), Competing interests, Funding, Ethics statements
 - [x] Figure↔data consistency audited (Fig 1,3,4,5,7,8,9 numeric; Fig 6 t-SNE qualitative)
 - [x] Reproducibility manifest (13 files, SHA256) + pinned environment
-- [x] **Zenodo DOI: `10.5281/zenodo.23615309`**
+- [x] **Zenodo DOI: `10.5281/zenodo.23615308`**
 - [ ] Confirm GitHub repo `github.com/woodhaha/peptide-mhc-benchmark` is public
 
 ---

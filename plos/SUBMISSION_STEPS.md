@@ -43,7 +43,7 @@
 
 ## 5. Data Availability Statement（粘贴）
 
-> All code, trained models, feature matrices, prediction results, and the experimental-label benchmark (`experimental_label_scores.json`: 6,524 peptides — 3,438 binders with measured IC50 <500 nM and 3,086 non-binders with IC50 >5,000 nM) are available at https://github.com/woodhaha/peptide-mhc-benchmark and archived at Zenodo (DOI: 10.5281/zenodo.23615309). The Deep FFN is distributed as the `pmhcbenchmark` Python package, with a `pmhc-predict` command-line tool and a standalone Windows GUI (`pmhc_predict.exe`); exported weights (`pmhc_models.npz`) enable tensorflow-free inference.
+> All code, trained models, feature matrices, prediction results, and the experimental-label benchmark (`experimental_label_scores.json`: 6,524 peptides — 3,438 binders with measured IC50 <500 nM and 3,086 non-binders with IC50 >5,000 nM) are available at https://github.com/woodhaha/peptide-mhc-benchmark and archived at Zenodo (DOI: 10.5281/zenodo.23615308). The Deep FFN is distributed as the `pmhcbenchmark` Python package, with a `pmhc-predict` command-line tool and a standalone Windows GUI (`pmhc_predict.exe`); exported weights (`pmhc_models.npz`) enable tensorflow-free inference.
 
 ## 6. Suggested Reviewers（cover letter 里同款）
 
@@ -61,7 +61,7 @@
 ## 8. 提交前自检（全部 ✅）
 
 - [x] GitHub 仓库 public + 最新（7 commits 已推送）
-- [x] Zenodo DOI `10.5281/zenodo.23615309` 已生效
+- [x] Zenodo DOI `10.5281/zenodo.23615308` 已生效
 - [x] 9 图 PDF（Arial 矢量）
 - [x] 作者 ORCID 7/7
 - [x] audit 全绿（34 引用无 orphan/phantom）

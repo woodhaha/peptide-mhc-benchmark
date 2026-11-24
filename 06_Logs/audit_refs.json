@@ -1,0 +1,158 @@
+[
+{
+"n": 1,
+"ref": "Albert BA, Yang Y, Shao XM, et al. Deep neural networks predict class I major histocompatibility complex epitope presentation and transfer learn neoepitope immunogenicity. Nat Mach Intell 2023;5:861-872."
+},
+{
+"n": 2,
+"ref": "Backert L, Kohlbacher O. Immunoinformatics and epitope prediction in the age of genomic medicine. Genome Med 2015;7:119."
+},
+{
+"n": 3,
+"ref": "Bernett J, Blumenthal DB, Grimm DG, et al. Guiding questions to avoid data leakage in biological machine learning applications. Nat Methods 2024. doi:10.1038/s41592-024-02362-y."
+},
+{
+"n": 4,
+"ref": "Cheng X, Mei H, Chen P, Wu H, Liu R, Lei Y, Wang P. ESMpHLA: evolutionary scale model-based deep learning prediction of HLA class I binding peptides. HLA 2025;105:e70263."
+},
+{
+"n": 5,
+"ref": "Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ 2024;385:e078378."
+},
+{
+"n": 6,
+"ref": "Falk K, Rotzschke O, Stevanovic S, et al. Allele-specific motifs revealed by sequencing of self-peptides eluted from MHC molecules. Nature 1991;351:290-296."
+},
+{
+"n": 7,
+"ref": "Fasoulis R, Rigo MM, Antunes DA, et al. Transfer learning improves pMHC kinetic stability and immunogenicity predictions. ImmunoInformatics 2024. doi:10.1016/j.immuno.2023.100030."
+},
+{
+"n": 8,
+"ref": "Harndahl M, Rasmussen M, Roder G, et al. Peptide-MHC class I stability is a better predictor than peptide affinity of CTL immunogenicity. Eur J Immunol 2012;42:1405-1416."
+},
+{
+"n": 9,
+"ref": "Henikoff S, Henikoff JG. Amino acid substitution matrices from protein blocks. Proc Natl Acad Sci USA 1992;89:10915-10919."
+},
+{
+"n": 10,
+"ref": "Hermann L, Fiedler T, Nguyen HA, et al. Beware of data leakage from protein LLM pretraining. Proc Mach Learn Res 2024;261:106-116."
+},
+{
+"n": 11,
+"ref": "Jappe EC, Garde C, Ramarathinam SH, et al. Thermostability profiling of MHC-bound peptides: a new dimension in immunopeptidomics and aid for immunotherapy design. Nat Commun 2020. doi:10.1038/s41467-020-20166-4."
+},
+{
+"n": 12,
+"ref": "Kapoor S, Narayanan A. Leakage and the reproducibility crisis in machine-learning-based science. Patterns 2023;4:100804."
+},
+{
+"n": 13,
+"ref": "Lin Z, Akin H, Rao R, et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 2023;379:1123-1130."
+},
+{
+"n": 14,
+"ref": "Lundegaard C, Lund O, Nielsen M. State of the art and challenges in sequence based T-cell epitope prediction. Immunome Res 2011;6(Suppl 2):S3."
+},
+{
+"n": 15,
+"ref": "Malekzadeh P, Yossef R, Cafri G, et al. Antigen experienced T cells from peripheral blood recognize p53 neoantigens. Clin Cancer Res 2020. doi:10.1158/1078-0432.CCR-19-1874."
+},
+{
+"n": 16,
+"ref": "Mares SE, Espinoza Weinberger A, Ioannidis NM. Continued domain-specific pre-training of protein language models for pMHC-I binding prediction. Proc Mach Learn Res 2025;311:304-325."
+},
+{
+"n": 17,
+"ref": "Mitlehner A, Pasos-Trejo AS, Becker M, et al. Dynamic states of an MHC class I molecule during peptide exchange. Nat Commun 2026;17:9697."
+},
+{
+"n": 18,
+"ref": "Munim MH, Saiem BA, Sany A-A, Hashem T. A free knob: decoupling calibration and predictive skill in threshold-based evaluation. arXiv 2026;2609.33457."
+},
+{
+"n": 19,
+"ref": "Nielsen M, Lundegaard C, Worning P, et al. Reliable prediction of T-cell epitopes using neural networks with novel sequence representations. Protein Sci 2003;12:1007-1017."
+},
+{
+"n": 20,
+"ref": "Northcutt CG, Athalye A, Mueller J. Pervasive label errors in test sets destabilize machine learning benchmarks. Proc Conf Neural Inf Process Syst Datasets Benchmarks Track 2021."
+},
+{
+"n": 21,
+"ref": "O'Donnell TJ, Rubinsteyn A, Laserson U. MHCflurry 2.0: improved pan-allele prediction of MHC class I-presented peptides by incorporating antigen processing. Cell Syst 2020;11:42-48."
+},
+{
+"n": 22,
+"ref": "Paul S, Croft NP, Purcell AW, Tscharke DC, Sette A, Nielsen M, Peters B. Benchmarking predictions of MHC class I restricted T cell epitopes in a comprehensively studied model system. PLoS Comput Biol 2020;16:e1007757."
+},
+{
+"n": 23,
+"ref": "Peters B, Brenner SE, Wang E, Slonim D, Kann MG. Putting benchmarks in their rightful place: The heart of computational biology. PLoS Comput Biol 2018;14:e1006494."
+},
+{
+"n": 24,
+"ref": "Preibisch G, Tyrolski M, Kucharski P, et al. Resolution of recursive data corruption to transform T-cell epitope discovery. bioRxiv 2026."
+},
+{
+"n": 25,
+"ref": "Quandt J, Schlude C, Bartoschek M, et al. Long-peptide vaccination with driver gene mutations in p53 and Kras induces cancer mutation-specific effector as well as regulatory T cell responses. Oncoimmunology 2018;7:e1500671."
+},
+{
+"n": 26,
+"ref": "Rammensee HG, Friede T, Stevanovic S. MHC ligands and peptide motifs: first listing. Immunogenetics 1995;41:178-228."
+},
+{
+"n": 27,
+"ref": "Reynisson B, Alvarez B, Paul S, et al. NetMHCpan-4.1 and NetMHCIIpan-4.0: improved predictions of MHC antigen presentation by concurrent motif deconvolution and integration of MS MHC eluted ligand data. Nucleic Acids Res 2020;48:W449-W454."
+},
+{
+"n": 28,
+"ref": "Rives A, Meier J, Sercu T, et al. Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences. Proc Natl Acad Sci USA 2021;118:e2016239118."
+},
+{
+"n": 29,
+"ref": "Ruppert J, Sidney J, Celis E, et al. Prominent role of secondary anchor residues in peptide binding to HLA-A2.1 molecules. Cell 1993;74:929-937."
+},
+{
+"n": 30,
+"ref": "Sanz-Guerrero M, von der Wense K. Calibration as a first-class criterion in LLM evaluation. arXiv 2026;2609.26489."
+},
+{
+"n": 31,
+"ref": "Sasse L, Nicolaisen-Sobesky E, Dukart J, et al. Overview of leakage scenarios in supervised machine learning. J Big Data 2025;12:135."
+},
+{
+"n": 32,
+"ref": "Schuh MG, Daniluk A, Sieber SA. Auditing widely used biomolecular benchmarks reveals systematic data inconsistencies. Chem Sci 2026;17:17455-17467."
+},
+{
+"n": 33,
+"ref": "Shapiro IE, Bassani-Sternberg M. From prediction to precision: how immunopeptidomics advances neoantigen discovery. Trends Cancer 2026. doi:10.1016/j.trecan.2026.02.003."
+},
+{
+"n": 34,
+"ref": "Villanueva-Flores F, Sanchez-Villamil JI, Garcia-Atutxa I. AI-driven epitope prediction: a systematic review, comparative analysis, and practical guide for vaccine development. npj Vaccines 2025;10:207."
+},
+{
+"n": 35,
+"ref": "Vo TH, McNeela E, O'Donovan O, et al. Artificial intelligence and the evolving landscape of immunopeptidomics. Proteomics Clin Appl 2025. doi:10.1002/prca.70018."
+},
+{
+"n": 36,
+"ref": "Wang Y, Wu G, Liu X, et al. Comprehensive evaluation and explainable interpretation of peptide-HLA binding prediction tools. Genomics Proteomics Bioinformatics 2026. doi:10.1093/gpbjnl/qzag096."
+},
+{
+"n": 37,
+"ref": "Wohlwend J, Nathan A, Barzilay R, et al. Deep learning enhances the prediction of HLA class I-presented CD8+ T cell epitopes in foreign pathogens. Nat Mach Intell 2025. doi:10.1038/s42256-024-00971-y."
+},
+{
+"n": 38,
+"ref": "Xu H, Ni Y, Chai Z, Cui X, Lei X, Liu L, Shan J, Qian C. TransBindpMHCI: a transformer-based model for pan-specific MHC-I peptide binding prediction. BMC Bioinformatics 2026;27:117."
+},
+{
+"n": 39,
+"ref": "Zhao W, Sher X. Systematically benchmarking peptide-MHC binding predictors: From synthetic to naturally processed epitopes. PLoS Comput Biol 2018;14:e1006457."
+}
+]
