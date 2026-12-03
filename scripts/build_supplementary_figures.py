@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Build gpb_submission/supplementary_figures.pdf from the manuscript + current figure PDFs.
+
+Reads the Figure S1-S3 legends straight out of manuscript_plos_numbered.md, so the supplementary
+PDF cannot drift from the manuscript the way the hand-assembled copy did (it was stale by one
+figure rebuild on 2026-11-26). One figure per page, caption + 'Alt text:' under it, per GPB.
+
+Usage: python scripts/build_supplementary_figures.py
+"""
+import re, subprocess, sys, tempfile, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+MS = ROOT / "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+FIGS = ROOT / "06_Bioinformatics_Submission/figures"
+OUT = ROOT / "gpb_submission/supplementary_figures.pdf"
+
+text = MS.read_text(encoding="utf-8")
+title = re.search(r"^# (.+)$", text, re.M).group(1)
+
+# each legend block: **Figure S1.** ... [blank line] [Alt text: ...]
+blocks = re.findall(r"^\*\*(Figure S\d+\.)\*\*(.+?)(?=\n\n\*\*Figure |\n## |\Z)", text, re.S | re.M)
+assert blocks, "no Figure S legends found in the manuscript"
+assert len(blocks) == 3, f"expected 3 supplementary legends, found {[b[0] for b in blocks]}"
+
+pages = []
+for head, body in blocks:
+    sid = head.split()[1].rstrip(".")           # S1
+    alt = re.search(r"Alt text:(.+?)(?=\n\n|\Z)", body, re.S)
+    # the Alt text paragraph is part of the captured block; cut it out of the caption so it
+    # is emitted once, not twice
+    cap = " ".join(body[: alt.start()].split()) if alt else " ".join(body.split())
+    assert cap, f"empty caption for {head}"
+    img = next(iter(FIGS.glob(f"Figure{sid}_*.pdf")), None)
+    assert img, f"no PDF matching Figure{sid}_*.pdf in {FIGS}"
+    # empty alt text -> pandoc emits no "Figure N:" caption line
+    pages.append(f"![]({img.as_posix()}){{width=175mm}}\n\n"
+                 f"**{head}** {cap}\n\nAlt text: {alt.group(1).strip() if alt else 'MISSING'}\n\n\\newpage\n")
+
+md = f"# {title}\n\n## Supplementary Figures\n\n\\newpage\n\n" + "\n\n".join(pages)
+
+with tempfile.TemporaryDirectory() as td:
+    src = pathlib.Path(td) / "supp.md"
+    src.write_text(md, encoding="utf-8")
+    subprocess.run(["pandoc", str(src), "-o", str(OUT), "--pdf-engine=xelatex",
+                    "-V", "geometry:margin=1.5cm", "-V", "fontsize=10pt",
+                    "-V", "mainfont=Arial", "--resource-path", str(ROOT)], check=True)
+
+print(f"wrote {OUT} with {len(pages)} figures")

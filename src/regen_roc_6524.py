@@ -43,9 +43,9 @@ fpr2, tpr2, _ = roc_curve(true, -aff); a2 = auc(fpr2, tpr2)
 ax.plot(fpr2, tpr2, color=ORANGE, lw=1.5, label=f"MHCflurry 2.x (AUC {a2:.3f})")
 # diagonal
 ax.plot([0, 1], [0, 1], color=GREY, ls="--", lw=0.8)
-# NetMHCpan annotation (not re-run)
-ax.annotate("NetMHCpan-4.1b (not re-run):\nAUC 0.937 EL-rank / 0.960 BA-rank",
-            xy=(0.02, 0.55), fontsize=6.5, color="#666666")
+# NetMHCpan annotation (not re-run) — placed bottom-left to avoid the ROC curves
+ax.text(0.03, 0.10, "NetMHCpan-4.1b (not re-run):\nAUC 0.937 EL-rank / 0.960 BA-rank",
+        transform=ax.transAxes, fontsize=6.5, color="#666666", va="bottom", ha="left")
 ax.set_xlabel("False positive rate")
 ax.set_ylabel("True positive rate")
 ax.set_xlim(0, 1); ax.set_ylim(0, 1.02)

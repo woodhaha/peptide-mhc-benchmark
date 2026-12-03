@@ -24,8 +24,9 @@ Single manuscript: **"Benchmark Hygiene Reveals the Non-Canonical Frontier of Pe
 
 | Location | Content |
 |----------|---------|
-| `figures/` | 主稿 Fig 1–11 |
-| `data_package/figures/` | 数据包内嵌图（Fig 1–9 + S1–S6） |
+| `figures/` | **当前主稿 9 图**：Figure1–6 + FigureS1–S3（PDF/PNG/SVG，2026-11-26 合并版；EPS 提交件在 `../gpb_submission/figures/`） |
+| `data_package/figures/` | ⚠️ **已过时**：仍是 PLOS 时代"一图一面板"命名（Figure1_model_comparison … Figure9_pan_vs_perallele + S1–S5），与主稿 Figure 1–6/S1–S3 编号不对应。随稿提交前须按新编号重建 |
+| `latex_template/figures/` | ⚠️ 旧 Figure1–9 渲染目标（仅存档，勿用于提交） |
 | `../05_Submission/supplementary/figures/` | 补充图 S1–S5（已撤回，不随主稿提交） |
 
 ## Data package

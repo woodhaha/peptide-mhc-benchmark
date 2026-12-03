@@ -81,7 +81,7 @@ for a in ALLELES:
         post.append(s["post2022"]["sens@0.95"]); post_err.append(0.0)
 
 x = np.arange(len(ALLELES)); w = 0.36
-fig, axes = plt.subplots(1, 3, figsize=(183 / 25.4, 3.4))
+fig, axes = plt.subplots(1, 3, figsize=(146.6 / 25.4, 3.4), gridspec_kw={'wspace': 0.5})
 
 # Panel A: canonical
 ax = axes[0]
@@ -89,32 +89,31 @@ ax.bar(x - w / 2, [CANON[a][0] for a in ALLELES], w, color=BLUE, label="Sensitiv
 ax.bar(x + w / 2, [CANON[a][1] for a in ALLELES], w, color=GREY, label="Specificity")
 ax.axhline(0.90, color="#BBBBBB", ls="--", lw=0.7)
 ax.set_ylim(0, 1.06); ax.set_ylabel("Canonical\nsensitivity / specificity")
-ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=20, ha="right", fontsize=6.5)
+ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=45, ha="right", fontsize=6.5)
 ax.legend(bbox_to_anchor=(0.5, -0.16), loc="upper center", ncol=2, fontsize=6.5)
-ax.text(-0.18, 1.02, "a", transform=ax.transAxes, fontsize=9, fontweight="bold")
+ax.text(-0.18, 1.02, "A", transform=ax.transAxes, fontsize=9, fontweight="bold")
 
 # Panel B: non-canonical per-allele vs rebalanced pan
 ax = axes[1]
 ax.bar(x - w / 2, pa, w, yerr=pa_err, error_kw=dict(lw=0.6), color=BLUE, label="Per-allele")
-ax.bar(x + w / 2, pn, w, yerr=pn_err, error_kw=dict(lw=0.6), color=ORANGE, label="Rebalanced pan")
+ax.bar(x + w / 2, pn, w, yerr=pn_err, error_kw=dict(lw=0.6), color=ORANGE, label="Rebalanced")
 ax.axhline(0.90, color="#BBBBBB", ls="--", lw=0.7)
 ax.set_ylim(0, 1.06); ax.set_ylabel("Non-canonical sensitivity\n(@0.95)")
-ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=20, ha="right", fontsize=6.5)
+ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=45, ha="right", fontsize=6.5)
 ax.legend(bbox_to_anchor=(0.5, -0.16), loc="upper center", ncol=2, fontsize=6.5)
-ax.text(-0.18, 1.02, "b", transform=ax.transAxes, fontsize=9, fontweight="bold")
+ax.text(-0.18, 1.02, "B", transform=ax.transAxes, fontsize=9, fontweight="bold")
 
 # Panel C: temporal holdout
 ax = axes[2]
-ax.bar(x - w / 2, pre, w, yerr=pre_err, error_kw=dict(lw=0.6), color=GREY, label="Pre-2021 (in-corpus)")
-ax.bar(x + w / 2, post, w, yerr=post_err, error_kw=dict(lw=0.6), color=BLUE, label="Post-2022 (unseen)")
+ax.bar(x - w / 2, pre, w, yerr=pre_err, error_kw=dict(lw=0.6), color=GREY, label="Pre-2021")
+ax.bar(x + w / 2, post, w, yerr=post_err, error_kw=dict(lw=0.6), color=BLUE, label="Post-2022")
 ax.axhline(0.90, color="#BBBBBB", ls="--", lw=0.7)
 ax.set_ylim(0, 1.06); ax.set_ylabel("Sensitivity (@0.95)")
-ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=20, ha="right", fontsize=6.5)
+ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=45, ha="right", fontsize=6.5)
 ax.legend(bbox_to_anchor=(0.5, -0.16), loc="upper center", ncol=2, fontsize=6.5)
-ax.text(-0.18, 1.02, "c", transform=ax.transAxes, fontsize=9, fontweight="bold")
+ax.text(-0.18, 1.02, "C", transform=ax.transAxes, fontsize=9, fontweight="bold")
 
-fig.tight_layout(w_pad=1.4)
-out = "06_Bioinformatics_Submission/figures/Figure10_multi_allele"
+out = "06_Bioinformatics_Submission/figures/Figure2_multi_allele"
 fig.savefig(f"{out}.pdf", bbox_inches="tight")
 fig.savefig(f"{out}.svg", bbox_inches="tight")
 fig.savefig(f"{out}.png", dpi=300, bbox_inches="tight")

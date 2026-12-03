@@ -42,11 +42,6 @@ We appreciate your consideration and look forward to your response.
 
 Respectfully,
 
-**Xiangyang Xue, Professor**<sup>*</sup>
-Zhejiang Key Laboratory of Intelligent Cancer Biomarker Discovery and Translation
-The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, China
-E-mail: wzxxy@wmu.edu.cn · ORCID: 0000-0002-8670-2016
-
 **Zhuha Zhou, MD**<sup>*</sup>
 Department of Gastroenterology Surgery
 The First Affiliated Hospital of Wenzhou Medical University
@@ -56,4 +51,4 @@ E-mail: zhouzhuha@wmu.edu.cn · ORCID: 0009-0005-1818-4789
 On behalf of all authors: Yunshi Huang<sup>†</sup>, Weisheng Chen<sup>†</sup>, Yiqi Cai, Xiaopeng Zhuang, Zhuxian Zhou
 
 <sup>†</sup> These authors contributed equally to this work.
-<sup>*</sup> Corresponding authors
+<sup>*</sup> Corresponding author

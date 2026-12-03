@@ -54,8 +54,19 @@ ax.scatter(per, naive, s=52, facecolors="none", edgecolors=ORANGE, linewidth=1.3
 ax.scatter(per, rebal, s=52, facecolors=BLUE, edgecolors="none", alpha=0.85,
            label="Rebalanced pan (5-seed)", zorder=3)
 
+# distinct annotation offsets with dashed leader lines (spread the top-right cluster)
+ANNOT_OFFSET = {
+    "A*02:01": (28, 8),     # right
+    "A*01:01": (14, -12),   # right-down (isolated)
+    "A*03:01": (22, 24),    # up-right
+    "B*07:02": (28, -18),   # right-down
+    "B*44:03": (-24, 20),   # left-up
+}
 for i, s in enumerate(SHORT):
-    ax.annotate(s, (per[i], rebal[i]), textcoords="offset points", xytext=(6, 4), fontsize=7)
+    dx, dy = ANNOT_OFFSET[s]
+    ax.annotate(s, xy=(per[i], rebal[i]), xytext=(dx, dy), textcoords="offset points",
+                arrowprops=dict(arrowstyle="-", linestyle="--", color=GREY, lw=0.6),
+                fontsize=7, ha="left", va="center")
 
 ax.set_xlim(0.4, 1.05); ax.set_ylim(0.4, 1.05)
 ax.set_xlabel("Per-allele model\nnon-canonical sensitivity (@0.95)")

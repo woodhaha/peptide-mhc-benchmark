@@ -1,0 +1,31 @@
+# Cover Letter — Genomics, Proteomics & Bioinformatics (GPB)
+
+**Date**: 2026-11-26
+
+**To**: Editor-in-Chief, *Genomics, Proteomics & Bioinformatics*
+
+**Manuscript type**: Research article
+
+**Title**: The Non-Canonical Frontier of Peptide–MHC-I Binding: A Five-Allele Benchmark-Hygiene Audit
+
+---
+
+Dear Editor,
+
+We are pleased to submit our manuscript, *"The Non-Canonical Frontier of Peptide–MHC-I Binding: A Five-Allele Benchmark-Hygiene Audit"*, for consideration as a Research article in *Genomics, Proteomics & Bioinformatics*.
+
+Accurate prediction of peptide–MHC-I binding underpins epitope discovery for vaccine and cancer-immunotherapy design, yet most predictors are trained on computationally labelled data, so reported benchmark accuracy can reproduce a labeler's decision boundary rather than true binding. We present a controlled benchmark of six classifiers, the best generalised across five common HLA class I alleles, and audit the benchmark itself. Three findings emerge. First, the genuinely difficult frontier is non-canonical binding: per-allele models recover binders that violate canonical anchor rules (sensitivity 0.88–1.0) that a zero-parameter anchor rule misses, and this holds across all five alleles. Second, a temporal holdout separates genuine generalization from label circularity — sensitivity falls only ~10 points on epitopes published after the labeler's training cutoff, remaining far above chance. Third, two high-fidelity predictors that rank peptides almost identically (Spearman ρ = 0.96) nevertheless agree on hard labels for only 62% of peptides, a ~4-fold percentile-cutpoint offset that largely vanishes on alignment. We distil these lessons into a reusable benchmark-hygiene checklist.
+
+We believe this work fits GPB's scope directly: the journal's remit explicitly includes *algorithm, tools, software, database, and benchmarking* contributions in bioinformatics, and recent GPB issues have featured systematic benchmarking studies (e.g., of generative protein models and Bayesian colocalization methods). Our study contributes (i) a peptide-MHC-specific benchmark-hygiene checklist, shipped with an automated checker (`peptide_audit.py`) that any group can run against its own benchmark to catch the same failure modes, (ii) the first systematic five-allele quantification of the non-canonical binding frontier, and (iii) a concrete demonstration that benchmark composition — a degenerate random-label null, stale checkpoints, and a pan-model collapse reversed by rebalancing — manufactures false conclusions, a failure mode relevant well beyond immunoinformatics.
+
+All code, trained models, feature matrices, and prediction results are available at github.com/woodhaha/peptide-mhc-benchmark and archived at Zenodo (DOI: 10.5281/zenodo.23615308). The authors declare no competing interests. This research received no specific grant funding. The study used only publicly available, de-identified data (IEDB and public protein databases); no human subjects, animals, or patient-derived samples were involved.
+
+We confirm that this manuscript is original, is not under consideration elsewhere, and that all authors have approved the submission and agree to authorship.
+
+Thank you for your consideration. We look forward to your response.
+
+Sincerely,
+
+**Zhuha Zhou** (corresponding author)  
+Department of Gastroenterology Surgery, The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China  
+zhouzhuha@wmu.edu.cn · ORCID: 0009-0005-1818-4789
