@@ -1,6 +1,6 @@
 # The Non-Canonical Frontier of Peptide–MHC-I Binding: A Five-Allele Benchmark-Hygiene Audit
 
-**Authors**: Xiaopeng Zhuang<sup>2</sup>, Yunshi Huang<sup>1</sup>, Weisheng Chen<sup>2</sup>, Yiqi Cai<sup>2</sup>, Zhuxian Zhou<sup>3</sup>, Zhuha Zhou<sup>2,*</sup>
+**Authors**: Xiaopeng Zhuang<sup>2</sup>, Yunshi Huang<sup>1</sup>, Weisheng Chen<sup>2</sup>, Yiqi Cai<sup>2</sup>, Zhuxian Zhou<sup>3,*</sup>, Zhuha Zhou<sup>2,*</sup>
 
 **Word count**: ~4,400 (main text) | **Tables**: 8 (+ S1) | **Figures**: 6 (+ S1–S4)
 
@@ -12,7 +12,7 @@
 <sup>1</sup> Department of General Surgery, The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, China  
 <sup>2</sup> Department of Gastroenterology Surgery, The First Affiliated Hospital of Wenzhou Medical University, Nanbaixiang Street, Ouhai District, 325000 Wenzhou, Zhejiang, China  
 <sup>3</sup> Center for Bionanoengineering, College of Chemical and Biological Engineering, Zhejiang University, Hangzhou 310027, China  
-<sup>*</sup> Corresponding author: Zhuha Zhou, zhouzhuha@wmu.edu.cn, ORCID: 0009-0005-1818-4789
+<sup>*</sup> Corresponding authors: Zhuxian Zhou, zhouzx@zju.edu.cn, ORCID: 0000-0002-7104-9915; Zhuha Zhou, zhouzhuha@wmu.edu.cn, ORCID: 0009-0005-1818-4789
 
 **ORCIDs**: Yunshi Huang 0009-0009-8852-1479; Weisheng Chen 0000-0002-5367-9446; Yiqi Cai 0000-0002-4014-6544; Xiaopeng Zhuang 0009-0003-4289-0734; Zhuxian Zhou 0000-0002-7104-9915; Zhuha Zhou 0009-0005-1818-4789.  
 
