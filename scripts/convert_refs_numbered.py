@@ -15,7 +15,7 @@ REFS = [
     ("Cheng", 2025, None), ("Collins", 2024, None), ("Falk", 1991, None),
     ("Fasoulis", 2024, None), ("Harndahl", 2012, None), ("Henikoff", 1992, "Henikoff"),
     ("Hermann", 2024, None), ("Jappe", 2020, None), ("Kapoor", 2023, "Narayanan"),
-    ("Lin", 2023, None), ("Lundegaard", 2011, None), ("Malekzadeh", 2020, None),
+    ("Li", 2026, None), ("Lin", 2023, None), ("Lundegaard", 2011, None), ("Malekzadeh", 2020, None),
     ("Mares", 2025, None), ("Mitlehner", 2026, None), ("Munim", 2026, None), ("Nielsen", 2003, None), ("Northcutt", 2021, None), ("O'Donnell", 2020, None),
     ("Paul", 2020, None), ("Peters", 2018, None), ("Preibisch", 2026, None), ("Quandt", 2018, None), ("Rammensee", 1995, None),
     ("Reynisson", 2020, None), ("Rives", 2021, None), ("Ruppert", 1993, None),
@@ -69,7 +69,7 @@ body2 = re.sub(r"\(([^()]*)\)", repl, body)
 ref_entries = [l for l in refs_block.strip().split("\n") if l.strip() and l.strip() != "## References"]
 # ref_entries[0] is empty (leading newline) — filter empties already done
 ref_entries = [l for l in ref_entries if l.strip()]
-assert len(ref_entries) == 39, f"expected 39 refs, got {len(ref_entries)}"
+assert len(ref_entries) == 40, f"expected 40 refs, got {len(ref_entries)}"
 
 reordered = [ref_entries[i] for i in order]
 numbered = [f"{n}. {r}" for n, r in enumerate(reordered, 1)]
