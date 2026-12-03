@@ -1,6 +1,6 @@
 # The Non-Canonical Frontier of Peptide–MHC-I Binding: A Five-Allele Benchmark-Hygiene Audit
 
-**Authors**: Xiaopeng Zhuang (庄晓鹏)<sup>2</sup>, Yunshi Huang (黄云石)<sup>1</sup>, Weisheng Chen (陈威盛)<sup>2</sup>, Yiqi Cai (蔡一奇)<sup>2</sup>, Zhuxian Zhou (周珠贤)<sup>3,*</sup>, Zhuha Zhou (周珠哈)<sup>2,*</sup>
+**Authors**: Xiaopeng Zhuang (庄晓鹏)<sup>2</sup>, Yunshi Huang (黄云石)<sup>1</sup>, Weisheng Chen (陈威盛)<sup>2</sup>, Yiqi Cai (蔡一奇)<sup>2</sup>, Zhuxian Zhou (周珠贤)<sup>3</sup>\*, Zhuha Zhou (周珠哈)<sup>2</sup>\*
 
 **Word count**: ~4,400 (main text) | **Tables**: 8 (+ S1) | **Figures**: 6 (+ S1–S4)
 
