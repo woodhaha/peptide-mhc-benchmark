@@ -36,9 +36,10 @@
 | Graphical abstract | **鼓励**（单独文件，如 graphical_abstract.tiff）| 可选加分 |
 | 中文名 | 可选：英文名后加简体中文名，如 `Zhuha Zhou (周珠哈)` | 国产刊福利 |
 
-## 数据汇交（GPB 硬性政策）
-- 必须把数据/代码提交至 **GSA / GWH**（国家基因组科学数据中心）或国际库，投稿时给 accession。
-- 本稿已有 Zenodo DOI `10.5281/zenodo.23615308` + GitHub `github.com/woodhaha/peptide-mhc-benchmark`，须在 Data Availability 写明。
+## 数据汇交（GPB 鼓励公开，非强制）
+- GPB 官方政策为「强烈鼓励」公开数据/代码，**非强制**；唯一硬性要求是 COVID-19 相关稿须带 data availability statement。
+- **GSA（原始测序数据）/ GWH（基因组组装）只收基因组序列数据**。本文为 benchmark 研究，只用公开 IEDB 数据、不产生任何新测序数据，故 GSA/GWH 不适用。
+- 本文数据可用性已满足：Zenodo DOI `10.5281/zenodo.23615308` + GitHub `github.com/woodhaha/peptide-mhc-benchmark`（代码/模型/特征矩阵/预测），正文已有 Data and code availability 声明。
 
 ## APC
 - 全 OA（OUP），但 **GPB 由中科院/PIIJ 承担大部分 APC**（官网 news/4 原文："covering the majority of the article processing charge"）；**Editors' pick 全免**。
@@ -55,7 +56,7 @@
 - [x] ⑤ 多面板图确认 A/B/C 标注 —— 全大写，audit 从 artwork 回读验证
 - [x] ⑥ 整理补充材料（PDF + zip）—— `supplementary_figures.pdf` + `supplementary_data.zip`
 - [x] ⑦ 可选 graphical abstract —— `graphical_abstract.tiff`（与 `graphical_abstract_v5.png` 同批生成，2026-11-25 23:08）
-- [ ] ⑧ Data Availability 写明 Zenodo + GitHub + GSA/GWH accession —— Zenodo/GitHub 已在正文，**GSA/GWH 尚未汇交**
+- [x] ⑧ Data Availability 写明 Zenodo + GitHub —— 已满足（正文已列；GSA/GWH 仅收序列数据，本文不适用，无需汇交）
 - [ ] ⑨ 作者加简体中文名（可选，国产刊惯例）
 - [x] ⑩ 7 作者 ORCID 核对 —— 2026-11-26 全部经 pub.orcid.org 验证存在且姓名与作者表一致
 
