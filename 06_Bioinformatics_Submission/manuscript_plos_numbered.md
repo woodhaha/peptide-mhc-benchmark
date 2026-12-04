@@ -304,7 +304,7 @@ AI-assisted tools (Claude Code, Anthropic) were used for code development and ma
 ## References
 
 1. Falk K, Rotzschke O, Stevanovic S, et al. Allele-specific motifs revealed by sequencing of self-peptides eluted from MHC molecules. Nature 1991;351:290-296.
-2. Lundegaard C, Lund O, Nielsen M. State of the art and challenges in sequence based T-cell epitope prediction. Immunome Res 2011;6(Suppl 2):S3.
+2. Lundegaard C, Hoof I, Lund O, et al. State of the art and challenges in sequence based T-cell epitope prediction. Immunome Res 2011;6(Suppl 2):S3.
 3. Ruppert J, Sidney J, Celis E, et al. Prominent role of secondary anchor residues in peptide binding to HLA-A2.1 molecules. Cell 1993;74:929-937.
 4. Rammensee HG, Friede T, Stevanovic S. MHC ligands and peptide motifs: first listing. Immunogenetics 1995;41:178-228.
 5. Reynisson B, Alvarez B, Paul S, et al. NetMHCpan-4.1 and NetMHCIIpan-4.0: improved predictions of MHC antigen presentation by concurrent motif deconvolution and integration of MS MHC eluted ligand data. Nucleic Acids Res 2020;48:W449-W454.
@@ -312,7 +312,7 @@ AI-assisted tools (Claude Code, Anthropic) were used for code development and ma
 7. Albert BA, Yang Y, Shao XM, et al. Deep neural networks predict class I major histocompatibility complex epitope presentation and transfer learn neoepitope immunogenicity. Nat Mach Intell 2023;5:861-872.
 8. Wohlwend J, Nathan A, Barzilay R, et al. Deep learning enhances the prediction of HLA class I-presented CD8+ T cell epitopes in foreign pathogens. Nat Mach Intell 2025. doi:10.1038/s42256-024-00971-y.
 9. Rives A, Meier J, Sercu T, et al. Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences. Proc Natl Acad Sci USA 2021;118:e2016239118.
-10. Preibisch G, Tyrolski M, Kucharski P, et al. Resolution of recursive data corruption to transform T-cell epitope discovery. bioRxiv 2026.
+10. Preibisch G, Tyrolski M, Kucharski P, et al. Resolution of recursive data corruption to transform T-cell epitope discovery. openRxiv 2026.
 11. Bernett J, Blumenthal DB, Grimm DG, et al. Guiding questions to avoid data leakage in biological machine learning applications. Nat Methods 2024. doi:10.1038/s41592-024-02362-y.
 12. Wang Y, Wu G, Liu X, et al. Comprehensive evaluation and explainable interpretation of peptide-HLA binding prediction tools. Genomics Proteomics Bioinformatics 2026. doi:10.1093/gpbjnl/qzag096.
 13. Peters B, Brenner SE, Wang E, Slonim D, Kann MG. Putting benchmarks in their rightful place: The heart of computational biology. PLoS Comput Biol 2018;14:e1006494.
@@ -331,7 +331,7 @@ AI-assisted tools (Claude Code, Anthropic) were used for code development and ma
 26. Sanz-Guerrero M, von der Wense K. Calibration as a first-class criterion in LLM evaluation. arXiv 2026;2609.26489.
 27. Paul S, Croft NP, Purcell AW, Tscharke DC, Sette A, Nielsen M, Peters B. Benchmarking predictions of MHC class I restricted T cell epitopes in a comprehensively studied model system. PLoS Comput Biol 2020;16:e1007757.
 28. Zhao W, Sher X. Systematically benchmarking peptide-MHC binding predictors: From synthetic to naturally processed epitopes. PLoS Comput Biol 2018;14:e1006457.
-29. Mares SE, Espinoza Weinberger A, Ioannidis NM. Continued domain-specific pre-training of protein language models for pMHC-I binding prediction. Proc Mach Learn Res 2025;311:304-325.
+29. Mares SE, Espinoza A, Ioannidis N. Continued domain-specific pre-training of protein language models for pMHC-I binding prediction. Proc Mach Learn Res 2025;311:304-325.
 30. Vo TH, McNeela E, O'Donovan O, et al. Artificial intelligence and the evolving landscape of immunopeptidomics. Proteomics Clin Appl 2025. doi:10.1002/prca.70018.
 31. Shapiro IE, Bassani-Sternberg M. From prediction to precision: how immunopeptidomics advances neoantigen discovery. Trends Cancer 2026. doi:10.1016/j.trecan.2026.02.003.
 32. Xu H, Ni Y, Chai Z, Cui X, Lei X, Liu L, Shan J, Qian C. TransBindpMHCI: a transformer-based model for pan-specific MHC-I peptide binding prediction. BMC Bioinformatics 2026;27:117.

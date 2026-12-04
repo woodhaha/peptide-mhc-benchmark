@@ -1,12 +1,14 @@
 # Cover Letter — Genomics, Proteomics & Bioinformatics (GPB)
 
-**Date**: 2026-11-26
+**Date**: 2026-12-04
 
 **To**: Editor-in-Chief, *Genomics, Proteomics & Bioinformatics*
 
 **Manuscript type**: Research article
 
 **Title**: The Non-Canonical Frontier of Peptide–MHC-I Binding: A Five-Allele Benchmark-Hygiene Audit
+
+**Authors**: Xiaopeng Zhuang, Yunshi Huang, Weisheng Chen, Yiqi Cai, Zhuxian Zhou, Zhuha Zhou
 
 ---
 

@@ -1,12 +1,12 @@
 # Submission Package — PLOS Computational Biology
 
-Single manuscript: **"Benchmark Hygiene Reveals the Non-Canonical Frontier of Peptide-MHC-I Binding Prediction"**.
+Single manuscript: **"The Non-Canonical Frontier of Peptide–MHC-I Binding: A Five-Allele Benchmark-Hygiene Audit"**.
 
 ## Final deliverables
 
 | File | Description |
 |------|-------------|
-| `manuscript_plos_numbered.md` | PLOS 投稿主稿（权威内容源，数字引用 [1–32]） |
+| `manuscript_plos_numbered.md` | 投稿主稿（权威内容源，数字引用 [1–40]） |
 | `manuscript_plos.docx` | PLOS 投稿 DOCX |
 | `manuscript_plos.pdf` | PLOS 投稿 PDF |
 | `cover_letter_plos.md` | PLOS 投稿信 |

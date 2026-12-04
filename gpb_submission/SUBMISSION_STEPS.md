@@ -15,7 +15,7 @@
 ## 稿件类型（选一个）
 | 类型 | 限制 | 适配 |
 |------|------|------|
-| **Research article** | **< 6000 words**，原创研究 | ✅ 首选（benchmark 稿 ~3,300 词，符合）|
+| **Research article** | **< 6000 words**，原创研究 | ✅ 首选（benchmark 稿 ~4,400 词，符合）|
 | Method | 4-6 pages，新方法/软件 | 备选 |
 | Application note | 4-6 pages | 若压缩成工具稿 |
 
@@ -25,13 +25,13 @@
 |----|------|------|
 | 摘要 | **≤200 词**，无引用、无缩写 | ✅ 实测 147 词 |
 | Title page | 标题/作者+单位/通讯邮箱/**running head ≤50 字符**/2-6 关键词/基金/致谢 | ✅ running head "Non-canonical frontier of peptide-MHC-I binding" = 47 字符（≤50）|
-| 正文 | Research article <6000 词 | ~3,300 词 ✅ |
+| 正文 | Research article <6000 词 | ~4,400 词 ✅ |
 | **图片格式** | **仅 .jpeg/.jpg/.tiff/.eps**（.pdf/.bmp/.gif/.docx 一律不收）| ✅ **9 个 EPS**（6 主图 + S1–S3），见 `figures/` |
 | 多面板图 | 一图一个文件，面板标 A/B/C（左上角）| ✅ 全部大写 A/B/C/D，由 `scripts/audit_gpb_figures.py` 从 artwork 文本层回读验证（2026-11-26 修复：Figure 2/3 原为小写 a/b/c）|
 | 分辨率 | 照片/图片 ≥**350dpi**；line art ≥**600dpi**（精细线图 1200dpi）；矢量无分辨率限制 | ✅ 全矢量 EPS；内嵌栅格段（heatmap/colorbar）已由 100 ppi 提到 700 ppi 源分辨率 |
 | 图题/图注 | 写在正文，不放进图文件；**每图须附 alt text**（`Alt text:` 前缀，置于图注下方）| ✅ 9/9 图有 alt text；补充图面板说明标题已从图内移入正文图注 |
 | 表格 | 编号，置正文末尾，可编辑格式（勿作图片）| 8 表 + S1 ✅ |
-| 参考文献 | **任意可读格式**，AMA 11th 推荐（EndNote 模板 GPB3.ens）| ✅ **39 引用**，`peptide_audit.py` 校验 1..39 连续 + AMA first-cite 顺序 + 无 phantom/orphan |
+| 参考文献 | **任意可读格式**，AMA 11th 推荐（EndNote 模板 GPB3.ens）| ✅ **40 引用**，`peptide_audit.py` 校验 1..40 连续 + AMA first-cite 顺序 + 无 phantom/orphan |
 | 补充材料 | 文档 PDF、数据 .zip；须正文引用 | ✅ `supplementary_figures.pdf` + `supplementary_data.zip`；正文引用 Figure S1A/B/C、S2A/B、S3A/B |
 | Graphical abstract | **鼓励**（单独文件，如 graphical_abstract.tiff）| 可选加分 |
 | 中文名 | 可选：英文名后加简体中文名，如 `Zhuha Zhou (周珠哈)` | 国产刊福利 |
