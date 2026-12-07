@@ -59,6 +59,7 @@ def main():
         print(f"{a} | n={len(peps)} canon={c['n']} noncanon={n['n']}", flush=True)
         print(f"   canonical   : median {c['median_pct']:.2f}% | <=0.5% {c['pct_le_0.5']:.1f}% | <=2% {c['pct_le_2.0']:.1f}%", flush=True)
         print(f"   non-canonical: median {n['median_pct']:.2f}% | <=0.5% {n['pct_le_0.5']:.1f}% | <=2% {n['pct_le_2.0']:.1f}% | >5% {n['pct_gt_5.0']:.1f}%", flush=True)
+    out['_metadata'] = {'mhcflurry_version': mhcflurry.__version__}
     json.dump(out, open(outfile, 'w'), indent=1)
     print(f"DONE -> {outfile}", flush=True)
 
