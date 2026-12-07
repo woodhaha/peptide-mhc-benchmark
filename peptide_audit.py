@@ -8,7 +8,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ENGINE = Path.home() / ".claude" / "skills" / "audit" / "audit_consistency.py"
+ENGINE = Path.home() / ".claude" / "skills" / "paper-audit" / "audit_consistency.py"
 CONFIG = Path(__file__).parent / "audit_config.json"
 
 sys.exit(subprocess.call([sys.executable, str(ENGINE), str(CONFIG)]))
