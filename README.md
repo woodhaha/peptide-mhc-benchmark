@@ -8,7 +8,7 @@
 
 Systematic benchmarking of six deep-learning architectures (with multi-seed estimates) for HLA-A\*02:01 peptide-MHC-I binding prediction, external validation against 42 IEDB epitopes (after re-verification excluded seven mis-annotated peptides), and a data-integrity re-analysis that corrected two benchmark artifacts.
 
-**Manuscript**: submitted to *PLOS Computational Biology* (manuscript ID `PCOMPBIOL-D-26-02715`). Data and code archived at Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23615308.svg)](https://doi.org/10.5281/zenodo.23615308)
+**Manuscript**: in preparation for submission to *Genomics, Proteomics & Bioinformatics* (GPB). Data and code archived at Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23615308.svg)](https://doi.org/10.5281/zenodo.23615308)
 
 ---
 
@@ -133,7 +133,7 @@ When MHCflurry 2.2.1 is evaluated on the held-out test set (which it labelled), 
 | **Figure 2** | Architecture comparison + label-source controls — MHCflurry (90.6%), PSSM (82.6%), random (chance ~33%) |
 | **Figure 3** | IEDB benchmark — ROC curve (AUC 0.970), confusion matrix, per-epitope scores |
 | **Figure 4** | Protein epitope scanning — SB/WB/NB distribution across 10 proteins |
-| **Figure 5** | Cancer hotspot mutation analysis — delta scores for 7 epitope-altering mutations |
+| **Figure 5** | Cancer hotspot mutation analysis — delta scores for 8 epitope-altering events (7 mutations) |
 | **Figure 6** | t-SNE of the Deep FFN 45-dim penultimate layer, coloured by binding class |
 | **Figure 7** | ESM-2 embedding comparison — 5 encoding strategies |
 
@@ -143,8 +143,8 @@ When MHCflurry 2.2.1 is evaluated on the held-out test set (which it labelled), 
 
 ```bibtex
 @article{zhou2026benchmarking,
-  title={Benchmark Hygiene Reveals the Non-Canonical Frontier of Peptide-MHC-I Binding Prediction},
-  author={Huang, Yunshi and Chen, Weisheng and Cai, Yiqi and Zhuang, Xiaopeng and Zhou, Zhuxian and Xue, Xiangyang and Zhou, Zhuha},
+  title={The Non-Canonical Frontier of Peptide-MHC-I Binding: A Benchmark-Hygiene Audit with Five-Allele Generalization},
+  author={Zhuang, Xiaopeng and Huang, Yunshi and Chen, Weisheng and Cai, Yiqi and Zhou, Zhuxian and Zhou, Zhuha},
   journal={Submitted},
   year={2026}
 }
