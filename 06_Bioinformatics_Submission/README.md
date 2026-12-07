@@ -1,6 +1,6 @@
-# Submission Package — PLOS Computational Biology
+# Submission Package — Genomics, Proteomics & Bioinformatics (GPB)
 
-Single manuscript: **"The Non-Canonical Frontier of Peptide–MHC-I Binding: A Five-Allele Benchmark-Hygiene Audit"**.
+Single manuscript: **"The Non-Canonical Frontier of Peptide–MHC-I Binding: A Benchmark-Hygiene Audit with Five-Allele Generalization"**.
 
 ## Final deliverables
 
@@ -12,7 +12,7 @@ Single manuscript: **"The Non-Canonical Frontier of Peptide–MHC-I Binding: A F
 | `cover_letter_plos.md` | PLOS 投稿信 |
 | `manuscript_data_package.tar.gz` | 数据包（code / data / figures / models） |
 
-> 旧 Bioinformatics 目标（已弃用，仅存档）：`manuscript_bioinformatics_v2.md` / `manuscript_bioinformatics.pdf` / `cover_letter.md` / `../05_Submission/supplementary/`。
+> 内容源：`manuscript_bioinformatics_v2.md`（authoryear）→ `scripts/convert_refs_numbered.py` → `manuscript_plos_numbered.md`（numbered [1–40]）。GPB 提交件在 `../gpb_submission/`（`manuscript_gpb.docx/pdf` + `cover_letter_gpb.docx/pdf` + EPS 图）。
 
 ## LaTeX source（legacy — OUP Bioinformatics 目标，已弃用）
 

@@ -8,7 +8,7 @@
 
 Systematic benchmarking of six deep-learning architectures (with multi-seed estimates) for HLA-A\*02:01 peptide-MHC-I binding prediction, external validation against 42 IEDB epitopes (after re-verification excluded seven mis-annotated peptides), and a data-integrity re-analysis that corrected two benchmark artifacts.
 
-**Manuscript**: `06_Bioinformatics_Submission/manuscript_plos_numbered.md` (30 numbered references, ~3,000 words, 7 figures, 5 tables) — targeting *PLOS Computational Biology*
+**Manuscript**: `06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md` (authoryear source) → `manuscript_plos_numbered.md` (40 numbered references, ~5,500 words, 6 figures + S1–S4) — targeting *Genomics, Proteomics & Bioinformatics* (GPB)
 
 ---
 
@@ -57,7 +57,7 @@ Architecture has a modest effect (top four within ~2 pp; CNN modestly best). Ran
 │   ├── tables/              # Tables 1-5
 │   └── reports/             # 10 analysis reports
 ├── 05_Submission/           # Supplementary figures, tables, MD notes
-├── 06_Bioinformatics_Submission/  # Current submission — PLOS Comput Biol (manuscript, cover letter, figures, data package)
+├── 06_Bioinformatics_Submission/  # Current submission — Genomics, Proteomics & Bioinformatics (GPB)
 ├── 06_Logs/                 # Decisions + change log
 ├── docking/                 # Structural analysis (withdrawn — not in submission)
 │   ├── salt_bridge_validate.py    # K-E63 (withdrawn)
@@ -143,7 +143,7 @@ When MHCflurry 2.2.1 is evaluated on the held-out test set (which it labelled), 
 | **Figure 2** | Architecture comparison + label-source controls — MHCflurry (90.6%), PSSM (82.6%), random (chance ~33%) |
 | **Figure 3** | IEDB benchmark — ROC curve (AUC 0.970), confusion matrix, per-epitope scores |
 | **Figure 4** | Protein epitope scanning — SB/WB/NB distribution across 10 proteins |
-| **Figure 5** | Cancer hotspot mutation analysis — delta scores for 7 epitope-altering mutations |
+| **Figure 5** | Cancer hotspot mutation analysis — delta scores for 8 epitope-altering events (7 mutations) |
 | **Figure 6** | t-SNE of the Deep FFN 45-dim penultimate layer, coloured by binding class |
 | **Figure 7** | ESM-2 embedding comparison — 5 encoding strategies |
 
@@ -153,7 +153,7 @@ When MHCflurry 2.2.1 is evaluated on the held-out test set (which it labelled), 
 
 ```bibtex
 @article{zhou2026benchmarking,
-  title={Benchmark Hygiene Reveals the Non-Canonical Frontier of Peptide-MHC-I Binding Prediction},
+  title={The Non-Canonical Frontier of Peptide-MHC-I Binding: A Benchmark-Hygiene Audit with Five-Allele Generalization},
   author={Zhuang, Xiaopeng and Huang, Yunshi and Chen, Weisheng and Cai, Yiqi and Zhou, Zhuxian and Zhou, Zhuha},
   journal={Submitted},
   year={2026}
