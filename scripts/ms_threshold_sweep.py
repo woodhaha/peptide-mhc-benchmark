@@ -1,4 +1,4 @@
-import sys, csv, numpy as np
+import sys, csv, json, numpy as np
 sys.path.insert(0, '.')
 from pmhcbenchmark.numpy_model import load_numpy_models
 
@@ -24,6 +24,7 @@ def main():
     models = load_numpy_models("pmhc_models.npz")
     TH = [0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90, 0.95]
     print("allele | n | canon@0.5 | noncanon@" + " ".join(f"{t:.2f}" for t in TH), flush=True)
+    results = {}
     for a in sorted(models.keys()):
         try:
             path = f"02_Data/cleaned/ms_eluted_{fname(a)}.csv"
@@ -34,10 +35,18 @@ def main():
             c = scores[canon_flag]; nc = scores[~canon_flag]
             canon05 = float((c >= 0.5).mean() * 100)
             ncs = [float((nc >= t).mean() * 100) for t in TH]
+            results[a] = {
+                'n': len(peps),
+                'n_canonical': int(canon_flag.sum()),
+                'n_noncanonical': int((~canon_flag).sum()),
+                'canon@0.5': canon05,
+                'noncanon@threshold': {f"{t:.2f}": ncs[i] for i, t in enumerate(TH)},
+            }
             print(f"{a} | {len(peps)} | {canon05:.1f} | " + " ".join(f"{x:.1f}" for x in ncs), flush=True)
         except Exception as e:
             import traceback; traceback.print_exc(); print(f"ERROR on {a}: {e}", flush=True)
-    print("DONE", flush=True)
+    json.dump(results, open('02_Data/cleaned/ms_threshold_sweep.json', 'w'), indent=1)
+    print("DONE -> 02_Data/cleaned/ms_threshold_sweep.json", flush=True)
 
 if __name__ == "__main__":
     main()
