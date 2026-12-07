@@ -2,6 +2,7 @@ import sys, csv, json
 import numpy as np
 import pandas as pd
 
+import mhcflurry
 from mhcflurry import Class1AffinityPredictor
 
 MOTIFS = {
@@ -22,7 +23,8 @@ def fname(a):
     return a.replace('*', '_').replace(':', '')
 
 def main():
-    print("loading mhcflurry 2.2.1 predictor...", flush=True)
+    outfile = sys.argv[1] if len(sys.argv) > 1 else '02_Data/cleaned/ms_mhcflurry_percentile.json'
+    print(f"loading mhcflurry {mhcflurry.__version__} predictor...", flush=True)
     p = Class1AffinityPredictor.load()
     out = {}
     for a in sorted(MOTIFS.keys()):
@@ -57,8 +59,8 @@ def main():
         print(f"{a} | n={len(peps)} canon={c['n']} noncanon={n['n']}", flush=True)
         print(f"   canonical   : median {c['median_pct']:.2f}% | <=0.5% {c['pct_le_0.5']:.1f}% | <=2% {c['pct_le_2.0']:.1f}%", flush=True)
         print(f"   non-canonical: median {n['median_pct']:.2f}% | <=0.5% {n['pct_le_0.5']:.1f}% | <=2% {n['pct_le_2.0']:.1f}% | >5% {n['pct_gt_5.0']:.1f}%", flush=True)
-    json.dump(out, open('02_Data/cleaned/ms_mhcflurry_percentile.json', 'w'), indent=1)
-    print("DONE -> 02_Data/cleaned/ms_mhcflurry_percentile.json", flush=True)
+    json.dump(out, open(outfile, 'w'), indent=1)
+    print(f"DONE -> {outfile}", flush=True)
 
 if __name__ == "__main__":
     main()
