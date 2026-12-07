@@ -151,6 +151,13 @@
       ],
       "Reveals Label Circularity": [
         "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "MHCflurry (2.4.0)": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "MHCflurry 2.4.0": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "gpb_submission/_internal/cover_letter_gpb.md"
       ]
     }
   }
