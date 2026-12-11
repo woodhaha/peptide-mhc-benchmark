@@ -82,6 +82,12 @@
       ],
       "frozen snapshots": [
         "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "120 of the 125": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "4/5 recovery": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ]
     },
     "must_not_contain": {
@@ -158,6 +164,12 @@
       "MHCflurry 2.4.0": [
         "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
         "gpb_submission/_internal/cover_letter_gpb.md"
+      ],
+      "was not performed": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "openRxiv": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ]
     }
   }

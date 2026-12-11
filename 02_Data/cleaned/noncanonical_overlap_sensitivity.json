@@ -1,0 +1,69 @@
+{
+ "HLA-A*02:01": {
+  "total_sens": 0.96,
+  "in_corpus": [
+   21,
+   21
+  ],
+  "out_of_corpus": [
+   [
+    "NLTQKLWTA",
+    0.9995,
+    true
+   ],
+   [
+    "SVSSWLPLA",
+    0.9997,
+    true
+   ],
+   [
+    "RLWSKAIFA",
+    1.0,
+    true
+   ],
+   [
+    "KLNISFPAT",
+    0.9109,
+    false
+   ]
+  ]
+ },
+ "HLA-A*01:01": {
+  "total_sens": 0.88,
+  "in_corpus": [
+   21,
+   24
+  ],
+  "out_of_corpus": [
+   [
+    "FTSDYYQLY",
+    1.0,
+    true
+   ]
+  ]
+ },
+ "HLA-A*03:01": {
+  "total_sens": 1.0,
+  "in_corpus": [
+   25,
+   25
+  ],
+  "out_of_corpus": []
+ },
+ "HLA-B*07:02": {
+  "total_sens": 0.96,
+  "in_corpus": [
+   24,
+   25
+  ],
+  "out_of_corpus": []
+ },
+ "HLA-B*44:03": {
+  "total_sens": 0.96,
+  "in_corpus": [
+   24,
+   25
+  ],
+  "out_of_corpus": []
+ }
+}

@@ -218,3 +218,23 @@
   - PLOS Comput Biol (companion): 2,400w Vancouver + DOCX + cover letter + Fig1-4 + 10.6MB package
 - REMAINING: human review of both manuscripts before submission. Nothing else pending.
 - 147 commits ahead origin, git clean.
+
+### Phase 14: PAPER-DEEPRESEARCH 三线强化 (2026-12-11)
+- 数据线：补做 Limitations 自认缺口——125 冻结非经典表位 labeler-overlap 检查
+  (scripts/noncanonical_overlap_check.py)：120/125 (96%) 在 MHCflurry 训练语料；
+  语料外 5 肽恢复 4/5 (A*02:01 3/4, A*01:01 1/1; CP95%CI 28.4-99.5%)。
+  总敏感度复现与 Table 5 完全一致。写入 Abstract/§3.4/Limitations/Data availability。
+- 文献线：NetMHCpan-4.2 已发布 (Nilsson2025 Front Immunol, Crossref 核实) →
+  4 处 SOTA 措辞降级为 independent reference + Limitations 明写 4.2 未评估，新增引用。
+  MHCflurry 2.2.1 训练 cutoff 从 downloads.yml 实证 = 2020-06 权重 (2.0-era)，
+  时间 holdout 由假设升级为 verified；§3.4 补 2.3.0 (2023 快照) 重训机制背书。
+- 论证线：Wang2026 GPB 全文+补充表 (Wayback 预印本) + Tadros2025 核查 →
+  「rarely audit」收窄为「控制重叠但未量化扭曲」；非经典量化与时间 holdout 两声称
+  判 DEFENSIBLE。新增 Tadros2025/Carri2023/Zhang2026 三条 (均字段级核实)。
+- 引用纠错：[10] openRxiv→bioRxiv (+DOI 10.64898/2026.03.30.710191)；
+  [17] free-knob 收窄为 rare-event benchmarks 域。引用 40→44，无孤儿/phantom。
+- 交付件全重建：numbered md / PLOS+GPB docx/pdf (pandoc+xelatex, margin=1in, 20pp) /
+  cover letter (日期 12-11, 补 4/5 证据+Wang 定位) / 数据包 16MB (含 overlap 分析)。
+  审计 tripwire 新增 120 of the 125 / 4/5 recovery / was-not-performed / openRxiv。
+  AUDIT PASSED。摘要 215 词。主文本 ~6,200 词。
+- REMAINING: human review; NetMHCpan-4.2 实测比较为可选后续。

@@ -1,0 +1,48 @@
+{
+ "method": "Sequence-identity match of the 125 frozen non-canonical IEDB epitopes (25 per allele, frozen 2026-11-24) against MHCflurry 2.2.0 pan-model training data (431,118 unique peptides) and combined-model training data (371,953 unique peptides) from the built-in installation; same corpus and method as iedb_overlap_check.json.",
+ "pan_unique_peptides": 431118,
+ "combined_unique_peptides": 371953,
+ "per_allele": {
+  "HLA-A*02:01": {
+   "n": 25,
+   "in_mhcflurry_training": 21,
+   "non_overlapping": [
+    "NLTQKLWTA",
+    "SVSSWLPLA",
+    "RLWSKAIFA",
+    "KLNISFPAT"
+   ]
+  },
+  "HLA-A*01:01": {
+   "n": 25,
+   "in_mhcflurry_training": 24,
+   "non_overlapping": [
+    "FTSDYYQLY"
+   ]
+  },
+  "HLA-A*03:01": {
+   "n": 25,
+   "in_mhcflurry_training": 25,
+   "non_overlapping": []
+  },
+  "HLA-B*07:02": {
+   "n": 25,
+   "in_mhcflurry_training": 25,
+   "non_overlapping": []
+  },
+  "HLA-B*44:03": {
+   "n": 25,
+   "in_mhcflurry_training": 25,
+   "non_overlapping": []
+  }
+ },
+ "total_epitopes": 125,
+ "total_in_corpus": 120,
+ "non_overlapping": [
+  "NLTQKLWTA",
+  "SVSSWLPLA",
+  "RLWSKAIFA",
+  "KLNISFPAT",
+  "FTSDYYQLY"
+ ]
+}
