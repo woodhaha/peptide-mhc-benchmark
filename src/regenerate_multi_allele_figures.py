@@ -103,10 +103,23 @@ ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=45, ha="right", fontsize=6
 ax.legend(bbox_to_anchor=(0.5, -0.16), loc="upper center", ncol=2, fontsize=6.5)
 ax.text(-0.18, 1.02, "B", transform=ax.transAxes, fontsize=9, fontweight="bold")
 
-# Panel C: temporal holdout
+# Panel C: temporal holdout (small-n post bars hatched, labelled, no interval)
 ax = axes[2]
 ax.bar(x - w / 2, pre, w, yerr=pre_err, error_kw=dict(lw=0.6), color=GREY, label="Pre-2021")
-ax.bar(x + w / 2, post, w, yerr=post_err, error_kw=dict(lw=0.6), color=BLUE, label="Post-2022")
+small_n = [tem[a]["post2022"]["n"] <= 10 for a in ALLELES]
+for i in range(len(ALLELES)):
+    if small_n[i]:
+        ax.bar(x[i] + w / 2, post[i], w, color=BLUE, hatch="///",
+               edgecolor="white", linewidth=0.0)
+        ax.text(x[i] + w / 2, post[i] + 0.03, f"n={tem[ALLELES[i]]['post2022']['n']}",
+                ha="center", va="bottom", fontsize=6, fontweight="bold")
+    else:
+        ax.bar(x[i] + w / 2, post[i], w, yerr=post_err[i], error_kw=dict(lw=0.6),
+               color=BLUE, label="Post-2022" if i == 0 else None)
+# ensure a plain Post-2022 legend entry exists even if allele 0 were small-n
+handles, labels = ax.get_legend_handles_labels()
+if "Post-2022" not in labels:
+    ax.bar([], [], color=BLUE, label="Post-2022")
 ax.axhline(0.90, color="#BBBBBB", ls="--", lw=0.7)
 ax.set_ylim(0, 1.06); ax.set_ylabel("Sensitivity (@0.95)")
 ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=45, ha="right", fontsize=6.5)

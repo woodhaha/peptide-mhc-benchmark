@@ -1,5 +1,7 @@
 # Cover Letter — Submission to *Bioinformatics* (Oxford)
 
+> ⚠️ **ARCHIVED (2026-12-11)** — OUP Bioinformatics 时代旧信（该目标已弃用）。内含数据完整性审计前的旧声称（旧标题、91.9% CNN、~0.65 plateau 等），仅作历史存档，勿用于投稿。当前投稿信见 `../gpb_submission/_internal/cover_letter_gpb.md`。
+
 **Date**: October 21, 2026
 
 **To**: The Editors

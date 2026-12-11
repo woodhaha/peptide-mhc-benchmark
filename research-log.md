@@ -254,3 +254,34 @@
 - 落地：§3.4 独立预测器 frontier 句 / Discussion offset 持续性+ρ=1.0 例证 /
   Limitations 改已测结论 / Methods 协议 / Table 1 / plateau 句更新 / cover letter /
   Data availability + 数据包（runner+analyzer+JSON）。tripwire +2。AUDIT PASSED。
+
+### Phase 14c: PAPER-AUDIT 全稿审计 (2026-12-11)
+- Step 0 机械全绿；Step 0b 44 条引用字段级核实（verify_refs_md.py + SHA-256 缓存）：
+  抓出 1 处真错——[8] MUNIS 第三作者 Barzilay→Shalon N（Barzilay 实为第 9 作者）；
+  其余 4 条非 OK 为解析器局限（arXiv 连字符/小品词、NeurIPS/PMLR 无 Crossref），
+  均对原始来源人工核实并写回缓存。Falk1991 系 Crossref 元数据自身拼错（Stevanovié）。
+- Fresh agent 复核抓出 3 处图-注不符（stale-word grep 盲区）：
+  Fig1 无误差棒+91.9 旧值+Jessen 错名 → 按 Table 2/S1/4 重写 merge_figures.R
+  （5-seed±SD 误差棒、Nielsen、F1 0.962/0.873/0.900、BLOSUM62 92.1 CV、650M 92.4 CV、
+  t6 93.3(82.2 CV)）；Fig2C 补 B*44:03 hatch+n=5；Fig6B 过滤 |Δ|≥0.2 = Table 7 的 8 事件。
+- 画布闸门盲区：标签尾部字形部分裁剪（100.0%†→100、CV)→CV）闸门不报——
+  word-level 断言完整标签，xlim headroom 108→118 / 122→178 修复。图件闸门 0 FAIL。
+- 补充材料 PDF 缺 S4+旧标题 → build_supplementary_figures.py assert 改动态，重建 4 图；
+  supplementary_data.zip 重建 35 项（含 MS/overlap/4.2 全部新数据）。
+- 咨询项：词数 header ~6,200；cover letter 4.2 offset 措辞精确化（~12–14%）；
+  旧 OUP cover_letter.md 加 ARCHIVED 横幅；SUBMISSION_STEPS 标题+10 EPS 更新；
+  presubmission_inquiry 加标题更新注。PLOS letter 的 95.8% 为纠错叙事，合法保留。
+- EPS 重转（Fig1/2/6）；数据包图同步+tar 重打；全部交付件重建；tripwire +2
+  （Shalon N 必含 / Nathan A, Barzilay R 禁含）；AUDIT PASSED。
+- 经验沉淀 paper-audit SKILL.md Step 0c +6 条。第二轮 fresh 复核进行中。
+
+#### Phase 14c 续：第二轮 fresh 复核 → 回修 (2026-12-11)
+- 第二轮抓出 2 残留：①Fig1A「100.0%†」的 † 字形被裁（word-level 检查串漏了 †，
+  教训：断言串必须与 authored 标签逐字符一致含特殊符号）→ pA xlim 118→130 修复；
+  ②正文 MHCflurry AUC 0.950 vs 数据/图 0.952 → 自行复算 roc_6524_scores.csv
+  (-log affinity) = 0.9524 确认权威值，正文+Fig S3 图注统一 0.952，tripwire +2。
+- 全链路重建（numbered/docx/pdf/GPB/EPS Fig1/数据包图/tar），AUDIT PASSED + 图闸门 0 FAIL。
+- 第三轮 fresh 复核进行中。
+- 第三轮 fresh 复核：**ALL GREEN**（glyph 级 † 验证、矢量棒高±0.001、AUC 复算 0.9524、
+  44 引用首现序、tar==data_package 64 文件、陈旧扫描全清）。审计闭环。
+- 遗留人工目检项：graphical_abstract.tiff（11-25 生成，OCR 不可靠，需确认图内无旧标题）。

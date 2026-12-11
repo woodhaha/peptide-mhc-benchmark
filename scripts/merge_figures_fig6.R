@@ -42,7 +42,7 @@ pA <- scan %>%
 # ── Panel B: 突变 ──
 mut <- read_csv("02_Data/cleaned/mutation_scan_results.csv", show_col_types = FALSE)
 delta <- mut %>%
-  filter(effect != "unchanged") %>%
+  filter(effect != "unchanged", abs(delta_score) >= 0.2) %>%  # Table 7 adjudicated events
   mutate(
     mut_clean = str_replace(mutation, " -- .*", ""),
     protein   = ifelse(str_detect(mut_clean, "p53"), "p53", "KRAS"),
@@ -68,7 +68,7 @@ pB <- ggplot(delta, aes(x = reorder(label, delta_score), y = delta_score, fill =
                      breaks = c(-0.6, -0.4, -0.2, 0.0, 0.2, 0.4, 0.6)) +
   coord_flip() +
   labs(
-       subtitle = "HLA-A*02:01 | 13 score-changing windows",
+       subtitle = "HLA-A*02:01 | 8 epitope-altering events",
        x = NULL, y = "\u0394 binding score", fill = "Effect") +
   theme_minimal(base_size = 9.5) +
   theme(plot.title = element_text(face = "bold", size = 10.5),

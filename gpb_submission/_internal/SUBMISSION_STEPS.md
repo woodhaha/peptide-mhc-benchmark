@@ -2,7 +2,7 @@
 
 > 目标刊：**Genomics, Proteomics & Bioinformatics (GPB)** — 中科院北京基因组所 + 中国遗传学会主办，现由 Oxford University Press 出版。
 > 中科院 2 区 · IF 7.2 · 全 OA · 收 benchmark/algorithm/tools/software（2026-08 刚发 "Benchmarking..." 文）
-> 稿件：《The Non-Canonical Frontier of Peptide–MHC-I Binding: A Five-Allele Benchmark-Hygiene Audit》（reframed 五等位版，原 PLOS CB 稿 PCOMPBIOL-D-26-02715 被拒后改投）
+> 稿件：《The Non-Canonical Frontier of Peptide–MHC-I Binding: A Benchmark-Hygiene Audit with Five-Allele Generalization》（reframed 五等位版，原 PLOS CB 稿 PCOMPBIOL-D-26-02715 被拒后改投；标题 2026-11 统一）
 
 ---
 
@@ -26,7 +26,7 @@
 | 摘要 | **≤200 词**，无引用、无缩写 | ✅ 实测 147 词 |
 | Title page | 标题/作者+单位/通讯邮箱/**running head ≤50 字符**/2-6 关键词/基金/致谢 | ✅ running head "Non-canonical frontier of peptide-MHC-I binding" = 47 字符（≤50）|
 | 正文 | Research article <6000 词 | ~4,400 词 ✅ |
-| **图片格式** | **仅 .jpeg/.jpg/.tiff/.eps**（.pdf/.bmp/.gif/.docx 一律不收）| ✅ **9 个 EPS**（6 主图 + S1–S3），见 `figures/` |
+| **图片格式** | **仅 .jpeg/.jpg/.tiff/.eps**（.pdf/.bmp/.gif/.docx 一律不收）| ✅ **10 个 EPS**（6 主图 + S1–S4），见 `figures/` |
 | 多面板图 | 一图一个文件，面板标 A/B/C（左上角）| ✅ 全部大写 A/B/C/D，由 `scripts/audit_gpb_figures.py` 从 artwork 文本层回读验证（2026-11-26 修复：Figure 2/3 原为小写 a/b/c）|
 | 分辨率 | 照片/图片 ≥**350dpi**；line art ≥**600dpi**（精细线图 1200dpi）；矢量无分辨率限制 | ✅ 全矢量 EPS；内嵌栅格段（heatmap/colorbar）已由 100 ppi 提到 700 ppi 源分辨率 |
 | 图题/图注 | 写在正文，不放进图文件；**每图须附 alt text**（`Alt text:` 前缀，置于图注下方）| ✅ 9/9 图有 alt text；补充图面板说明标题已从图内移入正文图注 |
@@ -49,7 +49,7 @@
 ## 待办清单（投稿前）
 - [x] ① 摘要压到 ≤200 词，去缩写/引用 —— 实测 147 词
 - [x] ② 补 running head（≤50 字符）—— 47 字符
-- [x] ③ 图 PDF → EPS —— **9 个**（6 主图 + S1–S3），转换命令：
+- [x] ③ 图 PDF → EPS —— **10 个**（6 主图 + S1–S4），转换命令：
       `gs -dBATCH -dNOPAUSE -dSAFER -sDEVICE=eps2write -dEPSCrop -o <out>.eps <in>.pdf`
       （旧记录写的 "Figure1-9 + Figure10" 是 PLOS 时代编号，已随合并作废）
 - [x] ④ 每图补 alt text（置于图注下）—— 9/9，含 S1–S3

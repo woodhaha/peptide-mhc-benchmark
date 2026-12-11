@@ -1,0 +1,270 @@
+{
+ "d07ee96b9dac11ae0ef504393e13cfaf88b04eaa076b0ae208123e6d43c60425": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1038/351290a0",
+  "ref": "1. Falk K, Rotzschke O, Stevanovic S, et al. Allele-specific motifs revealed by sequencing of self-peptides eluted from "
+ },
+ "70804f6a5e3806b6fa38c29cda17e08a0c731d656f994b604bf3e66a44d0fea2": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1186/1745-7580-6-s2-s3",
+  "ref": "2. Lundegaard C, Hoof I, Lund O, et al. State of the art and challenges in sequence based T-cell epitope prediction. Imm"
+ },
+ "4b9c3a50fac0c875743ebc1070f43fdd6d8860aa888815df6fba573de43cfd0b": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1016/0092-8674(93)90472-3",
+  "ref": "3. Ruppert J, Sidney J, Celis E, et al. Prominent role of secondary anchor residues in peptide binding to HLA-A2.1 molec"
+ },
+ "0abb619b0b7c6990d197fb2c93086a89db334c3e75ff08b8629bb91af4809e7f": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1007/bf00172063",
+  "ref": "4. Rammensee HG, Friede T, Stevanovic S. MHC ligands and peptide motifs: first listing. Immunogenetics 1995;41:178-228."
+ },
+ "585d7426fa7815724040a33a3cafd0d72fcb7d6a65eb8507ac7e6b22e88710e0": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1093/nar/gkaa379",
+  "ref": "5. Reynisson B, Alvarez B, Paul S, et al. NetMHCpan-4.1 and NetMHCIIpan-4.0: improved predictions of MHC antigen present"
+ },
+ "ca5c89dc0e80d2ecaceb89c3f304f0d17443269e0a0a7c32413500562f157bf9": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1016/j.cels.2020.06.010",
+  "ref": "6. O'Donnell TJ, Rubinsteyn A, Laserson U. MHCflurry 2.0: improved pan-allele prediction of MHC class I-presented peptid"
+ },
+ "8779e5dfd82597fe3714309b4db67b1990c32901b76fbf733c05fc2a0c063117": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1038/s42256-023-00694-6",
+  "ref": "7. Albert BA, Yang Y, Shao XM, et al. Deep neural networks predict class I major histocompatibility complex epitope pres"
+ },
+ "8d5d457d719bee7c35ec04145f94d434a420b2c1c391cc84af86232716a285dc": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1038/s42256-024-00971-y",
+  "ref": "8. Wohlwend J, Nathan A, Shalon N, et al. Deep learning enhances the prediction of HLA class I-presented CD8+ T cell epi"
+ },
+ "069ec621fed3e3ac3b15ea1ae312eb418974533205e4b8127909fbcee24a7bb7": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1073/pnas.2016239118",
+  "ref": "9. Rives A, Meier J, Sercu T, et al. Biological structure and function emerge from scaling unsupervised learning to 250 "
+ },
+ "55a3e8be5b9b7b2736216751344163b7bee583a5c49909fdf0d7faf91a804629": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.64898/2026.03.30.710191",
+  "ref": "10. Preibisch G, Tyrolski M, Kucharski P, et al. Resolution of recursive data corruption to transform T-cell epitope dis"
+ },
+ "4a978f520d6164111281f56275415b9b023014eb7fc68cd345fb458a2b3af283": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.37349/ei.2023.00091",
+  "ref": "11. Carri I, Schwab E, Podaza E, et al. Beyond MHC binding: immunogenicity prediction tools to refine neoantigen selecti"
+ },
+ "283d1daa5296942fa1ce0233e3137633b510c455772d2698607d7703cf712f67": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1038/s41592-024-02362-y",
+  "ref": "12. Bernett J, Blumenthal DB, Grimm DG, et al. Guiding questions to avoid data leakage in biological machine learning ap"
+ },
+ "dcea52e4dcc6803043deae5cebf3d3d23c3d5196eab807299b180b9a259f987f": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1093/gpbjnl/qzag096",
+  "ref": "13. Wang Y, Wu G, Liu X, et al. Comprehensive evaluation and explainable interpretation of peptide-HLA binding predictio"
+ },
+ "686a6520001b9502e5ea4098bb1abc2fd9cc4d637035d4253de603ece8b0522d": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1186/s13073-025-01450-8",
+  "ref": "14. Tadros DM, Racle J, Gfeller D. Predicting MHC-I ligands across alleles and species: how far can we go? Genome Med 20"
+ },
+ "5a2954b01e5e4aabb688ba5245f8f74ab0de94762e398c2c98c502b5893f93c3": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1371/journal.pcbi.1006494",
+  "ref": "15. Peters B, Brenner SE, Wang E, Slonim D, Kann MG. Putting benchmarks in their rightful place: The heart of computatio"
+ },
+ "b0973b4c823b32b89ed4053870b641740873ae3d8b4407ea3bd61ac43f74c2a4": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1073/pnas.89.22.10915",
+  "ref": "16. Henikoff S, Henikoff JG. Amino acid substitution matrices from protein blocks. Proc Natl Acad Sci USA 1992;89:10915-"
+ },
+ "b3a1f3589b974804f4f9fe625ea7f146c2944b8bc3a9cb87628da9654b7f1066": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1126/science.ade2574",
+  "ref": "17. Lin Z, Akin H, Rao R, et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. "
+ },
+ "4f328909787c2f31640f05339f3f9fb926b9c258fcefa89650076ff14b7fcd57": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1110/ps.0239403",
+  "ref": "18. Nielsen M, Lundegaard C, Worning P, et al. Reliable prediction of T-cell epitopes using neural networks with novel s"
+ },
+ "b4b677a89e849256b24cd9e48cbd1d7b578b20452b2ddb3bf9b24a24ee1895b4": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.3389/fimmu.2025.1616113",
+  "ref": "19. Nilsson JB, Greenbaum J, Peters B, Nielsen M. NetMHCpan-4.2: improved prediction of CD8+ epitopes by use of transfer"
+ },
+ "c49690cc51bbfe66dfb97307e49d6bb8874bb5e2c4e33c2d34a64b5234d9cf43": {
+  "status": "OK",
+  "problems": [],
+  "doi": "arXiv:2609.33457",
+  "ref": "20. Munim MH, Saiem BA, Sany A-A, Hashem T. A free knob: a sensitivity audit for calibration in threshold-based evaluati",
+  "manual_verification": "arXiv 2609.33457 verified via arXiv API 2026-12-11: Munim MTH, Saiem BA, Sany A-A, Hashem T (hyphenated initials parser limitation)"
+ },
+ "e5b38974c23f30cc381a53b1b0213896e0b8667a2d0e9102e7f4b534802a6477": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1158/1078-0432.ccr-19-1874",
+  "ref": "21. Malekzadeh P, Yossef R, Cafri G, et al. Antigen experienced T cells from peripheral blood recognize p53 neoantigens."
+ },
+ "f1aa33b9745996a4e6d048a943e0be622135bcdc8e770980acfce8b7e9d0ed50": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1080/2162402x.2018.1500671",
+  "ref": "22. Quandt J, Schlude C, Bartoschek M, et al. Long-peptide vaccination with driver gene mutations in p53 and Kras induce"
+ },
+ "09838e351af5a59b45366ec64248dd59fc470418b733a08460bc0338df527e24": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1101/2024.07.23.604678",
+  "ref": "23. Hermann L, Fiedler T, Nguyen HA, et al. Beware of data leakage from protein LLM pretraining. Proc Mach Learn Res 202"
+ },
+ "d6a8669a1430ce133ab3bb93953f4f40c02d151307a41f2a26cdd4fa081d5408": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1016/j.patter.2023.100804",
+  "ref": "24. Kapoor S, Narayanan A. Leakage and the reproducibility crisis in machine-learning-based science. Patterns 2023;4:100"
+ },
+ "d2e5f10b303442648a98269bf72d10a72bbbecd0d2afe00dd9d0deb5a75ef971": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1136/bmj-2023-078378",
+  "ref": "25. Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction mode"
+ },
+ "97e96259018fb888263b4ce2b7b5172186c0e9aeca960e2667d6bfd8fe7cbba7": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1039/d6sc01799a",
+  "ref": "26. Schuh MG, Daniluk A, Sieber SA. Auditing widely used biomolecular benchmarks reveals systematic data inconsistencies"
+ },
+ "ae04ce07255a8dd5c383a7a9b21fe8e8cddd3ebba7a17952e924681fdf51d462": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1186/s40537-025-01193-8",
+  "ref": "27. Sasse L, Nicolaisen-Sobesky E, Dukart J, et al. Overview of leakage scenarios in supervised machine learning. J Big "
+ },
+ "5d9d456e26550dc78418cc264d4be638fbe0046b3bde062e5cf0a7b1bec79f84": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1515/9780691284309-008",
+  "ref": "28. Northcutt CG, Athalye A, Mueller J. Pervasive label errors in test sets destabilize machine learning benchmarks. Pro",
+  "manual_verification": "NeurIPS 2021 D&B not Crossref-indexed; verified via arXiv 2103.14749: Northcutt CG, Athalye A, Mueller J"
+ },
+ "4a29e20426e8e067dd4f64c6535e86fa7e96e7de45f87bebde12a5e02f168b04": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1016/j.xgen.2026.101214",
+  "ref": "29. Zhang Z, Wei L, Wu W, Qi H, Wang X. Cross-task interpretability through unified modeling reveals a universal shortcu"
+ },
+ "54f2d011f9469664e0b0bcd5087ca6a8304b8b4f46a281b185d296ff354556fd": {
+  "status": "OK",
+  "problems": [],
+  "doi": "arXiv:2609.26489",
+  "ref": "30. Sanz-Guerrero M, von der Wense K. Calibration as a first-class criterion in LLM evaluation. arXiv 2026;2609.26489.",
+  "manual_verification": "arXiv 2609.26489 verified via arXiv API 2026-12-11: Sanz-Guerrero M, von der Wense K (surname particle parser limitation)"
+ },
+ "a4c49bb633204a3861b0b34ea38d4b4a6f64e1f5b7708f873050c9ff81d2e4f5": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1371/journal.pcbi.1007757",
+  "ref": "31. Paul S, Croft NP, Purcell AW, Tscharke DC, Sette A, Nielsen M, Peters B. Benchmarking predictions of MHC class I res"
+ },
+ "a10d1f5db5d3163d351a677a6177ba0ec47aaec523ceb502840fcfedfb91de3e": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1371/journal.pcbi.1006457",
+  "ref": "32. Zhao W, Sher X. Systematically benchmarking peptide-MHC binding predictors: From synthetic to naturally processed ep"
+ },
+ "b8448f70f4185d3f843ee75ad1ddc350f65d2f37cb88b9508c5ee10983682755": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.7717/peerj-cs.3216/fig-8",
+  "ref": "33. Mares SE, Espinoza A, Ioannidis N. Continued domain-specific pre-training of protein language models for pMHC-I bind",
+  "manual_verification": "PMLR v311 not Crossref-indexed; verified via proceedings.mlr.press/v311/mares25a.html: PMLR 311:304-325, 2025, Mares/Espinoza/Ioannidis"
+ },
+ "71c14e43d0886ef4779795660a122fbdcefc6c17baacca9a5f36318303288f2c": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1002/prca.70018",
+  "ref": "34. Vo TH, McNeela E, O'Donovan O, et al. Artificial intelligence and the evolving landscape of immunopeptidomics. Prote"
+ },
+ "46a317c7f0b6dbef8f2d5c094eb2819344368d80aa7df8b64e59d979718a1857": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1016/j.trecan.2026.02.003",
+  "ref": "35. Shapiro IE, Bassani-Sternberg M. From prediction to precision: how immunopeptidomics advances neoantigen discovery. "
+ },
+ "d43cedd4cdb6eccaa7628f1bcfca376d6dd66b4f08bd4ab6a255b6efde5af301": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1186/s12859-026-06423-1",
+  "ref": "36. Xu H, Ni Y, Chai Z, Cui X, Lei X, Liu L, Shan J, Qian C. TransBindpMHCI: a transformer-based model for pan-specific "
+ },
+ "6e1001b6cca8a4d9f49c79c683aad41dd79d98c69d1679285eba6d33a6951bce": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1111/tan.70263",
+  "ref": "37. Cheng X, Mei H, Chen P, Wu H, Liu R, Lei Y, Wang P. ESMpHLA: evolutionary scale model-based deep learning prediction"
+ },
+ "d43a0ecdb05dcbaaea0d0eb0e26ba845ca9acf229382eb1e06d0c0263c5aa657": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1016/j.isci.2026.118134",
+  "ref": "38. Li Q, Liu S, Yao M, et al. LKMHCpan: Transformer-optimized HLA-I pseudo-sequences enhance neoantigen prediction for "
+ },
+ "bdaf8a679f7676cba1006d76ad9127dd640915516ecafcb87661294c1d2f22c4": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1038/s41541-025-01258-y",
+  "ref": "39. Villanueva-Flores F, Sanchez-Villamil JI, Garcia-Atutxa I. AI-driven epitope prediction: a systematic review, compar"
+ },
+ "06db61925514d5fad3198a58759dd15e44ddc1c757b8638d0ae520270991ee95": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1002/eji.201141774",
+  "ref": "40. Harndahl M, Rasmussen M, Roder G, et al. Peptide-MHC class I stability is a better predictor than peptide affinity o"
+ },
+ "72c256f334b4138548e6cb2629fcc3878ea2e3a2334673790eba0155fbe0e3ad": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1186/s13073-015-0245-0",
+  "ref": "41. Backert L, Kohlbacher O. Immunoinformatics and epitope prediction in the age of genomic medicine. Genome Med 2015;7:"
+ },
+ "08ee702e9eb4a5b63e76983ddeb5be2a977e2510e6bed8f2b4d6be14821fbb22": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1038/s41467-020-20166-4",
+  "ref": "42. Jappe EC, Garde C, Ramarathinam SH, et al. Thermostability profiling of MHC-bound peptides: a new dimension in immun"
+ },
+ "dc2e8d4575a2beb1a8bd5141c9960b19070bb759785be4ef47cf3916836ce5a2": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1016/j.immuno.2023.100030",
+  "ref": "43. Fasoulis R, Rigo MM, Antunes DA, et al. Transfer learning improves pMHC kinetic stability and immunogenicity predict"
+ },
+ "c05abf8c89d0566236d84459a3b7c3c1b04b39f0d6b4b26038af89a8afb4b29f": {
+  "status": "OK",
+  "problems": [],
+  "doi": "10.1038/s41467-026-77731-6",
+  "ref": "44. Mitlehner A, Pasos-Trejo AS, Becker M, et al. Dynamic states of an MHC class I molecule during peptide exchange. Nat"
+ }
+}

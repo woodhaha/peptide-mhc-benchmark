@@ -1,0 +1,54 @@
+[1] OK doi=10.1038/351290a0
+[2] OK doi=10.1186/1745-7580-6-s2-s3
+[3] OK doi=10.1016/0092-8674(93)90472-3
+[4] OK doi=10.1007/bf00172063
+[5] OK doi=10.1093/nar/gkaa379
+[6] OK doi=10.1016/j.cels.2020.06.010
+[7] OK doi=10.1038/s42256-023-00694-6
+[8] OK doi=10.1038/s42256-024-00971-y
+[9] OK doi=10.1073/pnas.2016239118
+[10] OK doi=10.64898/2026.03.30.710191
+[11] OK doi=10.37349/ei.2023.00091
+[12] OK doi=10.1038/s41592-024-02362-y
+[13] OK doi=10.1093/gpbjnl/qzag096
+[14] OK doi=10.1186/s13073-025-01450-8
+[15] OK doi=10.1371/journal.pcbi.1006494
+[16] OK doi=10.1073/pnas.89.22.10915
+[17] OK doi=10.1126/science.ade2574
+[18] OK doi=10.1110/ps.0239403
+[19] OK doi=10.3389/fimmu.2025.1616113
+[20] FAIL doi=arXiv:2609.33457 :: arXiv AUTHOR#3: ref=Sany A-A arxiv=Sany
+[21] OK doi=10.1158/1078-0432.ccr-19-1874
+[22] OK doi=10.1080/2162402x.2018.1500671
+[23] OK doi=10.1101/2024.07.23.604678
+[24] OK doi=10.1016/j.patter.2023.100804
+[25] OK doi=10.1136/bmj-2023-078378
+[26] OK doi=10.1039/d6sc01799a
+[27] OK doi=10.1186/s40537-025-01193-8
+[28] FAIL doi=10.1515/9780691284309-008 :: AUTHOR#1 Northcutt: not in Crossref list (len=0); AUTHOR#2 Athalye: not in Crossref list (len=0); AUTHOR#3 Mueller: not in Crossref list (len=0); AUTHOR count: ref=3 crossref=0; YEAR: ref=2021 crossref=2026
+[29] OK doi=10.1016/j.xgen.2026.101214
+[30] FAIL doi=arXiv:2609.26489 :: arXiv AUTHOR#2: ref=von der Wense arxiv=Wense
+[31] OK doi=10.1371/journal.pcbi.1007757
+[32] OK doi=10.1371/journal.pcbi.1006457
+[33] FAIL doi=10.7717/peerj-cs.3216/fig-8 :: TITLE mismatch: crossref='Figure 8: Demonstration of continued pre-training of LLaMA2 models in combinatio' missing_words=['figure', '8', 'demonstration', 'llama2', 'in', 'combination']; AUTHOR#1 Mares: not in Crossref list (len=0); AUTHOR#2 Espinoza: not in Crossref list (len=0); AUTHOR#3 Ioannidis: not in Crossref list (len=0); AUTHOR count: ref=3 crossref=0
+[34] OK doi=10.1002/prca.70018
+[35] OK doi=10.1016/j.trecan.2026.02.003
+[36] OK doi=10.1186/s12859-026-06423-1
+[37] OK doi=10.1111/tan.70263
+[38] OK doi=10.1016/j.isci.2026.118134
+[39] OK doi=10.1038/s41541-025-01258-y
+[40] OK doi=10.1002/eji.201141774
+[41] OK doi=10.1186/s13073-015-0245-0
+[42] OK doi=10.1038/s41467-020-20166-4
+[43] OK doi=10.1016/j.immuno.2023.100030
+[44] OK doi=10.1038/s41467-026-77731-6
+
+=== 44 refs, 4 non-OK ===
+[20] arXiv AUTHOR#3: ref=Sany A-A arxiv=Sany
+    20. Munim MH, Saiem BA, Sany A-A, Hashem T. A free knob: a sensitivity audit for calibration in threshold-based evaluation. arXiv 2026;2609.33457.
+[28] AUTHOR#1 Northcutt: not in Crossref list (len=0); AUTHOR#2 Athalye: not in Crossref list (len=0); AUTHOR#3 Mueller: not in Crossref list (len=0); AUTHOR count: ref=3 crossref=0; YEAR: ref=2021 crossref=2026
+    28. Northcutt CG, Athalye A, Mueller J. Pervasive label errors in test sets destabilize machine learning benchmarks. Proc Conf Neural Inf Process Syst
+[30] arXiv AUTHOR#2: ref=von der Wense arxiv=Wense
+    30. Sanz-Guerrero M, von der Wense K. Calibration as a first-class criterion in LLM evaluation. arXiv 2026;2609.26489.
+[33] TITLE mismatch: crossref='Figure 8: Demonstration of continued pre-training of LLaMA2 models in combinatio' missing_words=['figure', '8', 'demonstration', 'llama2', 'in', 'combination']; AUTHOR#1 Mares: not in Crossref list (len=0); AUTHOR#2 Espinoza: not in Crossref list (len=0); AUTHOR#3 Ioannidis: not in Crossref list (len=0); AUTHOR count: ref=3 crossref=0
+    33. Mares SE, Espinoza A, Ioannidis N. Continued domain-specific pre-training of protein language models for pMHC-I binding prediction. Proc Mach Lear

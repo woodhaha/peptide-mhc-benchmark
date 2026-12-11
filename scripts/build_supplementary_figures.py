@@ -20,7 +20,11 @@ title = re.search(r"^# (.+)$", text, re.M).group(1)
 # each legend block: **Figure S1.** ... [blank line] [Alt text: ...]
 blocks = re.findall(r"^\*\*(Figure S\d+\.)\*\*(.+?)(?=\n\n\*\*Figure |\n## |\Z)", text, re.S | re.M)
 assert blocks, "no Figure S legends found in the manuscript"
-assert len(blocks) == 3, f"expected 3 supplementary legends, found {[b[0] for b in blocks]}"
+n_figfiles = len(list(FIGS.glob("FigureS*_*.pdf")))
+assert len(blocks) == n_figfiles, (
+    f"supplementary legends ({len(blocks)}) != FigureS PDFs on disk ({n_figfiles}): "
+    f"{[b[0] for b in blocks]}"
+)
 
 pages = []
 for head, body in blocks:

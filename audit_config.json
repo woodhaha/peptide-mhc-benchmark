@@ -91,6 +91,12 @@
       ],
       "33.9%": [
         "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "Shalon N": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "0.952": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ]
     },
     "must_not_contain": {
@@ -175,6 +181,12 @@
         "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ],
       "remains untested": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "Nathan A, Barzilay R": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "AUC 0.950": [
         "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ]
     }

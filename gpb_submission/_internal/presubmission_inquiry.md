@@ -1,6 +1,7 @@
 # Presubmission Inquiry — GPB
 
 > 投稿前试探编辑对「benchmark-hygiene 角度」是否视为 Wang 2026 的互补。
+> 注（2026-12-11）：本草稿中的 tentative 标题已更新，现标题为 "The Non-Canonical Frontier of Peptide–MHC-I Binding: A Benchmark-Hygiene Audit with Five-Allele Generalization"。
 
 **To**: editor@big.ac.cn（GPB 编辑部；EiC 于军 Jun Yu）
 **From**: zhouzhuha@wmu.edu.cn（通讯作者 Zhuha Zhou）
