@@ -69,3 +69,6 @@ cloud_exec.py
 # DTU standalone NetMHCpan (non-redistributable academic license)
 netmhcpan_dl/
 peptide-mhc-benchmark-clean/
+
+# local venv for MHCflurry 2.2.1 labeler
+.venv-nmp221/

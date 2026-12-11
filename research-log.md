@@ -238,3 +238,19 @@
   审计 tripwire 新增 120 of the 125 / 4/5 recovery / was-not-performed / openRxiv。
   AUDIT PASSED。摘要 215 词。主文本 ~6,200 词。
 - REMAINING: human review; NetMHCpan-4.2 实测比较为可选后续。
+
+### Phase 14b: NetMHCpan-4.2 实测比较 (2026-12-11)
+- 经 alimail skill 取 DTU 邮件链接，下载 4.2f Linux (114MB)；WSL 缺 tcsh → bash wrapper；
+  Ubuntu 24.04 /tmp=tmpfs 会随 WSL 重启清空 → 全部用 ~/netmhcpan 持久目录。
+- 同协议跑 10 组×2 版本（519/42/6524/nc125×5/MS非经典 A0201 13700+A0101 3108）。
+- 锚点复现：42 表位 EL 38/42、BA 36/42；6524 AUC EL 0.937/BA 0.960 精确命中。
+- 关键发现：
+  ① MS 非经典 A*02:01 识别 4.1=34.5% → 4.2=33.9%（EL<2%）——frontier 未闭合，
+     且 4.1 的 34.5% ≈ Deep FFN 34.1% → 非经典缺口是领域-wide，非我方 labeler 特有。
+  ② A*01:01 55.0→58.4%（小幅改善）；nc125 curated 双双近天花板（EL 124 vs 123/125）。
+  ③ cutpoint offset 在 4.2 仍在（对齐阈值 ~12–14% vs MHCflurry 2%；对齐后 94.8–97.5%）。
+  ④ web vs standalone 4.1 秩 ρ=1.0 但三分类一致率 62.2% vs 55.1% —— 校准来源本身
+     移动硬标签一致率 7 个点，cutpoint 论点的新例证（稿件 62.24% 为 web 校准，已注明）。
+- 落地：§3.4 独立预测器 frontier 句 / Discussion offset 持续性+ρ=1.0 例证 /
+  Limitations 改已测结论 / Methods 协议 / Table 1 / plateau 句更新 / cover letter /
+  Data availability + 数据包（runner+analyzer+JSON）。tripwire +2。AUDIT PASSED。

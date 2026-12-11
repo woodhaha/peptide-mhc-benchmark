@@ -1,0 +1,166 @@
+{
+ "519": {
+  "nmp41": {
+   "EL_Rank": {
+    "3class_agreement_pct": 54.91,
+    "3class_n_correct": 285,
+    "binary_agreement_vs_labels_pct": 70.91,
+    "binary_agreement_vs_mhcflurry2pct_pct": 70.91,
+    "binder_call_rate_pct": 40.46,
+    "spearman_vs_mhcflurry221": 0.9074,
+    "best_aligned_agreement_pct": 96.34,
+    "best_aligned_threshold_pct": 10.25
+   },
+   "BA_Rank": {
+    "3class_agreement_pct": 55.11,
+    "3class_n_correct": 286,
+    "binary_agreement_vs_labels_pct": 70.33,
+    "binary_agreement_vs_mhcflurry2pct_pct": 70.33,
+    "binder_call_rate_pct": 39.88,
+    "spearman_vs_mhcflurry221": 0.9564,
+    "best_aligned_agreement_pct": 97.69,
+    "best_aligned_threshold_pct": 15.75
+   }
+  },
+  "nmp42": {
+   "EL_Rank": {
+    "3class_agreement_pct": 52.22,
+    "3class_n_correct": 271,
+    "binary_agreement_vs_labels_pct": 65.32,
+    "binary_agreement_vs_mhcflurry2pct_pct": 65.32,
+    "binder_call_rate_pct": 34.87,
+    "spearman_vs_mhcflurry221": 0.8766,
+    "best_aligned_agreement_pct": 94.8,
+    "best_aligned_threshold_pct": 13.75
+   },
+   "BA_Rank": {
+    "3class_agreement_pct": 57.61,
+    "3class_n_correct": 299,
+    "binary_agreement_vs_labels_pct": 71.87,
+    "binary_agreement_vs_mhcflurry2pct_pct": 71.87,
+    "binder_call_rate_pct": 41.43,
+    "spearman_vs_mhcflurry221": 0.9536,
+    "best_aligned_agreement_pct": 97.5,
+    "best_aligned_threshold_pct": 11.75
+   }
+  }
+ },
+ "42": {
+  "nmp41": {
+   "n": 42,
+   "sens_EL_lt2": "38/42",
+   "sens_BA_lt2": "36/42",
+   "missed_EL": [
+    "LLCLIFLLV",
+    "CINGVCWTV",
+    "TLGIVCPIC",
+    "ILTVILGVL"
+   ]
+  },
+  "nmp42": {
+   "n": 42,
+   "sens_EL_lt2": "36/42",
+   "sens_BA_lt2": "37/42",
+   "missed_EL": [
+    "GLCTLVAML",
+    "LLCLIFLLV",
+    "CINGVCWTV",
+    "TLGIVCPIC",
+    "ILTVILGVL",
+    "SLLMWITQC"
+   ]
+  }
+ },
+ "6524": {
+  "nmp41": {
+   "n": 6524,
+   "n_binders": 3438,
+   "AUC_EL": 0.9373,
+   "AUC_BA": 0.9597
+  },
+  "nmp42": {
+   "n": 6524,
+   "n_binders": 3438,
+   "AUC_EL": 0.9299,
+   "AUC_BA": 0.9615
+  }
+ },
+ "nc125": {
+  "HLA-A0101": {
+   "nmp41": {
+    "sens_EL_lt2": "25/25",
+    "sens_BA_lt2": "24/25"
+   },
+   "nmp42": {
+    "sens_EL_lt2": "25/25",
+    "sens_BA_lt2": "24/25"
+   }
+  },
+  "HLA-A0201": {
+   "nmp41": {
+    "sens_EL_lt2": "24/25",
+    "sens_BA_lt2": "21/25"
+   },
+   "nmp42": {
+    "sens_EL_lt2": "24/25",
+    "sens_BA_lt2": "24/25"
+   }
+  },
+  "HLA-A0301": {
+   "nmp41": {
+    "sens_EL_lt2": "25/25",
+    "sens_BA_lt2": "25/25"
+   },
+   "nmp42": {
+    "sens_EL_lt2": "25/25",
+    "sens_BA_lt2": "25/25"
+   }
+  },
+  "HLA-B0702": {
+   "nmp41": {
+    "sens_EL_lt2": "25/25",
+    "sens_BA_lt2": "24/25"
+   },
+   "nmp42": {
+    "sens_EL_lt2": "24/25",
+    "sens_BA_lt2": "24/25"
+   }
+  },
+  "HLA-B4403": {
+   "nmp41": {
+    "sens_EL_lt2": "25/25",
+    "sens_BA_lt2": "25/25"
+   },
+   "nmp42": {
+    "sens_EL_lt2": "25/25",
+    "sens_BA_lt2": "25/25"
+   }
+  }
+ },
+ "ms_noncanonical": {
+  "HLA-A0201": {
+   "nmp41": {
+    "n": 13700,
+    "pct_EL_lt2": 34.5,
+    "pct_BA_lt2": 23.3
+   },
+   "nmp42": {
+    "n": 13700,
+    "pct_EL_lt2": 33.9,
+    "pct_BA_lt2": 24.2
+   }
+  },
+  "HLA-A0101": {
+   "nmp41": {
+    "n": 3108,
+    "pct_EL_lt2": 55.0,
+    "pct_BA_lt2": 47.8
+   },
+   "nmp42": {
+    "n": 3108,
+    "pct_EL_lt2": 58.4,
+    "pct_BA_lt2": 51.5
+   }
+  }
+ }
+}

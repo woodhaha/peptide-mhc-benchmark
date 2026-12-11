@@ -88,6 +88,9 @@
       ],
       "4/5 recovery": [
         "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "33.9%": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ]
     },
     "must_not_contain": {
@@ -169,6 +172,9 @@
         "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ],
       "openRxiv": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "remains untested": [
         "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ]
     }
