@@ -1,6 +1,6 @@
 # Cover Letter — Genomics, Proteomics & Bioinformatics (GPB)
 
-**Date**: 2026-12-11
+**Date**: 2026-12-13
 
 **To**: Editor-in-Chief, *Genomics, Proteomics & Bioinformatics*
 

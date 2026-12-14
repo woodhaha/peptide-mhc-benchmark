@@ -285,3 +285,14 @@
 - 第三轮 fresh 复核：**ALL GREEN**（glyph 级 † 验证、矢量棒高±0.001、AUC 复算 0.9524、
   44 引用首现序、tar==data_package 64 文件、陈旧扫描全清）。审计闭环。
 - 遗留人工目检项：graphical_abstract.tiff（11-25 生成，OCR 不可靠，需确认图内无旧标题）。
+
+### Phase 14d: GPB 投稿前最终收尾 (2026-12-13)
+- Graphical Abstract 目检抓出旧标题（"A Five-Allele Benchmark-Hygiene Audit"）且 DPI 为 300 →
+  已无损替换顶部纯白标题条为统一标题（Arial Bold，与模型盒左右对齐），以 350 dpi LZW TIFF 保存并目检确认。
+- 字数压回 GPB 红线：摘要 215→175 词（≤200，移除未定义缩写 FFN），正文（§1–5）6,447→3,857 词
+  （含表 4,591 词，均严守 <6,000 词上限）；44 条引用全保无遗漏，全部 tripwire 通过。
+- 顺带抓出 1 处图注残留：Figure 3C 图注/alt text 仍写 green/red（图件已于 11-29 改色盲安全蓝/橙）→ 同步改为 blue/orange。
+- 同步内部文档：presubmission_inquiry.md 正文改统一标题；SUBMISSION_STEPS.md 更新字数/44 引用/6 作者中文名/Cover letter 路径；
+  cover_letter_gpb.md 日期更新至 2026-12-13；peptide_audit.py 补 `.agents/sub-modules/global/paper-audit` 回退路径。
+- 全套重建：manuscript_plos_numbered.md / manuscript_plos+gpb.{docx,pdf} / cover_letter_gpb.{docx,pdf}；
+  全稿一致性审计 + GPB 10 图闸门均 PASS（0 FAIL）。

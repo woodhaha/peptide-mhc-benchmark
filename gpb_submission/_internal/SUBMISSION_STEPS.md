@@ -15,7 +15,7 @@
 ## 稿件类型（选一个）
 | 类型 | 限制 | 适配 |
 |------|------|------|
-| **Research article** | **< 6000 words**，原创研究 | ✅ 首选（benchmark 稿 ~4,400 词，符合）|
+| **Research article** | **< 6000 words**，原创研究 | ✅ 首选（正文约 3,900 词 / 含表 4,600 词，符合）|
 | Method | 4-6 pages，新方法/软件 | 备选 |
 | Application note | 4-6 pages | 若压缩成工具稿 |
 
@@ -23,17 +23,17 @@
 
 | 项 | 要求 | 现状 |
 |----|------|------|
-| 摘要 | **≤200 词**，无引用、无缩写 | ✅ 实测 147 词 |
+| 摘要 | **≤200 词**，无引用、无缩写 | ✅ 实测 175 词（无引用、无未定义缩写）|
 | Title page | 标题/作者+单位/通讯邮箱/**running head ≤50 字符**/2-6 关键词/基金/致谢 | ✅ running head "Non-canonical frontier of peptide-MHC-I binding" = 47 字符（≤50）|
-| 正文 | Research article <6000 词 | ~4,400 词 ✅ |
+| 正文 | Research article <6000 词 | ✅ 正文约 3,900 词（含表 ~4,600 词）|
 | **图片格式** | **仅 .jpeg/.jpg/.tiff/.eps**（.pdf/.bmp/.gif/.docx 一律不收）| ✅ **10 个 EPS**（6 主图 + S1–S4），见 `figures/` |
 | 多面板图 | 一图一个文件，面板标 A/B/C（左上角）| ✅ 全部大写 A/B/C/D，由 `scripts/audit_gpb_figures.py` 从 artwork 文本层回读验证（2026-11-26 修复：Figure 2/3 原为小写 a/b/c）|
 | 分辨率 | 照片/图片 ≥**350dpi**；line art ≥**600dpi**（精细线图 1200dpi）；矢量无分辨率限制 | ✅ 全矢量 EPS；内嵌栅格段（heatmap/colorbar）已由 100 ppi 提到 700 ppi 源分辨率 |
 | 图题/图注 | 写在正文，不放进图文件；**每图须附 alt text**（`Alt text:` 前缀，置于图注下方）| ✅ 9/9 图有 alt text；补充图面板说明标题已从图内移入正文图注 |
 | 表格 | 编号，置正文末尾，可编辑格式（勿作图片）| 8 表 + S1 ✅ |
-| 参考文献 | **任意可读格式**，AMA 11th 推荐（EndNote 模板 GPB3.ens）| ✅ **40 引用**，`peptide_audit.py` 校验 1..40 连续 + AMA first-cite 顺序 + 无 phantom/orphan |
-| 补充材料 | 文档 PDF、数据 .zip；须正文引用 | ✅ `supplementary_figures.pdf` + `supplementary_data.zip`；正文引用 Figure S1A/B/C、S2A/B、S3A/B |
-| Graphical abstract | **鼓励**（单独文件，如 graphical_abstract.tiff）| 可选加分 |
+| 参考文献 | **任意可读格式**，AMA 11th 推荐（EndNote 模板 GPB3.ens）| ✅ **44 引用**，`audit_consistency.py` 校验 1..44 连续 + AMA first-cite 顺序 + 字段级 Crossref 核实 + 无 phantom/orphan |
+| 补充材料 | 文档 PDF、数据 .zip；须正文引用 | ✅ `supplementary_figures.pdf` + `supplementary_data.zip`；正文引用 Figure S1A/B/C、S2A/B、S3A/B、S4 |
+| Graphical abstract | **鼓励**（单独文件，如 graphical_abstract.tiff）| ✅ `graphical_abstract.tiff`（2026-12-13 已更新为统一标题、350 dpi LZW TIFF）|
 | 中文名 | 可选：英文名后加简体中文名，如 `Zhuha Zhou (周珠哈)` | 国产刊福利 |
 
 ## 数据汇交（GPB 鼓励公开，非强制）
@@ -47,18 +47,18 @@
 - 温医政策：GPB 属中科院系，安全（非 Frontiers/MDPI/Hindawi）。
 
 ## 待办清单（投稿前）
-- [x] ① 摘要压到 ≤200 词，去缩写/引用 —— 实测 147 词
+- [x] ① 摘要压到 ≤200 词，去缩写/引用 —— 实测 175 词
 - [x] ② 补 running head（≤50 字符）—— 47 字符
 - [x] ③ 图 PDF → EPS —— **10 个**（6 主图 + S1–S4），转换命令：
       `gs -dBATCH -dNOPAUSE -dSAFER -sDEVICE=eps2write -dEPSCrop -o <out>.eps <in>.pdf`
       （旧记录写的 "Figure1-9 + Figure10" 是 PLOS 时代编号，已随合并作废）
-- [x] ④ 每图补 alt text（置于图注下）—— 9/9，含 S1–S3
+- [x] ④ 每图补 alt text（置于图注下）—— 10/10，含 S1–S4（2026-12-13 同步修正 Fig 3C 蓝/橙图注）
 - [x] ⑤ 多面板图确认 A/B/C 标注 —— 全大写，audit 从 artwork 回读验证
 - [x] ⑥ 整理补充材料（PDF + zip）—— `supplementary_figures.pdf` + `supplementary_data.zip`
-- [x] ⑦ 可选 graphical abstract —— `graphical_abstract.tiff`（与 `graphical_abstract_v5.png` 同批生成，2026-11-25 23:08）
+- [x] ⑦ 可选 graphical abstract —— `graphical_abstract.tiff`（2026-12-13 已同步统一标题、350 dpi）
 - [x] ⑧ Data Availability 写明 Zenodo + GitHub —— 已满足（正文已列；GSA/GWH 仅收序列数据，本文不适用，无需汇交）
-- [ ] ⑨ 作者加简体中文名（可选，国产刊惯例）
-- [x] ⑩ 7 作者 ORCID 核对 —— 2026-11-26 全部经 pub.orcid.org 验证存在且姓名与作者表一致
+- [x] ⑨ 作者加简体中文名（可选，国产刊惯例）—— 6 位作者均已加简体中文名
+- [x] ⑩ 6 作者 ORCID 核对 —— 全部经 pub.orcid.org 验证存在且姓名与作者表一致
 
 ## 图件 QA（2026-11-26，paper-figure Pass 0–4）
 - 审计脚本：`../scripts/audit_gpb_figures.py --column 146.6`；结果 JSON：`../06_Logs/gpb_figure_audit.json`
@@ -114,5 +114,5 @@
     Fig 6 = 蛋白/突变扫描（`scripts/merge_figures_fig6.R`）；
     S1 = 原 S1+S3+S5；S2 = 原 S2+S4；S3 = 原 S6+S7（`scripts/merge_supplementary.py`）；S4 = MS-eluted 配体识别（`scripts/fig_ms_eluted_recognition.py`）
   - 正文只引用 Figure 1–6 与 Figure S1–S4，无残留 Figure 7–10 引用（已核）
-- Cover letter：`../06_Bioinformatics_Submission/cover_letter_plos.md`（需改投 GPB 重写）
+- Cover letter：`gpb_submission/_internal/cover_letter_gpb.md` → `gpb_submission/cover_letter_gpb.docx/pdf`（已完成 GPB 定稿）
 - ⚠️ 旧单等位版在 `../plos/`（**勿用**）
