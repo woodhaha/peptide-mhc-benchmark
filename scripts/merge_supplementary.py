@@ -66,8 +66,9 @@ def plot_s1_null(ax):
     rand_acc = [rand[rk[m]]["mean"]*100 for m in order]
     rand_sd = [rand[rk[m]]["sd"]*100 for m in order]
     real_acc = [real[m]["mean"]*100 for m in order]
+    real_sd = [real[m]["sd"]*100 for m in order]
     x = np.arange(len(order)); w = 0.36
-    ax.bar(x-w/2, real_acc, w, color=BLUE, label="Real labels")
+    ax.bar(x-w/2, real_acc, w, yerr=real_sd, capsize=2, error_kw=dict(lw=0.5), color=BLUE, label="Real labels")
     ax.bar(x+w/2, rand_acc, w, yerr=rand_sd, capsize=2, error_kw=dict(lw=0.5), color=GREY, label="Random labels")
     ax.axhline(33.3, color="#BBBBBB", ls="--", lw=0.7, label="Chance (33.3%)")
     ax.set_xticks(x); ax.set_xticklabels(labels, fontsize=7, rotation=45, ha="right")

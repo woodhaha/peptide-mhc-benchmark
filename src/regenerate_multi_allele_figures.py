@@ -36,9 +36,19 @@ LABELS = [a.replace("HLA-", "").replace("*", "") for a in ALLELES]
 pan = json.load(open("06_Logs/pan_adjudication_clean.json", encoding="utf-8"))
 tem = json.load(open("06_Logs/temporal_holdout_clean_results.json", encoding="utf-8"))
 
-# Canonical (fixed threshold 0.95 — no test-set F1 threshold tuning)
+# Canonical (fixed threshold 0.95 — no test-set F1 threshold tuning; exact Wilson 95% CIs)
 c_sens = [pan[a]["canonical"]["sens"] for a in ALLELES]
 c_spec = [pan[a]["canonical"]["spec"] for a in ALLELES]
+c_sens_err = np.array([
+    [max(0.0, pan[a]["canonical"]["sens"] - pan[a]["canonical"]["sens_ci95"][0]),
+     max(0.0, pan[a]["canonical"]["sens_ci95"][1] - pan[a]["canonical"]["sens"])]
+    for a in ALLELES
+]).T
+c_spec_err = np.array([
+    [max(0.0, pan[a]["canonical"]["spec"] - pan[a]["canonical"]["spec_ci95"][0]),
+     max(0.0, pan[a]["canonical"]["spec_ci95"][1] - pan[a]["canonical"]["spec"])]
+    for a in ALLELES
+]).T
 
 # Non-canonical: per-allele + leak-free 5-seed weighted pan (fixed threshold 0.95)
 pa, pa_err = [], []
@@ -69,8 +79,8 @@ fig, axes = plt.subplots(1, 3, figsize=(146.6 / 25.4, 3.4), gridspec_kw={'wspace
 
 # Panel A: canonical
 ax = axes[0]
-ax.bar(x - w / 2, c_sens, w, color=BLUE, label="Sensitivity")
-ax.bar(x + w / 2, c_spec, w, color=GREY, label="Specificity")
+ax.bar(x - w / 2, c_sens, w, yerr=c_sens_err, error_kw=dict(lw=0.6), color=BLUE, label="Sensitivity")
+ax.bar(x + w / 2, c_spec, w, yerr=c_spec_err, error_kw=dict(lw=0.6), color=GREY, label="Specificity")
 ax.axhline(0.90, color="#BBBBBB", ls="--", lw=0.7)
 ax.set_ylim(0, 1.06); ax.set_ylabel("Canonical (@0.95)\nsensitivity / specificity")
 ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=45, ha="right", fontsize=6.5)
