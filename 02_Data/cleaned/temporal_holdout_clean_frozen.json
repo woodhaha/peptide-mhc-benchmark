@@ -1,0 +1,7384 @@
+{
+ "meta": {
+  "source": "IEDB mhc_ligand_full_single_file.zip (exhaustive exact min publication year per allele-peptide)",
+  "created_utc": "2026-12-14T11:10:02Z",
+  "seed": 42,
+  "max_per_bin": 200,
+  "post2022_corpus_exclusion": "0% peptide overlap with MHCflurry 2.2.0 pan+combined training corpus AND exact min(IEDB reference_date) >= 2022"
+ },
+ "alleles": {
+  "HLA-A*02:01": {
+   "pre2021": [
+    "AIAYGLDKV",
+    "AITAASLPK",
+    "ALFGGSQKY",
+    "ALGDDSPAL",
+    "ALHGHCEQV",
+    "ALIHHNTHL",
+    "ALINKLDFA",
+    "ALMEEILKL",
+    "ALNGDLVVV",
+    "ALNTVVENL",
+    "ALSPVIPHI",
+    "ALWPKVPEV",
+    "ALYYNPHLL",
+    "AMLQLDPNA",
+    "AMTDRLESI",
+    "AQSESILKV",
+    "ARFEQLISR",
+    "AVIHEAPAV",
+    "AYFRELPDP",
+    "CLGSLLTMV",
+    "CLYPFSAFL",
+    "DEMRSPEGY",
+    "DLNLMDIKI",
+    "DMWEHAFYL",
+    "DPAYAIVTV",
+    "ELDPEHQRA",
+    "ELLNRVFNI",
+    "ELLSHVGQA",
+    "EMDKDDESL",
+    "FHSAVSLDP",
+    "FLDKVANGL",
+    "FLDRDLMTL",
+    "FLDSAYFRL",
+    "FLFGDRPFW",
+    "FLLDRSFQL",
+    "FLLQQLPPV",
+    "FLNEDLNQL",
+    "FLNSEIHQV",
+    "FLPAGIVAV",
+    "FLQEKLQEI",
+    "FLQIDLHTL",
+    "FLTTEAVVA",
+    "FVFETPFTL",
+    "GEGSGARLL",
+    "GLDEHSQDL",
+    "GLDSGFHSV",
+    "GLFAPVHKV",
+    "GLHAEVTGV",
+    "GLITQVDKL",
+    "GLKELSDFL",
+    "GLKKIIQRV",
+    "GLLDMNKGL",
+    "GLLRIIPYL",
+    "GLQGRVTTV",
+    "GLRTIVTTL",
+    "GLTDNIHLV",
+    "GLTDVMLHA",
+    "GQSTVNHSL",
+    "GQTSVVSFL",
+    "GRVKGRTGL",
+    "GVQGFEALL",
+    "HLLANSPKV",
+    "HLLRFLEAV",
+    "HLMALLQHV",
+    "HLQESATSV",
+    "HLQQNNYGV",
+    "HLSEMVMKL",
+    "HLWDYTFGP",
+    "HVPEHAVVL",
+    "IDMELSALR",
+    "IDQIIHDFV",
+    "IEELAATRI",
+    "ILDEMSHKL",
+    "ILFDHMVPL",
+    "ILFGKTFDA",
+    "IMDQVPFSV",
+    "IMIAILNKL",
+    "ITHDGMVYL",
+    "KIGAITFQV",
+    "KIMASENSS",
+    "KIMDQVQQA",
+    "KIWSNDLTI",
+    "KLFSDIENI",
+    "KLHSVTTKL",
+    "KLIQIEKVL",
+    "KLISSVDYL",
+    "KLLDLYESV",
+    "KLMAVGVLL",
+    "KLQTAIHRV",
+    "KLRQLQDLV",
+    "KLSDIGITV",
+    "KLSDSRIAL",
+    "KLSIFTPNV",
+    "KLTKDFSAL",
+    "KMMKDLESL",
+    "KPGVDYTIT",
+    "KQDKDAIAI",
+    "LALPDPLIA",
+    "LDRENVAVY",
+    "LDVDGIYRV",
+    "LEKVQRQIQ",
+    "LILAPTRVV",
+    "LLAQPGEAL",
+    "LLLDQVQTV",
+    "LLNKSIIRV",
+    "LLRDEIADK",
+    "LLSAGIFGA",
+    "LLSSHVRGV",
+    "LLYHIKDGV",
+    "MIWKGLIVL",
+    "MLQEQVSEY",
+    "MSSSIKTVY",
+    "NGMLIMCNA",
+    "NSFELGVWV",
+    "PLASLTPKA",
+    "PPPSVDCEE",
+    "PSLESKLIL",
+    "QDGLICGLR",
+    "QLDAYNARM",
+    "QLDNILAAV",
+    "QLLPNVTTV",
+    "QLMGEIAKA",
+    "QLSEELARA",
+    "QMDHRPESV",
+    "QMFSAIAAV",
+    "QVIFKCVPK",
+    "RLAEVNTKL",
+    "RLFSNIPEI",
+    "RLGPTGKEV",
+    "RLLDYVATV",
+    "RLLGHIKNV",
+    "RLPLYEALV",
+    "RLQARVEEL",
+    "RLTHFIWKI",
+    "RLWDLTTGT",
+    "RMQDTSVSF",
+    "RVADVIAQV",
+    "SFQQTNAMV",
+    "SHKIFIFDA",
+    "SISSVLTIL",
+    "SIYDAIKEV",
+    "SLAKEIQYL",
+    "SLANSILHI",
+    "SLARNLARA",
+    "SLDDFQAWL",
+    "SLFFGNLYI",
+    "SLFNSSANV",
+    "SLHDMKTVV",
+    "SLKEKVNTA",
+    "SLMAFTASV",
+    "SLQMYLERL",
+    "SLSHYEVKL",
+    "SLSKVTTFV",
+    "SLSRFSWGA",
+    "SLTIEVPYI",
+    "SLVDIYPTM",
+    "SLYAVSPSV",
+    "SPDTVSPSL",
+    "SPRVPNSSV",
+    "SPSLRKQVF",
+    "SQLAHLVYV",
+    "SVSSVVHYL",
+    "TACPDLQLS",
+    "TGPGPGASL",
+    "TLDEKVAEL",
+    "TLDLSNNQL",
+    "TLKEYLESL",
+    "TLLSAAHEV",
+    "TLLVAVSFV",
+    "TLQEFLKLA",
+    "TLSDIKALI",
+    "TLVDGLVNI",
+    "TMLDFPQHV",
+    "TPSPTEPST",
+    "TVDISPDTV",
+    "TYDNVHQQF",
+    "TYLTKFIAR",
+    "VFPGQVAQL",
+    "VIIDQLPDL",
+    "VLHGEAPRI",
+    "VLRKIIDSV",
+    "VLSEKVSQL",
+    "VLSQTHTNV",
+    "VLVDQTTGL",
+    "VSPGPDSVI",
+    "WIPYFGPAA",
+    "WSILRQRCW",
+    "YINISSLIS",
+    "YLATLTEKM",
+    "YLGETVTEA",
+    "YLLDGLRAQ",
+    "YLLDRGADI",
+    "YLLEKVVRT",
+    "YLPDIQERL",
+    "YLQQVNHKL",
+    "YLWCIEQTL",
+    "YQDPVTLQL",
+    "YQDTSKYNV",
+    "YQIDSVVRA",
+    "YVDEHGTRL"
+   ],
+   "post2022_unseen": [
+    "AAEEETPAV",
+    "AAMNVNVGV",
+    "ADDNDHEPQ",
+    "AIAKTIREV",
+    "AILQRVQAA",
+    "ALAQHSVPL",
+    "ALGGSIPTL",
+    "ALIESNTAL",
+    "ALQNKVVAL",
+    "AMAKLLREA",
+    "ASLPFGWLI",
+    "ATALRLLNR",
+    "AVDVFQVAK",
+    "AVLGPLYLV",
+    "AVLPGLAQV",
+    "AVMPTLIQA",
+    "AVQKLVQKV",
+    "AVRGTLTVT",
+    "AVVGSILLV",
+    "AYIGNFRLL",
+    "AYLEKMLLV",
+    "CLSRLGALV",
+    "DALRDNETL",
+    "DDAITTSTG",
+    "DEHGIRYII",
+    "DFDGFSERF",
+    "DIVSSLSEL",
+    "DIWDWICEV",
+    "DLFSLIETH",
+    "DLTAVTLDL",
+    "DPSHHDIAL",
+    "DYVSIINYL",
+    "EALIQLLDV",
+    "EEALLTLAE",
+    "EIVLTQSPA",
+    "EPAVEKISI",
+    "EPYEASRDL",
+    "EVCVCACPG",
+    "EVLQGFNCT",
+    "EVSLTVHGL",
+    "EYLSLVARL",
+    "FIHKNIMVL",
+    "FLADSSGLL",
+    "FLDDIGANL",
+    "FLKLNVEKA",
+    "FLMGSSKDL",
+    "FLSRSNMSV",
+    "FLWDVPSNW",
+    "FMEAIAPPL",
+    "FMNQEITKA",
+    "FSWPGPKTV",
+    "GLAHVAIKC",
+    "GLDHMASSI",
+    "GLGGTCVNV",
+    "GLLRACAMV",
+    "GLSSDPIAL",
+    "GLTAAAYRV",
+    "GLVGIIVGT",
+    "GVIDDAFAL",
+    "HEPQISPGE",
+    "HISGSDLFL",
+    "HLLRDVLAV",
+    "HLMLPDFDL",
+    "HLMSFPQSA",
+    "HLRVVEFLV",
+    "HVNPKYIVL",
+    "IATGISSQI",
+    "IIAELLRLS",
+    "ILGSAKHGL",
+    "ILLHTFWGV",
+    "ILLPQFLGV",
+    "ILSQTSHDL",
+    "IMFAPTIWV",
+    "IQSETTVTV",
+    "ITPETLQNV",
+    "IVYAPTIWV",
+    "KDIGFIKLD",
+    "KEAVPKLCT",
+    "KFDSEPSAV",
+    "KFLELVQGY",
+    "KFYYDGKVM",
+    "KGRESELFA",
+    "KIIGRLHWI",
+    "KLATLAELV",
+    "KLDNFLGEV",
+    "KLDTKYPYV",
+    "KLEELVWAI",
+    "KLNSGDSKV",
+    "KLQWFQNHL",
+    "KLTRAPDSP",
+    "KLTRDFKDH",
+    "KLVPQLPGI",
+    "KSFTSGSTL",
+    "KVLESGVNV",
+    "LEDGPKFLK",
+    "LFDHVKTGI",
+    "LFQPVRAPV",
+    "LLADARICA",
+    "LLEEFDFHV",
+    "LLGRNSFEM",
+    "LLIDAGTNV",
+    "LLLMWITQV",
+    "LLLNGSFVF",
+    "LLTKKFIYL",
+    "LNHRIFQLI",
+    "LSKGELLST",
+    "LSPSFGRSD",
+    "MLGEDVMRA",
+    "MYLSKFYEL",
+    "NLSSIVTLL",
+    "NLTEMSRGV",
+    "NVFENPTMV",
+    "PVSGSVKTV",
+    "QLARLTDYV",
+    "QLLAHQYMI",
+    "QLMPFGSLL",
+    "QLQPQPATL",
+    "QLTKVIYAL",
+    "QMLGDLIKV",
+    "QMTTLQPHL",
+    "QSSSFIFHK",
+    "RLADFGISA",
+    "RLHRHALLA",
+    "RLKGVIDLI",
+    "RLKNQVTQL",
+    "RLLAAVLEA",
+    "RLWEAVSGA",
+    "RVIGPFYEI",
+    "SALSHGRLL",
+    "SIAKKPQLV",
+    "SIHVSSPPH",
+    "SIMRSLLEA",
+    "SISISKAGI",
+    "SLADIKAGA",
+    "SLAPVHVPL",
+    "SLFAKIKGI",
+    "SLHDDGFTV",
+    "SLLFGYPVY",
+    "SLLFWITQV",
+    "SLLMEITQV",
+    "SLLMSITQV",
+    "SLLMWITYV",
+    "SLLYWITQV",
+    "SLMDRVTIA",
+    "SLMEWAENV",
+    "SLMQPVRKV",
+    "SLPKVPAKL",
+    "SMASGTLHL",
+    "SMLVALEQA",
+    "SQNNLQINV",
+    "SQRDLVEAV",
+    "SVIWFPLKI",
+    "SWAYAFEHF",
+    "TASPEDTCT",
+    "TGCETQQPL",
+    "TGRVDVSGG",
+    "TGVDIDEDL",
+    "TIFKGNLLI",
+    "TLARFVDCE",
+    "TLEAREYRL",
+    "TLGNVFVIV",
+    "TLGQSLPSI",
+    "TLKKYIAKV",
+    "TLLVPVPNL",
+    "TNVPYKRIE",
+    "TPEGGHLAV",
+    "TRSRKASST",
+    "TTIQTIVEV",
+    "TVNVGGESI",
+    "TVYGIWPLL",
+    "VAAMSKDRA",
+    "VDVAILQAL",
+    "VFDELRDKL",
+    "VIWWLQYFL",
+    "VLANIVKTV",
+    "VLANIVLHV",
+    "VLDPVPKPV",
+    "VLEEYEHAV",
+    "VLLPEIFQF",
+    "VLLPSLQSA",
+    "VLTGKLTTV",
+    "VLVEKPEKV",
+    "VMHGKSTAV",
+    "VVAGGHWGV",
+    "VVREEMEKV",
+    "YFDEKIAKM",
+    "YIDDIFSGV",
+    "YKRIEELLY",
+    "YLIGEKLGV",
+    "YLQPITFLL",
+    "YLQPRTGLL",
+    "YLQPRTPLL",
+    "YLSFIKILL",
+    "YLVPKLSLI",
+    "YLWEQLQKM",
+    "YMLDLAPET",
+    "YMVVKSVEL",
+    "YPSISTSEI",
+    "YQPGMFRQV",
+    "YYVFKVVHL"
+   ],
+   "pre2021_assay": {
+    "AIAYGLDKV": [
+     "binding_other"
+    ],
+    "AITAASLPK": [
+     "binding_other"
+    ],
+    "ALFGGSQKY": [
+     "ms_elution"
+    ],
+    "ALGDDSPAL": [
+     "ms_elution"
+    ],
+    "ALHGHCEQV": [
+     "ms_elution"
+    ],
+    "ALIHHNTHL": [
+     "binding_other"
+    ],
+    "ALINKLDFA": [
+     "ms_elution"
+    ],
+    "ALMEEILKL": [
+     "ms_elution"
+    ],
+    "ALNGDLVVV": [
+     "ms_elution"
+    ],
+    "ALNTVVENL": [
+     "ms_elution"
+    ],
+    "ALSPVIPHI": [
+     "binding_other"
+    ],
+    "ALWPKVPEV": [
+     "ms_elution"
+    ],
+    "ALYYNPHLL": [
+     "ms_elution"
+    ],
+    "AMLQLDPNA": [
+     "binding_other"
+    ],
+    "AMTDRLESI": [
+     "ms_elution"
+    ],
+    "AQSESILKV": [
+     "ms_elution"
+    ],
+    "ARFEQLISR": [
+     "ms_elution"
+    ],
+    "AVIHEAPAV": [
+     "ms_elution"
+    ],
+    "AYFRELPDP": [
+     "ms_elution"
+    ],
+    "CLGSLLTMV": [
+     "binding_other"
+    ],
+    "CLYPFSAFL": [
+     "binding_other"
+    ],
+    "DEMRSPEGY": [
+     "ms_elution"
+    ],
+    "DLNLMDIKI": [
+     "ms_elution"
+    ],
+    "DMWEHAFYL": [
+     "binding_other"
+    ],
+    "DPAYAIVTV": [
+     "ms_elution"
+    ],
+    "ELDPEHQRA": [
+     "ms_elution"
+    ],
+    "ELLNRVFNI": [
+     "ms_elution"
+    ],
+    "ELLSHVGQA": [
+     "binding_other"
+    ],
+    "EMDKDDESL": [
+     "binding_other"
+    ],
+    "FHSAVSLDP": [
+     "ms_elution"
+    ],
+    "FLDKVANGL": [
+     "ms_elution"
+    ],
+    "FLDRDLMTL": [
+     "ms_elution"
+    ],
+    "FLDSAYFRL": [
+     "ms_elution"
+    ],
+    "FLFGDRPFW": [
+     "ms_elution"
+    ],
+    "FLLDRSFQL": [
+     "ms_elution"
+    ],
+    "FLLQQLPPV": [
+     "ms_elution"
+    ],
+    "FLNEDLNQL": [
+     "ms_elution"
+    ],
+    "FLNSEIHQV": [
+     "ms_elution"
+    ],
+    "FLPAGIVAV": [
+     "ms_elution"
+    ],
+    "FLQEKLQEI": [
+     "ms_elution"
+    ],
+    "FLQIDLHTL": [
+     "ms_elution"
+    ],
+    "FLTTEAVVA": [
+     "binding_other"
+    ],
+    "FVFETPFTL": [
+     "ms_elution"
+    ],
+    "GEGSGARLL": [
+     "binding_other"
+    ],
+    "GLDEHSQDL": [
+     "ms_elution"
+    ],
+    "GLDSGFHSV": [
+     "ms_elution"
+    ],
+    "GLFAPVHKV": [
+     "ms_elution"
+    ],
+    "GLHAEVTGV": [
+     "ms_elution"
+    ],
+    "GLITQVDKL": [
+     "ms_elution"
+    ],
+    "GLKELSDFL": [
+     "ms_elution"
+    ],
+    "GLKKIIQRV": [
+     "binding_other"
+    ],
+    "GLLDMNKGL": [
+     "ms_elution"
+    ],
+    "GLLRIIPYL": [
+     "ms_elution"
+    ],
+    "GLQGRVTTV": [
+     "ms_elution"
+    ],
+    "GLRTIVTTL": [
+     "ms_elution"
+    ],
+    "GLTDNIHLV": [
+     "ms_elution"
+    ],
+    "GLTDVMLHA": [
+     "ms_elution"
+    ],
+    "GQSTVNHSL": [
+     "ms_elution"
+    ],
+    "GQTSVVSFL": [
+     "ms_elution"
+    ],
+    "GRVKGRTGL": [
+     "ms_elution"
+    ],
+    "GVQGFEALL": [
+     "ms_elution"
+    ],
+    "HLLANSPKV": [
+     "ms_elution"
+    ],
+    "HLLRFLEAV": [
+     "ms_elution"
+    ],
+    "HLMALLQHV": [
+     "ms_elution"
+    ],
+    "HLQESATSV": [
+     "ms_elution"
+    ],
+    "HLQQNNYGV": [
+     "ms_elution"
+    ],
+    "HLSEMVMKL": [
+     "ms_elution"
+    ],
+    "HLWDYTFGP": [
+     "ms_elution"
+    ],
+    "HVPEHAVVL": [
+     "ms_elution"
+    ],
+    "IDMELSALR": [
+     "ms_elution"
+    ],
+    "IDQIIHDFV": [
+     "binding_other"
+    ],
+    "IEELAATRI": [
+     "ms_elution"
+    ],
+    "ILDEMSHKL": [
+     "ms_elution"
+    ],
+    "ILFDHMVPL": [
+     "ms_elution"
+    ],
+    "ILFGKTFDA": [
+     "ms_elution"
+    ],
+    "IMDQVPFSV": [
+     "binding_other"
+    ],
+    "IMIAILNKL": [
+     "binding_other"
+    ],
+    "ITHDGMVYL": [
+     "ms_elution"
+    ],
+    "KIGAITFQV": [
+     "ms_elution"
+    ],
+    "KIMASENSS": [
+     "binding_other"
+    ],
+    "KIMDQVQQA": [
+     "ms_elution"
+    ],
+    "KIWSNDLTI": [
+     "ms_elution"
+    ],
+    "KLFSDIENI": [
+     "ms_elution"
+    ],
+    "KLHSVTTKL": [
+     "ms_elution"
+    ],
+    "KLIQIEKVL": [
+     "binding_other"
+    ],
+    "KLISSVDYL": [
+     "ms_elution"
+    ],
+    "KLLDLYESV": [
+     "ms_elution"
+    ],
+    "KLMAVGVLL": [
+     "ms_elution"
+    ],
+    "KLQTAIHRV": [
+     "ms_elution"
+    ],
+    "KLRQLQDLV": [
+     "ms_elution"
+    ],
+    "KLSDIGITV": [
+     "ms_elution"
+    ],
+    "KLSDSRIAL": [
+     "ms_elution"
+    ],
+    "KLSIFTPNV": [
+     "ms_elution"
+    ],
+    "KLTKDFSAL": [
+     "binding_other",
+     "ms_elution"
+    ],
+    "KMMKDLESL": [
+     "ms_elution"
+    ],
+    "KPGVDYTIT": [
+     "ms_elution"
+    ],
+    "KQDKDAIAI": [
+     "ms_elution"
+    ],
+    "LALPDPLIA": [
+     "ms_elution"
+    ],
+    "LDRENVAVY": [
+     "ms_elution"
+    ],
+    "LDVDGIYRV": [
+     "ms_elution"
+    ],
+    "LEKVQRQIQ": [
+     "binding_other"
+    ],
+    "LILAPTRVV": [
+     "binding_other"
+    ],
+    "LLAQPGEAL": [
+     "ms_elution"
+    ],
+    "LLLDQVQTV": [
+     "ms_elution"
+    ],
+    "LLNKSIIRV": [
+     "ms_elution"
+    ],
+    "LLRDEIADK": [
+     "ms_elution"
+    ],
+    "LLSAGIFGA": [
+     "binding_other"
+    ],
+    "LLSSHVRGV": [
+     "ms_elution"
+    ],
+    "LLYHIKDGV": [
+     "ms_elution"
+    ],
+    "MIWKGLIVL": [
+     "ms_elution"
+    ],
+    "MLQEQVSEY": [
+     "ms_elution"
+    ],
+    "MSSSIKTVY": [
+     "ms_elution"
+    ],
+    "NGMLIMCNA": [
+     "binding_other"
+    ],
+    "NSFELGVWV": [
+     "binding_other"
+    ],
+    "PLASLTPKA": [
+     "binding_other"
+    ],
+    "PPPSVDCEE": [
+     "ms_elution"
+    ],
+    "PSLESKLIL": [
+     "ms_elution"
+    ],
+    "QDGLICGLR": [
+     "binding_other"
+    ],
+    "QLDAYNARM": [
+     "ms_elution"
+    ],
+    "QLDNILAAV": [
+     "ms_elution"
+    ],
+    "QLLPNVTTV": [
+     "ms_elution"
+    ],
+    "QLMGEIAKA": [
+     "ms_elution"
+    ],
+    "QLSEELARA": [
+     "ms_elution"
+    ],
+    "QMDHRPESV": [
+     "ms_elution"
+    ],
+    "QMFSAIAAV": [
+     "ms_elution"
+    ],
+    "QVIFKCVPK": [
+     "binding_other"
+    ],
+    "RLAEVNTKL": [
+     "ms_elution"
+    ],
+    "RLFSNIPEI": [
+     "ms_elution"
+    ],
+    "RLGPTGKEV": [
+     "ms_elution"
+    ],
+    "RLLDYVATV": [
+     "ms_elution"
+    ],
+    "RLLGHIKNV": [
+     "ms_elution"
+    ],
+    "RLPLYEALV": [
+     "binding_other"
+    ],
+    "RLQARVEEL": [
+     "ms_elution"
+    ],
+    "RLTHFIWKI": [
+     "ms_elution"
+    ],
+    "RLWDLTTGT": [
+     "ms_elution"
+    ],
+    "RMQDTSVSF": [
+     "ms_elution"
+    ],
+    "RVADVIAQV": [
+     "ms_elution"
+    ],
+    "SFQQTNAMV": [
+     "binding_other"
+    ],
+    "SHKIFIFDA": [
+     "ms_elution"
+    ],
+    "SISSVLTIL": [
+     "binding_other"
+    ],
+    "SIYDAIKEV": [
+     "ms_elution"
+    ],
+    "SLAKEIQYL": [
+     "ms_elution"
+    ],
+    "SLANSILHI": [
+     "binding_other"
+    ],
+    "SLARNLARA": [
+     "ms_elution"
+    ],
+    "SLDDFQAWL": [
+     "ms_elution"
+    ],
+    "SLFFGNLYI": [
+     "ms_elution"
+    ],
+    "SLFNSSANV": [
+     "ms_elution"
+    ],
+    "SLHDMKTVV": [
+     "ms_elution"
+    ],
+    "SLKEKVNTA": [
+     "ms_elution"
+    ],
+    "SLMAFTASV": [
+     "binding_other"
+    ],
+    "SLQMYLERL": [
+     "ms_elution"
+    ],
+    "SLSHYEVKL": [
+     "ms_elution"
+    ],
+    "SLSKVTTFV": [
+     "ms_elution"
+    ],
+    "SLSRFSWGA": [
+     "binding_other"
+    ],
+    "SLTIEVPYI": [
+     "ms_elution"
+    ],
+    "SLVDIYPTM": [
+     "ms_elution"
+    ],
+    "SLYAVSPSV": [
+     "binding_other"
+    ],
+    "SPDTVSPSL": [
+     "ms_elution"
+    ],
+    "SPRVPNSSV": [
+     "ms_elution"
+    ],
+    "SPSLRKQVF": [
+     "ms_elution"
+    ],
+    "SQLAHLVYV": [
+     "binding_other"
+    ],
+    "SVSSVVHYL": [
+     "ms_elution"
+    ],
+    "TACPDLQLS": [
+     "ms_elution"
+    ],
+    "TGPGPGASL": [
+     "ms_elution"
+    ],
+    "TLDEKVAEL": [
+     "ms_elution"
+    ],
+    "TLDLSNNQL": [
+     "ms_elution"
+    ],
+    "TLKEYLESL": [
+     "ms_elution"
+    ],
+    "TLLSAAHEV": [
+     "ms_elution"
+    ],
+    "TLLVAVSFV": [
+     "binding_other"
+    ],
+    "TLQEFLKLA": [
+     "ms_elution"
+    ],
+    "TLSDIKALI": [
+     "ms_elution"
+    ],
+    "TLVDGLVNI": [
+     "ms_elution"
+    ],
+    "TMLDFPQHV": [
+     "ms_elution"
+    ],
+    "TPSPTEPST": [
+     "ms_elution"
+    ],
+    "TVDISPDTV": [
+     "ms_elution"
+    ],
+    "TYDNVHQQF": [
+     "ms_elution"
+    ],
+    "TYLTKFIAR": [
+     "ms_elution"
+    ],
+    "VFPGQVAQL": [
+     "ms_elution"
+    ],
+    "VIIDQLPDL": [
+     "ms_elution"
+    ],
+    "VLHGEAPRI": [
+     "ms_elution"
+    ],
+    "VLRKIIDSV": [
+     "ms_elution"
+    ],
+    "VLSEKVSQL": [
+     "ms_elution"
+    ],
+    "VLSQTHTNV": [
+     "ms_elution"
+    ],
+    "VLVDQTTGL": [
+     "ms_elution"
+    ],
+    "VSPGPDSVI": [
+     "ms_elution"
+    ],
+    "WIPYFGPAA": [
+     "binding_other"
+    ],
+    "WSILRQRCW": [
+     "binding_other"
+    ],
+    "YINISSLIS": [
+     "ms_elution"
+    ],
+    "YLATLTEKM": [
+     "ms_elution"
+    ],
+    "YLGETVTEA": [
+     "binding_other"
+    ],
+    "YLLDGLRAQ": [
+     "binding_other"
+    ],
+    "YLLDRGADI": [
+     "binding_other"
+    ],
+    "YLLEKVVRT": [
+     "ms_elution"
+    ],
+    "YLPDIQERL": [
+     "ms_elution"
+    ],
+    "YLQQVNHKL": [
+     "ms_elution"
+    ],
+    "YLWCIEQTL": [
+     "ms_elution"
+    ],
+    "YQDPVTLQL": [
+     "ms_elution"
+    ],
+    "YQDTSKYNV": [
+     "ms_elution"
+    ],
+    "YQIDSVVRA": [
+     "ms_elution"
+    ],
+    "YVDEHGTRL": [
+     "ms_elution"
+    ]
+   },
+   "post2022_assay": {
+    "AAEEETPAV": [
+     "ms_elution"
+    ],
+    "AAMNVNVGV": [
+     "ms_elution"
+    ],
+    "ADDNDHEPQ": [
+     "binding_other"
+    ],
+    "AIAKTIREV": [
+     "ms_elution"
+    ],
+    "AILQRVQAA": [
+     "ms_elution"
+    ],
+    "ALAQHSVPL": [
+     "ms_elution"
+    ],
+    "ALGGSIPTL": [
+     "ms_elution"
+    ],
+    "ALIESNTAL": [
+     "ms_elution"
+    ],
+    "ALQNKVVAL": [
+     "ms_elution"
+    ],
+    "AMAKLLREA": [
+     "ms_elution"
+    ],
+    "ASLPFGWLI": [
+     "binding_other"
+    ],
+    "ATALRLLNR": [
+     "ms_elution"
+    ],
+    "AVDVFQVAK": [
+     "ms_elution"
+    ],
+    "AVLGPLYLV": [
+     "binding_other"
+    ],
+    "AVLPGLAQV": [
+     "ms_elution"
+    ],
+    "AVMPTLIQA": [
+     "ms_elution"
+    ],
+    "AVQKLVQKV": [
+     "ms_elution"
+    ],
+    "AVRGTLTVT": [
+     "ms_elution"
+    ],
+    "AVVGSILLV": [
+     "ms_elution"
+    ],
+    "AYIGNFRLL": [
+     "ms_elution"
+    ],
+    "AYLEKMLLV": [
+     "ms_elution"
+    ],
+    "CLSRLGALV": [
+     "ms_elution"
+    ],
+    "DALRDNETL": [
+     "ms_elution"
+    ],
+    "DDAITTSTG": [
+     "ms_elution"
+    ],
+    "DEHGIRYII": [
+     "ms_elution"
+    ],
+    "DFDGFSERF": [
+     "ms_elution"
+    ],
+    "DIVSSLSEL": [
+     "ms_elution"
+    ],
+    "DIWDWICEV": [
+     "binding_other"
+    ],
+    "DLFSLIETH": [
+     "ms_elution"
+    ],
+    "DLTAVTLDL": [
+     "ms_elution"
+    ],
+    "DPSHHDIAL": [
+     "ms_elution"
+    ],
+    "DYVSIINYL": [
+     "ms_elution"
+    ],
+    "EALIQLLDV": [
+     "ms_elution"
+    ],
+    "EEALLTLAE": [
+     "ms_elution"
+    ],
+    "EIVLTQSPA": [
+     "ms_elution"
+    ],
+    "EPAVEKISI": [
+     "ms_elution"
+    ],
+    "EPYEASRDL": [
+     "ms_elution"
+    ],
+    "EVCVCACPG": [
+     "binding_other"
+    ],
+    "EVLQGFNCT": [
+     "ms_elution"
+    ],
+    "EVSLTVHGL": [
+     "ms_elution"
+    ],
+    "EYLSLVARL": [
+     "ms_elution"
+    ],
+    "FIHKNIMVL": [
+     "ms_elution"
+    ],
+    "FLADSSGLL": [
+     "ms_elution"
+    ],
+    "FLDDIGANL": [
+     "ms_elution"
+    ],
+    "FLKLNVEKA": [
+     "ms_elution"
+    ],
+    "FLMGSSKDL": [
+     "ms_elution"
+    ],
+    "FLSRSNMSV": [
+     "ms_elution"
+    ],
+    "FLWDVPSNW": [
+     "ms_elution"
+    ],
+    "FMEAIAPPL": [
+     "ms_elution"
+    ],
+    "FMNQEITKA": [
+     "ms_elution"
+    ],
+    "FSWPGPKTV": [
+     "ms_elution"
+    ],
+    "GLAHVAIKC": [
+     "ms_elution"
+    ],
+    "GLDHMASSI": [
+     "ms_elution"
+    ],
+    "GLGGTCVNV": [
+     "ms_elution"
+    ],
+    "GLLRACAMV": [
+     "binding_other"
+    ],
+    "GLSSDPIAL": [
+     "ms_elution"
+    ],
+    "GLTAAAYRV": [
+     "ms_elution"
+    ],
+    "GLVGIIVGT": [
+     "ms_elution"
+    ],
+    "GVIDDAFAL": [
+     "ms_elution"
+    ],
+    "HEPQISPGE": [
+     "binding_other"
+    ],
+    "HISGSDLFL": [
+     "ms_elution"
+    ],
+    "HLLRDVLAV": [
+     "ms_elution"
+    ],
+    "HLMLPDFDL": [
+     "ms_elution"
+    ],
+    "HLMSFPQSA": [
+     "binding_other"
+    ],
+    "HLRVVEFLV": [
+     "ms_elution"
+    ],
+    "HVNPKYIVL": [
+     "ms_elution"
+    ],
+    "IATGISSQI": [
+     "ms_elution"
+    ],
+    "IIAELLRLS": [
+     "ms_elution"
+    ],
+    "ILGSAKHGL": [
+     "ms_elution"
+    ],
+    "ILLHTFWGV": [
+     "ms_elution"
+    ],
+    "ILLPQFLGV": [
+     "ms_elution"
+    ],
+    "ILSQTSHDL": [
+     "ms_elution"
+    ],
+    "IMFAPTIWV": [
+     "binding_other"
+    ],
+    "IQSETTVTV": [
+     "ms_elution"
+    ],
+    "ITPETLQNV": [
+     "ms_elution"
+    ],
+    "IVYAPTIWV": [
+     "binding_other"
+    ],
+    "KDIGFIKLD": [
+     "ms_elution"
+    ],
+    "KEAVPKLCT": [
+     "ms_elution"
+    ],
+    "KFDSEPSAV": [
+     "ms_elution"
+    ],
+    "KFLELVQGY": [
+     "ms_elution"
+    ],
+    "KFYYDGKVM": [
+     "ms_elution"
+    ],
+    "KGRESELFA": [
+     "ms_elution"
+    ],
+    "KIIGRLHWI": [
+     "ms_elution"
+    ],
+    "KLATLAELV": [
+     "binding_other"
+    ],
+    "KLDNFLGEV": [
+     "ms_elution"
+    ],
+    "KLDTKYPYV": [
+     "ms_elution"
+    ],
+    "KLEELVWAI": [
+     "ms_elution"
+    ],
+    "KLNSGDSKV": [
+     "binding_other"
+    ],
+    "KLQWFQNHL": [
+     "ms_elution"
+    ],
+    "KLTRAPDSP": [
+     "ms_elution"
+    ],
+    "KLTRDFKDH": [
+     "ms_elution"
+    ],
+    "KLVPQLPGI": [
+     "binding_other"
+    ],
+    "KSFTSGSTL": [
+     "ms_elution"
+    ],
+    "KVLESGVNV": [
+     "binding_other"
+    ],
+    "LEDGPKFLK": [
+     "ms_elution"
+    ],
+    "LFDHVKTGI": [
+     "ms_elution"
+    ],
+    "LFQPVRAPV": [
+     "binding_other"
+    ],
+    "LLADARICA": [
+     "binding_other"
+    ],
+    "LLEEFDFHV": [
+     "ms_elution"
+    ],
+    "LLGRNSFEM": [
+     "binding_other"
+    ],
+    "LLIDAGTNV": [
+     "binding_other"
+    ],
+    "LLLMWITQV": [
+     "binding_other"
+    ],
+    "LLLNGSFVF": [
+     "ms_elution"
+    ],
+    "LLTKKFIYL": [
+     "ms_elution"
+    ],
+    "LNHRIFQLI": [
+     "ms_elution"
+    ],
+    "LSKGELLST": [
+     "ms_elution"
+    ],
+    "LSPSFGRSD": [
+     "ms_elution"
+    ],
+    "MLGEDVMRA": [
+     "binding_other"
+    ],
+    "MYLSKFYEL": [
+     "ms_elution"
+    ],
+    "NLSSIVTLL": [
+     "ms_elution"
+    ],
+    "NLTEMSRGV": [
+     "ms_elution"
+    ],
+    "NVFENPTMV": [
+     "ms_elution"
+    ],
+    "PVSGSVKTV": [
+     "ms_elution"
+    ],
+    "QLARLTDYV": [
+     "ms_elution"
+    ],
+    "QLLAHQYMI": [
+     "ms_elution"
+    ],
+    "QLMPFGSLL": [
+     "binding_other"
+    ],
+    "QLQPQPATL": [
+     "ms_elution"
+    ],
+    "QLTKVIYAL": [
+     "ms_elution"
+    ],
+    "QMLGDLIKV": [
+     "ms_elution"
+    ],
+    "QMTTLQPHL": [
+     "ms_elution"
+    ],
+    "QSSSFIFHK": [
+     "binding_other"
+    ],
+    "RLADFGISA": [
+     "ms_elution"
+    ],
+    "RLHRHALLA": [
+     "binding_other"
+    ],
+    "RLKGVIDLI": [
+     "ms_elution"
+    ],
+    "RLKNQVTQL": [
+     "ms_elution"
+    ],
+    "RLLAAVLEA": [
+     "binding_other",
+     "ms_elution"
+    ],
+    "RLWEAVSGA": [
+     "ms_elution"
+    ],
+    "RVIGPFYEI": [
+     "ms_elution"
+    ],
+    "SALSHGRLL": [
+     "ms_elution"
+    ],
+    "SIAKKPQLV": [
+     "ms_elution"
+    ],
+    "SIHVSSPPH": [
+     "ms_elution"
+    ],
+    "SIMRSLLEA": [
+     "ms_elution"
+    ],
+    "SISISKAGI": [
+     "ms_elution"
+    ],
+    "SLADIKAGA": [
+     "ms_elution"
+    ],
+    "SLAPVHVPL": [
+     "ms_elution"
+    ],
+    "SLFAKIKGI": [
+     "ms_elution"
+    ],
+    "SLHDDGFTV": [
+     "ms_elution"
+    ],
+    "SLLFGYPVY": [
+     "binding_other"
+    ],
+    "SLLFWITQV": [
+     "binding_other"
+    ],
+    "SLLMEITQV": [
+     "binding_other"
+    ],
+    "SLLMSITQV": [
+     "binding_other"
+    ],
+    "SLLMWITYV": [
+     "binding_other"
+    ],
+    "SLLYWITQV": [
+     "binding_other"
+    ],
+    "SLMDRVTIA": [
+     "binding_other",
+     "ms_elution"
+    ],
+    "SLMEWAENV": [
+     "ms_elution"
+    ],
+    "SLMQPVRKV": [
+     "ms_elution"
+    ],
+    "SLPKVPAKL": [
+     "ms_elution"
+    ],
+    "SMASGTLHL": [
+     "ms_elution"
+    ],
+    "SMLVALEQA": [
+     "ms_elution"
+    ],
+    "SQNNLQINV": [
+     "ms_elution"
+    ],
+    "SQRDLVEAV": [
+     "ms_elution"
+    ],
+    "SVIWFPLKI": [
+     "ms_elution"
+    ],
+    "SWAYAFEHF": [
+     "ms_elution"
+    ],
+    "TASPEDTCT": [
+     "ms_elution"
+    ],
+    "TGCETQQPL": [
+     "ms_elution"
+    ],
+    "TGRVDVSGG": [
+     "ms_elution"
+    ],
+    "TGVDIDEDL": [
+     "ms_elution"
+    ],
+    "TIFKGNLLI": [
+     "ms_elution"
+    ],
+    "TLARFVDCE": [
+     "ms_elution"
+    ],
+    "TLEAREYRL": [
+     "ms_elution"
+    ],
+    "TLGNVFVIV": [
+     "ms_elution"
+    ],
+    "TLGQSLPSI": [
+     "ms_elution"
+    ],
+    "TLKKYIAKV": [
+     "ms_elution"
+    ],
+    "TLLVPVPNL": [
+     "ms_elution"
+    ],
+    "TNVPYKRIE": [
+     "binding_other"
+    ],
+    "TPEGGHLAV": [
+     "ms_elution"
+    ],
+    "TRSRKASST": [
+     "ms_elution"
+    ],
+    "TTIQTIVEV": [
+     "binding_other"
+    ],
+    "TVNVGGESI": [
+     "ms_elution"
+    ],
+    "TVYGIWPLL": [
+     "binding_other"
+    ],
+    "VAAMSKDRA": [
+     "ms_elution"
+    ],
+    "VDVAILQAL": [
+     "ms_elution"
+    ],
+    "VFDELRDKL": [
+     "ms_elution"
+    ],
+    "VIWWLQYFL": [
+     "binding_other"
+    ],
+    "VLANIVKTV": [
+     "binding_other"
+    ],
+    "VLANIVLHV": [
+     "binding_other"
+    ],
+    "VLDPVPKPV": [
+     "ms_elution"
+    ],
+    "VLEEYEHAV": [
+     "ms_elution"
+    ],
+    "VLLPEIFQF": [
+     "ms_elution"
+    ],
+    "VLLPSLQSA": [
+     "ms_elution"
+    ],
+    "VLTGKLTTV": [
+     "ms_elution"
+    ],
+    "VLVEKPEKV": [
+     "ms_elution"
+    ],
+    "VMHGKSTAV": [
+     "ms_elution"
+    ],
+    "VVAGGHWGV": [
+     "binding_other"
+    ],
+    "VVREEMEKV": [
+     "ms_elution"
+    ],
+    "YFDEKIAKM": [
+     "ms_elution"
+    ],
+    "YIDDIFSGV": [
+     "ms_elution"
+    ],
+    "YKRIEELLY": [
+     "binding_other"
+    ],
+    "YLIGEKLGV": [
+     "binding_other"
+    ],
+    "YLQPITFLL": [
+     "binding_other"
+    ],
+    "YLQPRTGLL": [
+     "binding_other"
+    ],
+    "YLQPRTPLL": [
+     "binding_other"
+    ],
+    "YLSFIKILL": [
+     "binding_other"
+    ],
+    "YLVPKLSLI": [
+     "ms_elution"
+    ],
+    "YLWEQLQKM": [
+     "ms_elution"
+    ],
+    "YMLDLAPET": [
+     "binding_other"
+    ],
+    "YMVVKSVEL": [
+     "ms_elution"
+    ],
+    "YPSISTSEI": [
+     "ms_elution"
+    ],
+    "YQPGMFRQV": [
+     "ms_elution"
+    ],
+    "YYVFKVVHL": [
+     "ms_elution"
+    ]
+   },
+   "counts": {
+    "pool_pre2021": 29377,
+    "pool_post2022_all_minyr": 8061,
+    "pool_post2022_unseen": 5483,
+    "sampled_pre2021": 200,
+    "sampled_pre2021_in_corpus": 122,
+    "sampled_pre2021_ms": 160,
+    "sampled_pre2021_binding": 41,
+    "sampled_post2022_unseen": 200,
+    "sampled_post2022_in_corpus": 0,
+    "sampled_post2022_ms": 157,
+    "sampled_post2022_binding": 45
+   }
+  },
+  "HLA-A*01:01": {
+   "pre2021": [
+    "AADLVEALY",
+    "ACDKSFHFY",
+    "AFDLDVVKL",
+    "AIDPNEPTY",
+    "ALDEALDNY",
+    "ATDDGFHFA",
+    "ATDGKVLLW",
+    "ATDRFRSLY",
+    "AVLGKGHQY",
+    "AYDVSSFSF",
+    "CASSSDWFY",
+    "CIEPDNIKY",
+    "CSEVPQSGY",
+    "CTTYGTDLY",
+    "CVDGTFHKY",
+    "DLDNDLMKY",
+    "EADRTLIYI",
+    "EALRGFLLY",
+    "ECSDSPLVL",
+    "ELDIETSKY",
+    "ESEPNPYFY",
+    "ETEQAIHNY",
+    "ETESVNSNY",
+    "FASSRMSTY",
+    "FAYDGKDYL",
+    "FFDTSVPLM",
+    "FFEVSPVSF",
+    "FFIPGVSVV",
+    "FIDASRLVY",
+    "FLDEWLYKF",
+    "FLDFHALPY",
+    "FLDFVKQIY",
+    "FMVYVPLPA",
+    "FPNAIEHTL",
+    "FPNKQGYVL",
+    "FSDDGAVSL",
+    "FSDKQMIKL",
+    "FSDVDSPYY",
+    "FTDPRTMGY",
+    "FTDRYPDNL",
+    "FTGSKLVDY",
+    "FTNLLCHIY",
+    "FTWSGDVRY",
+    "FVDMGHSAY",
+    "FVNRYGVAY",
+    "FWDKLQAEL",
+    "GIDLETSKY",
+    "GSDYDCLHY",
+    "GTDITVNSV",
+    "GTEEIKSLY",
+    "GTEKEFLRY",
+    "HLDPGPIYM",
+    "HNDFQALKY",
+    "HPPISFAEL",
+    "HSEQLQALY",
+    "HTDSLHLLI",
+    "HWDVTEAVF",
+    "IFDLQNKVL",
+    "IFDNKEIKL",
+    "IFDPVKQQF",
+    "IFTPIVEHL",
+    "IHDELQQSF",
+    "IMDVSLRSF",
+    "IPDQVIRVF",
+    "ISDSYFPRY",
+    "ITDMPPLLF",
+    "ITDSYPVVK",
+    "IVGPDGLVY",
+    "IYDVQHANL",
+    "KADRYFVLY",
+    "KFDHAMVAF",
+    "KIEEQSGLY",
+    "KSSAISLHY",
+    "KTAVVVTRY",
+    "KTDPENTDY",
+    "KTDVTMLLY",
+    "KTEIMSPLY",
+    "KTEPSIAEY",
+    "KTKNNDWDY",
+    "LADTSLSGY",
+    "LDVRSKWEY",
+    "LFDELVKKF",
+    "LFDHVVNRV",
+    "LFEEVISKM",
+    "LHDDRIVLV",
+    "LIDQDARDL",
+    "LLDAVLIDY",
+    "LLEEDTPRY",
+    "LMAEDEEGY",
+    "LMEEGNVMY",
+    "LMEPMTLGY",
+    "LPDGQVITI",
+    "LPFKYPAVL",
+    "LPSDIAAEA",
+    "LQDIEITCV",
+    "LSALKGHLY",
+    "LSDAEQKYY",
+    "LSDLGQLSY",
+    "LSDLHTVNY",
+    "LSGFELELY",
+    "LTAEEALSH",
+    "LTDDKLSQY",
+    "LTDGHPLTL",
+    "LTDILGIED",
+    "LTDLTTPPV",
+    "LTDPEAAKY",
+    "LTDSNADTY",
+    "LTGGVMLFF",
+    "LTTDHIERY",
+    "LVDSSLEYY",
+    "LVDYITTHY",
+    "LVSTLTGLV",
+    "LYDVAGQGY",
+    "MIDNQKLSY",
+    "MPSPVSPKL",
+    "MPVFPDFKM",
+    "MTCVKDATY",
+    "MTDEWFSEY",
+    "NCAKASLYY",
+    "NFEERVAVL",
+    "NLDFQMEQY",
+    "NTDDTIGDL",
+    "NTDIAENLY",
+    "NTEEFITVY",
+    "NVDDPTGNF",
+    "NVDIFNPKY",
+    "NYDEALRLL",
+    "PLDPSSLHY",
+    "PMDTRQYLY",
+    "QAGLEHLGY",
+    "QIDTGENLY",
+    "QPIDVTVTL",
+    "QSDPYLSSV",
+    "QSDSVAQGY",
+    "QSERQLLLY",
+    "QTDIKLSRY",
+    "QTDQLVLIF",
+    "QTDRAVQLL",
+    "QTESDYSYY",
+    "QVIFKCVPK",
+    "QYDEAISDY",
+    "SADSFQSFY",
+    "SFDEYSSEL",
+    "SLDAPNPNY",
+    "SLDVGGPLR",
+    "SSQFTDEEY",
+    "TADYHSNGY",
+    "TAMDVVYAL",
+    "TDDSPKYNY",
+    "TDRALRASY",
+    "TEPPPLLVY",
+    "TESNMKSRY",
+    "TFEEAAAQL",
+    "TLDLIDEAY",
+    "TSDGKEYTY",
+    "TTDASNEEY",
+    "TTDLFGRDL",
+    "TVDARVYSY",
+    "TVFRNQNRV",
+    "TYDITTVRA",
+    "VAEGDTVIY",
+    "VDFAERHGY",
+    "VDQHHWVGY",
+    "VFDEADRMF",
+    "VFDEAVRVT",
+    "VFSTVVIHF",
+    "VGDWLQERY",
+    "VLMLEDLKY",
+    "VSDFGLSRY",
+    "VSDSSALNL",
+    "VSDVRGNFY",
+    "VSEVSSLNY",
+    "VTNESPLKY",
+    "VWSHQPAFL",
+    "VYDPSLKTL",
+    "VYDTVFKHF",
+    "WSENTSLNY",
+    "YADHLDWHY",
+    "YEENLNPEY",
+    "YFDLLGELM",
+    "YFPELIANF",
+    "YLEQLHQLY",
+    "YLHDQFWSY",
+    "YLLPSDGLY",
+    "YMQFAKQCY",
+    "YSAWDKQFY",
+    "YSSVRTEAL",
+    "YTAPQPGKY",
+    "YTDLTYQSF",
+    "YTDRLLYKY",
+    "YTELLAQVY",
+    "YTEQGVEEY",
+    "YTERRQPLY",
+    "YTFGTKEPL",
+    "YTRGACMLY",
+    "YTSRNPQSY",
+    "YVDDTQFVG",
+    "YVDNRFFTL",
+    "YVSDIQELY",
+    "YYDVAKQLL"
+   ],
+   "post2022_unseen": [
+    "AAPVPSDNH",
+    "AGDALIEGS",
+    "AGEDPGLAR",
+    "AINTEFKNT",
+    "AIQLTQSPS",
+    "AIQMTQSPS",
+    "ALDDPYENY",
+    "ALDFAVGEY",
+    "ALDNSQVFY",
+    "ALTEMCVLY",
+    "ANALAHKYH",
+    "ASNHSFLAT",
+    "ASNQVAVLY",
+    "ATEGVEVFY",
+    "CNDPFLGVY",
+    "CTGLKLSDY",
+    "DDFRTKFET",
+    "DFEYSTQSY",
+    "DFINILHRY",
+    "DIQMTQSPS",
+    "DIVMTQSPD",
+    "DSEAIRSQY",
+    "DTDDPATLY",
+    "DTFASLALA",
+    "EAAKGTLTY",
+    "EASTQRMLQ",
+    "EIVLTQSPA",
+    "EIVLTQSPG",
+    "EIVMTQSPA",
+    "ELERQNNEY",
+    "ESDDGVVVY",
+    "ESDLNRNSY",
+    "ESDSKDLCY",
+    "ESSNFDSIY",
+    "ESVGKGAVH",
+    "ETAFDILQY",
+    "ETDPDVVDY",
+    "EVILISDAN",
+    "EVLNENLLR",
+    "EVQLVQSGA",
+    "EVQLVQSGG",
+    "FNDGVYFAS",
+    "FSDYISRPE",
+    "FSERSNPFY",
+    "FSSQFVSPY",
+    "FTCKVPGLY",
+    "FTDELRQRY",
+    "FTVDNDGLY",
+    "FTVDNNGLY",
+    "GDTFYVVSF",
+    "GKEDAANNY",
+    "GLDGYVLEY",
+    "GSDPVTIFL",
+    "GSSEQELHY",
+    "GTDAHMNEY",
+    "GTEASVEVL",
+    "GTEPSHMHY",
+    "GVEAGPDLL",
+    "HLFSKCFFY",
+    "HSYFTSDYY",
+    "HWESASLLR",
+    "IDAGITDNS",
+    "IDGSAGGIS",
+    "ILDVNIQIY",
+    "ILSDMRSQY",
+    "INQGESITH",
+    "ISETTVELY",
+    "ITEEFLGKY",
+    "ITELCRDMF",
+    "KATITEEAY",
+    "KAVEELAYK",
+    "KDIKDLVVY",
+    "KQQTVTLLP",
+    "KSDRVVVTY",
+    "KSDSEVAGY",
+    "LADPSAFVA",
+    "LDELDLSGN",
+    "LDIEMAFNY",
+    "LDKQSRELQ",
+    "LEGKNRTLY",
+    "LLCAYVTVY",
+    "LLDSTILEY",
+    "LLDVTQSPG",
+    "LNQQGAHSA",
+    "LNVDGLLVY",
+    "LPDLDIYLY",
+    "LQDILENDS",
+    "LSDITYYVY",
+    "LSDPLVLVM",
+    "LSDPVQLEV",
+    "LSDTQLNRY",
+    "LSEAEQTLR",
+    "LSEEHPLSL",
+    "LSEQIADAY",
+    "LTASDGLLA",
+    "LTDEAFEFY",
+    "LTDSLVCKA",
+    "LTELEQRIK",
+    "LTEPEARYY",
+    "LTSTVQLIM",
+    "LVEVKESGG",
+    "MADSIFHYY",
+    "MIELHNQEY",
+    "MLEMLQMYQ",
+    "MSSMEHTEE",
+    "NIDGYFKIY",
+    "NQDKTEIPT",
+    "NSFTRGVYY",
+    "NSSTRGVYY",
+    "PADYGDSLA",
+    "PALQLSDLY",
+    "PDKKTADII",
+    "PGSGTDVLY",
+    "PITEAEMLK",
+    "PSRDYSHYY",
+    "PTDAFTVFY",
+    "PTEENFLLL",
+    "PTSPLAMEY",
+    "PVDDFNELL",
+    "QDSVDFSLA",
+    "QLQAEVLRY",
+    "QQTDFLDIY",
+    "QSDYDTVVH",
+    "QSEEGLIAT",
+    "QSEKDNNTY",
+    "QTLRALFQY",
+    "RGDSTFESK",
+    "RLDADPSLQ",
+    "RLEQEIATY",
+    "SCELQWGEI",
+    "SDREHPLYL",
+    "SESSDVLPK",
+    "SIEELDIIY",
+    "SLEHLLSYP",
+    "SPIRGNSSL",
+    "SSDVGGYNY",
+    "SSVYEHLIY",
+    "STNVTTAIY",
+    "SVDSNLFVY",
+    "TDQSLEPER",
+    "TDSEATNIY",
+    "TDVAKGMHY",
+    "TEEKMELYK",
+    "TEGFITLTY",
+    "TGSGPSYLY",
+    "TITLQQAEY",
+    "TNDTKVLRH",
+    "TPEQIEKIY",
+    "TSCEYVSLY",
+    "TSDERVSIY",
+    "TSDSKDPSL",
+    "TSDSTFLVF",
+    "TSETVSITY",
+    "TSNQVAVLY",
+    "TSSGASFTY",
+    "TSTHFPPVP",
+    "TTEAQTALY",
+    "TTTGVDPVA",
+    "VDVIMVFQF",
+    "VLDELTLAR",
+    "VLEGSWVLY",
+    "VLELQTGPG",
+    "VLENVSEGG",
+    "VLEVDPNIQ",
+    "VLGVEELRG",
+    "VLSGDSLPR",
+    "VMDKNGDAY",
+    "VNDAHLLQY",
+    "VPDLVPGNF",
+    "VSDIAGTYY",
+    "VSEAEADFY",
+    "VSETLQEIY",
+    "VTAQEIDSY",
+    "VTDKASFEH",
+    "VTDSIHQDY",
+    "VTEELFILP",
+    "VVDSCSMLY",
+    "VVEGKHESY",
+    "VVGTYEALY",
+    "VVMAEVDGT",
+    "WSDGSPVSY",
+    "WSTDEANTY",
+    "WTELNVVVY",
+    "YADLMNILY",
+    "YMDPIPHQY",
+    "YMDPVPLQF",
+    "YQSNQQELT",
+    "YSDGTPVNY",
+    "YSDPSVVFV",
+    "YSYPVDWWS",
+    "YTEIHLKKY",
+    "YVDTFVSVY",
+    "YVGKEHMFY"
+   ],
+   "pre2021_assay": {
+    "AADLVEALY": [
+     "ms_elution"
+    ],
+    "ACDKSFHFY": [
+     "ms_elution"
+    ],
+    "AFDLDVVKL": [
+     "ms_elution"
+    ],
+    "AIDPNEPTY": [
+     "ms_elution"
+    ],
+    "ALDEALDNY": [
+     "ms_elution"
+    ],
+    "ATDDGFHFA": [
+     "ms_elution"
+    ],
+    "ATDGKVLLW": [
+     "binding_other",
+     "ms_elution"
+    ],
+    "ATDRFRSLY": [
+     "ms_elution"
+    ],
+    "AVLGKGHQY": [
+     "ms_elution"
+    ],
+    "AYDVSSFSF": [
+     "ms_elution"
+    ],
+    "CASSSDWFY": [
+     "binding_other"
+    ],
+    "CIEPDNIKY": [
+     "ms_elution"
+    ],
+    "CSEVPQSGY": [
+     "binding_other"
+    ],
+    "CTTYGTDLY": [
+     "binding_other"
+    ],
+    "CVDGTFHKY": [
+     "ms_elution"
+    ],
+    "DLDNDLMKY": [
+     "ms_elution"
+    ],
+    "EADRTLIYI": [
+     "ms_elution"
+    ],
+    "EALRGFLLY": [
+     "binding_other"
+    ],
+    "ECSDSPLVL": [
+     "binding_other"
+    ],
+    "ELDIETSKY": [
+     "ms_elution"
+    ],
+    "ESEPNPYFY": [
+     "ms_elution"
+    ],
+    "ETEQAIHNY": [
+     "ms_elution"
+    ],
+    "ETESVNSNY": [
+     "binding_other"
+    ],
+    "FASSRMSTY": [
+     "binding_other"
+    ],
+    "FAYDGKDYL": [
+     "ms_elution"
+    ],
+    "FFDTSVPLM": [
+     "ms_elution"
+    ],
+    "FFEVSPVSF": [
+     "ms_elution"
+    ],
+    "FFIPGVSVV": [
+     "ms_elution"
+    ],
+    "FIDASRLVY": [
+     "ms_elution"
+    ],
+    "FLDEWLYKF": [
+     "ms_elution"
+    ],
+    "FLDFHALPY": [
+     "ms_elution"
+    ],
+    "FLDFVKQIY": [
+     "ms_elution"
+    ],
+    "FMVYVPLPA": [
+     "binding_other"
+    ],
+    "FPNAIEHTL": [
+     "ms_elution"
+    ],
+    "FPNKQGYVL": [
+     "ms_elution"
+    ],
+    "FSDDGAVSL": [
+     "ms_elution"
+    ],
+    "FSDKQMIKL": [
+     "ms_elution"
+    ],
+    "FSDVDSPYY": [
+     "ms_elution"
+    ],
+    "FTDPRTMGY": [
+     "binding_other",
+     "ms_elution"
+    ],
+    "FTDRYPDNL": [
+     "ms_elution"
+    ],
+    "FTGSKLVDY": [
+     "ms_elution"
+    ],
+    "FTNLLCHIY": [
+     "ms_elution"
+    ],
+    "FTWSGDVRY": [
+     "binding_other"
+    ],
+    "FVDMGHSAY": [
+     "ms_elution"
+    ],
+    "FVNRYGVAY": [
+     "binding_other"
+    ],
+    "FWDKLQAEL": [
+     "ms_elution"
+    ],
+    "GIDLETSKY": [
+     "ms_elution"
+    ],
+    "GSDYDCLHY": [
+     "ms_elution"
+    ],
+    "GTDITVNSV": [
+     "ms_elution"
+    ],
+    "GTEEIKSLY": [
+     "binding_other"
+    ],
+    "GTEKEFLRY": [
+     "binding_other"
+    ],
+    "HLDPGPIYM": [
+     "ms_elution"
+    ],
+    "HNDFQALKY": [
+     "ms_elution"
+    ],
+    "HPPISFAEL": [
+     "ms_elution"
+    ],
+    "HSEQLQALY": [
+     "ms_elution"
+    ],
+    "HTDSLHLLI": [
+     "ms_elution"
+    ],
+    "HWDVTEAVF": [
+     "ms_elution"
+    ],
+    "IFDLQNKVL": [
+     "ms_elution"
+    ],
+    "IFDNKEIKL": [
+     "ms_elution"
+    ],
+    "IFDPVKQQF": [
+     "ms_elution"
+    ],
+    "IFTPIVEHL": [
+     "ms_elution"
+    ],
+    "IHDELQQSF": [
+     "ms_elution"
+    ],
+    "IMDVSLRSF": [
+     "ms_elution"
+    ],
+    "IPDQVIRVF": [
+     "ms_elution"
+    ],
+    "ISDSYFPRY": [
+     "ms_elution"
+    ],
+    "ITDMPPLLF": [
+     "ms_elution"
+    ],
+    "ITDSYPVVK": [
+     "ms_elution"
+    ],
+    "IVGPDGLVY": [
+     "ms_elution"
+    ],
+    "IYDVQHANL": [
+     "ms_elution"
+    ],
+    "KADRYFVLY": [
+     "ms_elution"
+    ],
+    "KFDHAMVAF": [
+     "ms_elution"
+    ],
+    "KIEEQSGLY": [
+     "binding_other"
+    ],
+    "KSSAISLHY": [
+     "ms_elution"
+    ],
+    "KTAVVVTRY": [
+     "binding_other"
+    ],
+    "KTDPENTDY": [
+     "ms_elution"
+    ],
+    "KTDVTMLLY": [
+     "ms_elution"
+    ],
+    "KTEIMSPLY": [
+     "ms_elution"
+    ],
+    "KTEPSIAEY": [
+     "ms_elution"
+    ],
+    "KTKNNDWDY": [
+     "binding_other"
+    ],
+    "LADTSLSGY": [
+     "binding_other"
+    ],
+    "LDVRSKWEY": [
+     "ms_elution"
+    ],
+    "LFDELVKKF": [
+     "ms_elution"
+    ],
+    "LFDHVVNRV": [
+     "ms_elution"
+    ],
+    "LFEEVISKM": [
+     "ms_elution"
+    ],
+    "LHDDRIVLV": [
+     "ms_elution"
+    ],
+    "LIDQDARDL": [
+     "ms_elution"
+    ],
+    "LLDAVLIDY": [
+     "ms_elution"
+    ],
+    "LLEEDTPRY": [
+     "ms_elution"
+    ],
+    "LMAEDEEGY": [
+     "ms_elution"
+    ],
+    "LMEEGNVMY": [
+     "ms_elution"
+    ],
+    "LMEPMTLGY": [
+     "ms_elution"
+    ],
+    "LPDGQVITI": [
+     "ms_elution"
+    ],
+    "LPFKYPAVL": [
+     "ms_elution"
+    ],
+    "LPSDIAAEA": [
+     "ms_elution"
+    ],
+    "LQDIEITCV": [
+     "binding_other"
+    ],
+    "LSALKGHLY": [
+     "ms_elution"
+    ],
+    "LSDAEQKYY": [
+     "ms_elution"
+    ],
+    "LSDLGQLSY": [
+     "ms_elution"
+    ],
+    "LSDLHTVNY": [
+     "ms_elution"
+    ],
+    "LSGFELELY": [
+     "ms_elution"
+    ],
+    "LTAEEALSH": [
+     "ms_elution"
+    ],
+    "LTDDKLSQY": [
+     "ms_elution"
+    ],
+    "LTDGHPLTL": [
+     "ms_elution"
+    ],
+    "LTDILGIED": [
+     "ms_elution"
+    ],
+    "LTDLTTPPV": [
+     "ms_elution"
+    ],
+    "LTDPEAAKY": [
+     "ms_elution"
+    ],
+    "LTDSNADTY": [
+     "ms_elution"
+    ],
+    "LTGGVMLFF": [
+     "binding_other"
+    ],
+    "LTTDHIERY": [
+     "ms_elution"
+    ],
+    "LVDSSLEYY": [
+     "ms_elution"
+    ],
+    "LVDYITTHY": [
+     "ms_elution"
+    ],
+    "LVSTLTGLV": [
+     "ms_elution"
+    ],
+    "LYDVAGQGY": [
+     "ms_elution"
+    ],
+    "MIDNQKLSY": [
+     "binding_other"
+    ],
+    "MPSPVSPKL": [
+     "ms_elution"
+    ],
+    "MPVFPDFKM": [
+     "ms_elution"
+    ],
+    "MTCVKDATY": [
+     "ms_elution"
+    ],
+    "MTDEWFSEY": [
+     "ms_elution"
+    ],
+    "NCAKASLYY": [
+     "ms_elution"
+    ],
+    "NFEERVAVL": [
+     "ms_elution"
+    ],
+    "NLDFQMEQY": [
+     "ms_elution"
+    ],
+    "NTDDTIGDL": [
+     "ms_elution"
+    ],
+    "NTDIAENLY": [
+     "ms_elution"
+    ],
+    "NTEEFITVY": [
+     "ms_elution"
+    ],
+    "NVDDPTGNF": [
+     "ms_elution"
+    ],
+    "NVDIFNPKY": [
+     "binding_other"
+    ],
+    "NYDEALRLL": [
+     "ms_elution"
+    ],
+    "PLDPSSLHY": [
+     "ms_elution"
+    ],
+    "PMDTRQYLY": [
+     "ms_elution"
+    ],
+    "QAGLEHLGY": [
+     "ms_elution"
+    ],
+    "QIDTGENLY": [
+     "ms_elution"
+    ],
+    "QPIDVTVTL": [
+     "ms_elution"
+    ],
+    "QSDPYLSSV": [
+     "ms_elution"
+    ],
+    "QSDSVAQGY": [
+     "ms_elution"
+    ],
+    "QSERQLLLY": [
+     "ms_elution"
+    ],
+    "QTDIKLSRY": [
+     "ms_elution"
+    ],
+    "QTDQLVLIF": [
+     "ms_elution"
+    ],
+    "QTDRAVQLL": [
+     "ms_elution"
+    ],
+    "QTESDYSYY": [
+     "ms_elution"
+    ],
+    "QVIFKCVPK": [
+     "binding_other"
+    ],
+    "QYDEAISDY": [
+     "ms_elution"
+    ],
+    "SADSFQSFY": [
+     "ms_elution"
+    ],
+    "SFDEYSSEL": [
+     "ms_elution"
+    ],
+    "SLDAPNPNY": [
+     "ms_elution"
+    ],
+    "SLDVGGPLR": [
+     "ms_elution"
+    ],
+    "SSQFTDEEY": [
+     "binding_other"
+    ],
+    "TADYHSNGY": [
+     "ms_elution"
+    ],
+    "TAMDVVYAL": [
+     "ms_elution"
+    ],
+    "TDDSPKYNY": [
+     "ms_elution"
+    ],
+    "TDRALRASY": [
+     "ms_elution"
+    ],
+    "TEPPPLLVY": [
+     "ms_elution"
+    ],
+    "TESNMKSRY": [
+     "ms_elution"
+    ],
+    "TFEEAAAQL": [
+     "ms_elution"
+    ],
+    "TLDLIDEAY": [
+     "ms_elution"
+    ],
+    "TSDGKEYTY": [
+     "binding_other"
+    ],
+    "TTDASNEEY": [
+     "ms_elution"
+    ],
+    "TTDLFGRDL": [
+     "ms_elution"
+    ],
+    "TVDARVYSY": [
+     "ms_elution"
+    ],
+    "TVFRNQNRV": [
+     "binding_other"
+    ],
+    "TYDITTVRA": [
+     "ms_elution"
+    ],
+    "VAEGDTVIY": [
+     "binding_other"
+    ],
+    "VDFAERHGY": [
+     "ms_elution"
+    ],
+    "VDQHHWVGY": [
+     "ms_elution"
+    ],
+    "VFDEADRMF": [
+     "ms_elution"
+    ],
+    "VFDEAVRVT": [
+     "ms_elution"
+    ],
+    "VFSTVVIHF": [
+     "ms_elution"
+    ],
+    "VGDWLQERY": [
+     "ms_elution"
+    ],
+    "VLMLEDLKY": [
+     "ms_elution"
+    ],
+    "VSDFGLSRY": [
+     "ms_elution"
+    ],
+    "VSDSSALNL": [
+     "ms_elution"
+    ],
+    "VSDVRGNFY": [
+     "ms_elution"
+    ],
+    "VSEVSSLNY": [
+     "ms_elution"
+    ],
+    "VTNESPLKY": [
+     "ms_elution"
+    ],
+    "VWSHQPAFL": [
+     "ms_elution"
+    ],
+    "VYDPSLKTL": [
+     "ms_elution"
+    ],
+    "VYDTVFKHF": [
+     "ms_elution"
+    ],
+    "WSENTSLNY": [
+     "ms_elution"
+    ],
+    "YADHLDWHY": [
+     "ms_elution"
+    ],
+    "YEENLNPEY": [
+     "ms_elution"
+    ],
+    "YFDLLGELM": [
+     "ms_elution"
+    ],
+    "YFPELIANF": [
+     "ms_elution"
+    ],
+    "YLEQLHQLY": [
+     "ms_elution"
+    ],
+    "YLHDQFWSY": [
+     "ms_elution"
+    ],
+    "YLLPSDGLY": [
+     "ms_elution"
+    ],
+    "YMQFAKQCY": [
+     "ms_elution"
+    ],
+    "YSAWDKQFY": [
+     "ms_elution"
+    ],
+    "YSSVRTEAL": [
+     "ms_elution"
+    ],
+    "YTAPQPGKY": [
+     "ms_elution"
+    ],
+    "YTDLTYQSF": [
+     "binding_other"
+    ],
+    "YTDRLLYKY": [
+     "ms_elution"
+    ],
+    "YTELLAQVY": [
+     "ms_elution"
+    ],
+    "YTEQGVEEY": [
+     "ms_elution"
+    ],
+    "YTERRQPLY": [
+     "ms_elution"
+    ],
+    "YTFGTKEPL": [
+     "ms_elution"
+    ],
+    "YTRGACMLY": [
+     "ms_elution"
+    ],
+    "YTSRNPQSY": [
+     "ms_elution"
+    ],
+    "YVDDTQFVG": [
+     "ms_elution"
+    ],
+    "YVDNRFFTL": [
+     "ms_elution"
+    ],
+    "YVSDIQELY": [
+     "ms_elution"
+    ],
+    "YYDVAKQLL": [
+     "ms_elution"
+    ]
+   },
+   "post2022_assay": {
+    "AAPVPSDNH": [
+     "ms_elution"
+    ],
+    "AGDALIEGS": [
+     "ms_elution"
+    ],
+    "AGEDPGLAR": [
+     "ms_elution"
+    ],
+    "AINTEFKNT": [
+     "ms_elution"
+    ],
+    "AIQLTQSPS": [
+     "ms_elution"
+    ],
+    "AIQMTQSPS": [
+     "ms_elution"
+    ],
+    "ALDDPYENY": [
+     "ms_elution"
+    ],
+    "ALDFAVGEY": [
+     "ms_elution"
+    ],
+    "ALDNSQVFY": [
+     "ms_elution"
+    ],
+    "ALTEMCVLY": [
+     "ms_elution"
+    ],
+    "ANALAHKYH": [
+     "ms_elution"
+    ],
+    "ASNHSFLAT": [
+     "ms_elution"
+    ],
+    "ASNQVAVLY": [
+     "binding_other"
+    ],
+    "ATEGVEVFY": [
+     "ms_elution"
+    ],
+    "CNDPFLGVY": [
+     "binding_other"
+    ],
+    "CTGLKLSDY": [
+     "binding_other"
+    ],
+    "DDFRTKFET": [
+     "binding_other"
+    ],
+    "DFEYSTQSY": [
+     "ms_elution"
+    ],
+    "DFINILHRY": [
+     "ms_elution"
+    ],
+    "DIQMTQSPS": [
+     "ms_elution"
+    ],
+    "DIVMTQSPD": [
+     "ms_elution"
+    ],
+    "DSEAIRSQY": [
+     "ms_elution"
+    ],
+    "DTDDPATLY": [
+     "ms_elution"
+    ],
+    "DTFASLALA": [
+     "ms_elution"
+    ],
+    "EAAKGTLTY": [
+     "ms_elution"
+    ],
+    "EASTQRMLQ": [
+     "ms_elution"
+    ],
+    "EIVLTQSPA": [
+     "ms_elution"
+    ],
+    "EIVLTQSPG": [
+     "ms_elution"
+    ],
+    "EIVMTQSPA": [
+     "ms_elution"
+    ],
+    "ELERQNNEY": [
+     "ms_elution"
+    ],
+    "ESDDGVVVY": [
+     "ms_elution"
+    ],
+    "ESDLNRNSY": [
+     "ms_elution"
+    ],
+    "ESDSKDLCY": [
+     "ms_elution"
+    ],
+    "ESSNFDSIY": [
+     "ms_elution"
+    ],
+    "ESVGKGAVH": [
+     "ms_elution"
+    ],
+    "ETAFDILQY": [
+     "ms_elution"
+    ],
+    "ETDPDVVDY": [
+     "ms_elution"
+    ],
+    "EVILISDAN": [
+     "ms_elution"
+    ],
+    "EVLNENLLR": [
+     "ms_elution"
+    ],
+    "EVQLVQSGA": [
+     "ms_elution"
+    ],
+    "EVQLVQSGG": [
+     "ms_elution"
+    ],
+    "FNDGVYFAS": [
+     "binding_other"
+    ],
+    "FSDYISRPE": [
+     "ms_elution"
+    ],
+    "FSERSNPFY": [
+     "ms_elution"
+    ],
+    "FSSQFVSPY": [
+     "ms_elution"
+    ],
+    "FTCKVPGLY": [
+     "ms_elution"
+    ],
+    "FTDELRQRY": [
+     "ms_elution"
+    ],
+    "FTVDNDGLY": [
+     "binding_other"
+    ],
+    "FTVDNNGLY": [
+     "binding_other"
+    ],
+    "GDTFYVVSF": [
+     "ms_elution"
+    ],
+    "GKEDAANNY": [
+     "ms_elution"
+    ],
+    "GLDGYVLEY": [
+     "ms_elution"
+    ],
+    "GSDPVTIFL": [
+     "ms_elution"
+    ],
+    "GSSEQELHY": [
+     "ms_elution"
+    ],
+    "GTDAHMNEY": [
+     "ms_elution"
+    ],
+    "GTEASVEVL": [
+     "ms_elution"
+    ],
+    "GTEPSHMHY": [
+     "ms_elution"
+    ],
+    "GVEAGPDLL": [
+     "ms_elution"
+    ],
+    "HLFSKCFFY": [
+     "ms_elution"
+    ],
+    "HSYFTSDYY": [
+     "ms_elution"
+    ],
+    "HWESASLLR": [
+     "ms_elution"
+    ],
+    "IDAGITDNS": [
+     "ms_elution"
+    ],
+    "IDGSAGGIS": [
+     "ms_elution"
+    ],
+    "ILDVNIQIY": [
+     "ms_elution"
+    ],
+    "ILSDMRSQY": [
+     "binding_other"
+    ],
+    "INQGESITH": [
+     "ms_elution"
+    ],
+    "ISETTVELY": [
+     "ms_elution"
+    ],
+    "ITEEFLGKY": [
+     "ms_elution"
+    ],
+    "ITELCRDMF": [
+     "ms_elution"
+    ],
+    "KATITEEAY": [
+     "ms_elution"
+    ],
+    "KAVEELAYK": [
+     "ms_elution"
+    ],
+    "KDIKDLVVY": [
+     "ms_elution"
+    ],
+    "KQQTVTLLP": [
+     "ms_elution"
+    ],
+    "KSDRVVVTY": [
+     "ms_elution"
+    ],
+    "KSDSEVAGY": [
+     "ms_elution"
+    ],
+    "LADPSAFVA": [
+     "ms_elution"
+    ],
+    "LDELDLSGN": [
+     "ms_elution"
+    ],
+    "LDIEMAFNY": [
+     "ms_elution"
+    ],
+    "LDKQSRELQ": [
+     "ms_elution"
+    ],
+    "LEGKNRTLY": [
+     "ms_elution"
+    ],
+    "LLCAYVTVY": [
+     "ms_elution"
+    ],
+    "LLDSTILEY": [
+     "ms_elution"
+    ],
+    "LLDVTQSPG": [
+     "ms_elution"
+    ],
+    "LNQQGAHSA": [
+     "ms_elution"
+    ],
+    "LNVDGLLVY": [
+     "ms_elution"
+    ],
+    "LPDLDIYLY": [
+     "ms_elution"
+    ],
+    "LQDILENDS": [
+     "ms_elution"
+    ],
+    "LSDITYYVY": [
+     "ms_elution"
+    ],
+    "LSDPLVLVM": [
+     "ms_elution"
+    ],
+    "LSDPVQLEV": [
+     "ms_elution"
+    ],
+    "LSDTQLNRY": [
+     "ms_elution"
+    ],
+    "LSEAEQTLR": [
+     "ms_elution"
+    ],
+    "LSEEHPLSL": [
+     "ms_elution"
+    ],
+    "LSEQIADAY": [
+     "ms_elution"
+    ],
+    "LTASDGLLA": [
+     "binding_other"
+    ],
+    "LTDEAFEFY": [
+     "ms_elution"
+    ],
+    "LTDSLVCKA": [
+     "ms_elution"
+    ],
+    "LTELEQRIK": [
+     "ms_elution"
+    ],
+    "LTEPEARYY": [
+     "ms_elution"
+    ],
+    "LTSTVQLIM": [
+     "binding_other"
+    ],
+    "LVEVKESGG": [
+     "ms_elution"
+    ],
+    "MADSIFHYY": [
+     "ms_elution"
+    ],
+    "MIELHNQEY": [
+     "ms_elution"
+    ],
+    "MLEMLQMYQ": [
+     "ms_elution"
+    ],
+    "MSSMEHTEE": [
+     "ms_elution"
+    ],
+    "NIDGYFKIY": [
+     "binding_other"
+    ],
+    "NQDKTEIPT": [
+     "ms_elution"
+    ],
+    "NSFTRGVYY": [
+     "binding_other"
+    ],
+    "NSSTRGVYY": [
+     "binding_other"
+    ],
+    "PADYGDSLA": [
+     "ms_elution"
+    ],
+    "PALQLSDLY": [
+     "ms_elution"
+    ],
+    "PDKKTADII": [
+     "ms_elution"
+    ],
+    "PGSGTDVLY": [
+     "ms_elution"
+    ],
+    "PITEAEMLK": [
+     "ms_elution"
+    ],
+    "PSRDYSHYY": [
+     "binding_other"
+    ],
+    "PTDAFTVFY": [
+     "ms_elution"
+    ],
+    "PTEENFLLL": [
+     "ms_elution"
+    ],
+    "PTSPLAMEY": [
+     "ms_elution"
+    ],
+    "PVDDFNELL": [
+     "ms_elution"
+    ],
+    "QDSVDFSLA": [
+     "ms_elution"
+    ],
+    "QLQAEVLRY": [
+     "ms_elution"
+    ],
+    "QQTDFLDIY": [
+     "ms_elution"
+    ],
+    "QSDYDTVVH": [
+     "ms_elution"
+    ],
+    "QSEEGLIAT": [
+     "ms_elution"
+    ],
+    "QSEKDNNTY": [
+     "ms_elution"
+    ],
+    "QTLRALFQY": [
+     "ms_elution"
+    ],
+    "RGDSTFESK": [
+     "ms_elution"
+    ],
+    "RLDADPSLQ": [
+     "ms_elution"
+    ],
+    "RLEQEIATY": [
+     "binding_other"
+    ],
+    "SCELQWGEI": [
+     "ms_elution"
+    ],
+    "SDREHPLYL": [
+     "ms_elution"
+    ],
+    "SESSDVLPK": [
+     "ms_elution"
+    ],
+    "SIEELDIIY": [
+     "ms_elution"
+    ],
+    "SLEHLLSYP": [
+     "ms_elution"
+    ],
+    "SPIRGNSSL": [
+     "ms_elution"
+    ],
+    "SSDVGGYNY": [
+     "ms_elution"
+    ],
+    "SSVYEHLIY": [
+     "ms_elution"
+    ],
+    "STNVTTAIY": [
+     "binding_other"
+    ],
+    "SVDSNLFVY": [
+     "ms_elution"
+    ],
+    "TDQSLEPER": [
+     "ms_elution"
+    ],
+    "TDSEATNIY": [
+     "ms_elution"
+    ],
+    "TDVAKGMHY": [
+     "ms_elution"
+    ],
+    "TEEKMELYK": [
+     "ms_elution"
+    ],
+    "TEGFITLTY": [
+     "ms_elution"
+    ],
+    "TGSGPSYLY": [
+     "ms_elution"
+    ],
+    "TITLQQAEY": [
+     "ms_elution"
+    ],
+    "TNDTKVLRH": [
+     "ms_elution"
+    ],
+    "TPEQIEKIY": [
+     "ms_elution"
+    ],
+    "TSCEYVSLY": [
+     "ms_elution"
+    ],
+    "TSDERVSIY": [
+     "ms_elution"
+    ],
+    "TSDSKDPSL": [
+     "ms_elution"
+    ],
+    "TSDSTFLVF": [
+     "ms_elution"
+    ],
+    "TSETVSITY": [
+     "ms_elution"
+    ],
+    "TSNQVAVLY": [
+     "binding_other"
+    ],
+    "TSSGASFTY": [
+     "ms_elution"
+    ],
+    "TSTHFPPVP": [
+     "ms_elution"
+    ],
+    "TTEAQTALY": [
+     "ms_elution"
+    ],
+    "TTTGVDPVA": [
+     "ms_elution"
+    ],
+    "VDVIMVFQF": [
+     "ms_elution"
+    ],
+    "VLDELTLAR": [
+     "binding_other"
+    ],
+    "VLEGSWVLY": [
+     "ms_elution"
+    ],
+    "VLELQTGPG": [
+     "ms_elution"
+    ],
+    "VLENVSEGG": [
+     "ms_elution"
+    ],
+    "VLEVDPNIQ": [
+     "ms_elution"
+    ],
+    "VLGVEELRG": [
+     "ms_elution"
+    ],
+    "VLSGDSLPR": [
+     "ms_elution"
+    ],
+    "VMDKNGDAY": [
+     "ms_elution"
+    ],
+    "VNDAHLLQY": [
+     "ms_elution"
+    ],
+    "VPDLVPGNF": [
+     "ms_elution"
+    ],
+    "VSDIAGTYY": [
+     "ms_elution"
+    ],
+    "VSEAEADFY": [
+     "ms_elution"
+    ],
+    "VSETLQEIY": [
+     "ms_elution"
+    ],
+    "VTAQEIDSY": [
+     "ms_elution"
+    ],
+    "VTDKASFEH": [
+     "ms_elution"
+    ],
+    "VTDSIHQDY": [
+     "ms_elution"
+    ],
+    "VTEELFILP": [
+     "ms_elution"
+    ],
+    "VVDSCSMLY": [
+     "ms_elution"
+    ],
+    "VVEGKHESY": [
+     "ms_elution"
+    ],
+    "VVGTYEALY": [
+     "ms_elution"
+    ],
+    "VVMAEVDGT": [
+     "ms_elution"
+    ],
+    "WSDGSPVSY": [
+     "ms_elution"
+    ],
+    "WSTDEANTY": [
+     "ms_elution"
+    ],
+    "WTELNVVVY": [
+     "ms_elution"
+    ],
+    "YADLMNILY": [
+     "ms_elution"
+    ],
+    "YMDPIPHQY": [
+     "binding_other"
+    ],
+    "YMDPVPLQF": [
+     "binding_other"
+    ],
+    "YQSNQQELT": [
+     "ms_elution"
+    ],
+    "YSDGTPVNY": [
+     "ms_elution"
+    ],
+    "YSDPSVVFV": [
+     "ms_elution"
+    ],
+    "YSYPVDWWS": [
+     "ms_elution"
+    ],
+    "YTEIHLKKY": [
+     "ms_elution"
+    ],
+    "YVDTFVSVY": [
+     "ms_elution"
+    ],
+    "YVGKEHMFY": [
+     "ms_elution"
+    ]
+   },
+   "counts": {
+    "pool_pre2021": 5545,
+    "pool_post2022_all_minyr": 442,
+    "pool_post2022_unseen": 193,
+    "sampled_pre2021": 200,
+    "sampled_pre2021_in_corpus": 160,
+    "sampled_pre2021_ms": 174,
+    "sampled_pre2021_binding": 28,
+    "sampled_post2022_unseen": 193,
+    "sampled_post2022_in_corpus": 0,
+    "sampled_post2022_ms": 173,
+    "sampled_post2022_binding": 20
+   }
+  },
+  "HLA-A*03:01": {
+   "pre2021": [
+    "AIITPVVFY",
+    "AIMQVFFGY",
+    "AINSEMFLL",
+    "AISDYDYYR",
+    "ALAETSYVK",
+    "ALILAYSNK",
+    "ALWPPVREK",
+    "AMFQDPQER",
+    "AMYDKGPFR",
+    "ANCSSISIK",
+    "ATAEKCLHK",
+    "ATEQPLTAK",
+    "ATLSICSPK",
+    "AVAELWLQH",
+    "AVALPLQTK",
+    "AVASRVLGR",
+    "AVGSGPFFK",
+    "AVRYNSTLK",
+    "AVSTFAMVK",
+    "AVYETPTAH",
+    "DISKLTNFK",
+    "EIRHRSGIQ",
+    "ELEDHITQK",
+    "EQLSKYVEK",
+    "FKDLFVVYR",
+    "FLCPTFTLK",
+    "GLIGLPGLK",
+    "GLMLAFEPK",
+    "GLSEKLLAY",
+    "GTMTGMLYK",
+    "GTTEVNGLY",
+    "GTYGHLVSH",
+    "GVAPFTIAR",
+    "GVFGFPLGR",
+    "GVYGSFASK",
+    "GVYPSFMSR",
+    "HAFDAPTLY",
+    "HIGKPSTIR",
+    "HVSGRVVMK",
+    "IIAASASVK",
+    "IINVKQFAK",
+    "ILARRPTPK",
+    "ILFNNAVKK",
+    "ILMGSTLRK",
+    "IQKGMFVVK",
+    "IQTGRVLTK",
+    "ISIRPRVTK",
+    "ISNKKVLPK",
+    "ITAGYNRYY",
+    "ITSPVVTQK",
+    "IVFMWAIHH",
+    "IVGKVIGTK",
+    "IYSRHKIYK",
+    "KGNVSALVK",
+    "KIAPESAIK",
+    "KIDNNPFAK",
+    "KIIQKALQK",
+    "KIMEYYEKK",
+    "KIMKDILEK",
+    "KIRLGFHWK",
+    "KISENKFLK",
+    "KIYKDQMEY",
+    "KKIHHDLTK",
+    "KLFMEMNQK",
+    "KLGDIMGVK",
+    "KLGYRPHAK",
+    "KLHSQGVLK",
+    "KLKVVITSK",
+    "KLLEVWFSR",
+    "KLLPNGFTK",
+    "KLLTDVNAK",
+    "KLLVPSLMK",
+    "KLQQVMQAK",
+    "KLTPPHSAR",
+    "KLWSVHGQK",
+    "KMARAGLGK",
+    "KNEQLPAKK",
+    "KQNYKILHK",
+    "KQRLQQLFK",
+    "KQSSKALQR",
+    "KSFDKNLYR",
+    "KSYEHQTPF",
+    "KTDGSFLVH",
+    "KTKVPEVTK",
+    "KTLGPILKK",
+    "KTTLFHTFK",
+    "KTYGEIFEK",
+    "KVHKALSAK",
+    "KVKPPSVLK",
+    "LIAATAITK",
+    "LKAQALTQK",
+    "LLFASMGFK",
+    "LLWFHISCL",
+    "LMRTNFLIK",
+    "LSLPKVFLK",
+    "LSYRYVTKP",
+    "LTAEAFGFK",
+    "LVCFPSTQR",
+    "LVKGGVEVL",
+    "LVKMINHLK",
+    "MGYWIESSK",
+    "MLFEPRSLK",
+    "MMHEFFGPR",
+    "MSAPPAEYK",
+    "MSHLKVALY",
+    "MTMLIKAFK",
+    "NATFFIFNK",
+    "NSISARALK",
+    "NTFPNITLK",
+    "PPFLQVVPE",
+    "QIAVIAIFK",
+    "QIYSTCVSK",
+    "QLFGKSTVK",
+    "QLFYLPAKK",
+    "QLYPRNFLR",
+    "QLYSYPARR",
+    "QSPVALRLP",
+    "QTCRLLLSY",
+    "QTNPTYLAK",
+    "QTRSSLLLK",
+    "QTSGTLGAK",
+    "QVAEVTLAK",
+    "QVSPRITFK",
+    "RIDGPTGQK",
+    "RISFSTSPR",
+    "RIYSHIAPY",
+    "RKYDTPKTK",
+    "RLAGLGALK",
+    "RLFASRLYY",
+    "RLFGGLLRR",
+    "RLFLFQIQK",
+    "RLFSFKVTK",
+    "RLGPSGLLY",
+    "RLMEIYQEK",
+    "RLNSSTIKY",
+    "RLNSWFQHR",
+    "RLPKEVLLK",
+    "RLPPTPASK",
+    "RLQEWKALK",
+    "RLSLKFFQK",
+    "RLWLGKNYK",
+    "RLYPTPRVR",
+    "RMFNAENGK",
+    "RQASPLVHR",
+    "RSFKDLLKK",
+    "RSIAMLKSK",
+    "RSSMKLLSY",
+    "RTAGPGGSR",
+    "RTAPLLLSY",
+    "RTMVKTLEY",
+    "RTVLKFFQK",
+    "RVCEKMALY",
+    "RVFNNYMPY",
+    "RVNKGTGVK",
+    "RVTSQFLVK",
+    "RVYAHDAQH",
+    "SFIISTLNK",
+    "SIADSLKSK",
+    "SIIPSGPLK",
+    "SLFLSKYFK",
+    "SLGHGLINK",
+    "SLLERVLMK",
+    "SMFDEVSTK",
+    "SQFTDEEYR",
+    "SQIRRFNLR",
+    "SSAHWPIFK",
+    "SSYPPAVNK",
+    "STFNVFVGK",
+    "STHDLMLLR",
+    "STSRVRLFY",
+    "STYEKALGY",
+    "SVAQLLLSK",
+    "SVLQEPPAK",
+    "SVNENGLGK",
+    "SVSNVVITK",
+    "TFVNFNSVK",
+    "TIHSSGAAK",
+    "TLAQVLLPK",
+    "TLLESFLFY",
+    "TLSLDYAWK",
+    "TPHVQVAGK",
+    "TSILQALLK",
+    "TTIPTNLFR",
+    "TTSDFFVNY",
+    "TVANAVFVK",
+    "TVGSAISRK",
+    "VAFAPLLKK",
+    "VAWTSSFPK",
+    "VLGGVLKTK",
+    "VLKGVHSHK",
+    "VLSAATETY",
+    "VSGQPMEGK",
+    "VTAPPARNR",
+    "VVFSTSDGK",
+    "VVGADGVGK",
+    "VVMAYVGIK",
+    "VVSGTPIRR",
+    "VVYCKPTSK",
+    "VVYRGTTTY",
+    "YVYFTNELK"
+   ],
+   "post2022_unseen": [
+    "AILTKISLK",
+    "AISSTVLGK",
+    "ALFPHIMTY",
+    "ALHGGWTTK",
+    "ALLARALVH",
+    "ALLELSKKR",
+    "ALLPAVREK",
+    "ALLTKHTRK",
+    "ALPPVSPLK",
+    "ALSSNVILH",
+    "ALWKIGFFK",
+    "ALYKLGFFK",
+    "ATFPDTLTY",
+    "ATKTPMSQK",
+    "ATSLPVTSR",
+    "AVHFPAIQY",
+    "AVNRKTIDY",
+    "DDFRTKFET",
+    "DLGALLANS",
+    "DVSLTACKV",
+    "ELGPRLKGK",
+    "ELGTQPATQ",
+    "GAFSDGLAH",
+    "GAFYKAFVK",
+    "GLFAKQVQK",
+    "GLLDSPALK",
+    "GLRQIAAPK",
+    "GMGTLLLSK",
+    "GTFIRTIQY",
+    "GVYPNVCYH",
+    "GVYYHKNNK",
+    "HAYSVTGAK",
+    "HICTHAFFK",
+    "HILDSSRQK",
+    "HIYTPISCK",
+    "HLSGYIPPK",
+    "HTSFAWLLK",
+    "HVYKHILTF",
+    "IIHGTASYK",
+    "IIMCEPIQH",
+    "IIYTGGKPY",
+    "ILLEQILQK",
+    "ILNSSTEEK",
+    "ILRNPVTNK",
+    "ILSPSMASK",
+    "IQNAKTLEK",
+    "IVLAQLITK",
+    "IVMVPSLIK",
+    "KCYGVSPTK",
+    "KIFPVPLKF",
+    "KIFSKQQGK",
+    "KIKDRYLLK",
+    "KILEKPLEK",
+    "KILPEVKEK",
+    "KIPAVTYPK",
+    "KLAPPTTIR",
+    "KLDDLVRPY",
+    "KLDSQVSPK",
+    "KLFDRKILK",
+    "KLIPDSIGK",
+    "KLLGTVIQY",
+    "KLNSFITQY",
+    "KLQETIEQK",
+    "KLSSLPFQK",
+    "KLTVENSPK",
+    "KLYPGLSSY",
+    "KLYPGPILM",
+    "KMFPEVKEK",
+    "KMRQMWNNK",
+    "KQDGNTATV",
+    "KQFDVTLYF",
+    "KQFKHTLSM",
+    "KRFDNPVLP",
+    "KSFFQIMFK",
+    "KSGIQFLKK",
+    "KSTNLVKNK",
+    "KTFLRTLVR",
+    "KTFVGTPYY",
+    "KTREEQIQK",
+    "KTVYSILRH",
+    "KVFYPNSNK",
+    "KVIEPVGNR",
+    "KVLKCWNYR",
+    "KVLSVIGLK",
+    "KVRVITLVK",
+    "KVYSIPHQM",
+    "LAGGIIGVK",
+    "LFPHQPLSR",
+    "LIKIETWHK",
+    "LLDKILRQK",
+    "LLFDPISSK",
+    "LLWSVPIAK",
+    "LLYDIVFKH",
+    "LLYDLVTEK",
+    "LLYIIETQK",
+    "LMDKPLTFR",
+    "LRDGITAGK",
+    "LSYLNVTRK",
+    "LTAAPPSSK",
+    "LTFASTLSH",
+    "LVSQGVVNQ",
+    "MLYTPQEMK",
+    "MVLAAVLLK",
+    "NQFNSAIGK",
+    "QLILDPIFK",
+    "QVYRSVLIK",
+    "RAVSPSNPK",
+    "RFAFRASLK",
+    "RIAVVLLDK",
+    "RILRQTLFR",
+    "RIWDVKTGK",
+    "RIYGPPHQF",
+    "RLAEWKATK",
+    "RLAKDLFLY",
+    "RLAVHPLLK",
+    "RLAWALALR",
+    "RLDETMLVK",
+    "RLDLPKIRK",
+    "RLDSTYSQK",
+    "RLEMSCLSK",
+    "RLEPPFRPK",
+    "RLFGHITEY",
+    "RLGLPLQQY",
+    "RLKELVVPK",
+    "RLLEYVYTH",
+    "RLLQAFLER",
+    "RLLSVFMSR",
+    "RLLTVPFEK",
+    "RLLYDIVFK",
+    "RLMDKPHSY",
+    "RLMGLEALK",
+    "RLQPSPLFH",
+    "RLSSDQIAK",
+    "RLTAALILK",
+    "RLTDKIVRK",
+    "RLTIAILRH",
+    "RLTWASHEK",
+    "RMFADYLAH",
+    "RMFGPPLTF",
+    "RMRANPLAY",
+    "RMYDRHYLF",
+    "RMYHKVITF",
+    "RSFGSRTTK",
+    "RSLGSPLLH",
+    "RSSLVITTK",
+    "RTLMLKVYK",
+    "RTQKKYFAK",
+    "RTTTKLLDR",
+    "RTYEREALK",
+    "RVAYMILRH",
+    "RVEEVLSGK",
+    "RVLGTLLKK",
+    "RVLHQALLH",
+    "RVLMKLFIK",
+    "RVWCGYKNK",
+    "SFHPGLNPL",
+    "SGYKINVQK",
+    "SINLNAINK",
+    "SLADQAANK",
+    "SLRDVFQLY",
+    "SLSELQISY",
+    "SLSPGAHQK",
+    "SLSVPIIIK",
+    "SMFEVILTR",
+    "SMFYDGWAK",
+    "SMSPNLLNR",
+    "SPADKTNVK",
+    "SVWTQPPSV",
+    "TFRPLFFKL",
+    "TILNRIISK",
+    "TILRRVLAK",
+    "TSFREVLEK",
+    "TTLSVTKRS",
+    "TVAWFPLYY",
+    "TVLSELKLK",
+    "TVSSLAIRK",
+    "TYRNLINKL",
+    "VANTVIQTK",
+    "VGREPVLSK",
+    "VILKEWSAY",
+    "VLDVPLTVK",
+    "VLEDHTLAH",
+    "VLLEHSVKK",
+    "VLLTRSENK",
+    "VLSPADKTN",
+    "VLYLQARFT",
+    "VNLLRELKH",
+    "VQHFWGVLK",
+    "VVGASGVGK",
+    "VVLGVTQFK",
+    "VVRPSVASK",
+    "VVYFLSKEK",
+    "VYDHQGIFK",
+    "VYRNPESFK",
+    "YLISKYIRK",
+    "YLLGKFSQK",
+    "YLYVELATK",
+    "YMNGETSTK",
+    "YTYKHPIYL",
+    "YVYQHPHTY"
+   ],
+   "pre2021_assay": {
+    "AIITPVVFY": [
+     "binding_other"
+    ],
+    "AIMQVFFGY": [
+     "binding_other"
+    ],
+    "AINSEMFLL": [
+     "binding_other"
+    ],
+    "AISDYDYYR": [
+     "binding_other"
+    ],
+    "ALAETSYVK": [
+     "binding_other"
+    ],
+    "ALILAYSNK": [
+     "binding_other"
+    ],
+    "ALWPPVREK": [
+     "ms_elution"
+    ],
+    "AMFQDPQER": [
+     "binding_other"
+    ],
+    "AMYDKGPFR": [
+     "ms_elution"
+    ],
+    "ANCSSISIK": [
+     "binding_other"
+    ],
+    "ATAEKCLHK": [
+     "ms_elution"
+    ],
+    "ATEQPLTAK": [
+     "ms_elution"
+    ],
+    "ATLSICSPK": [
+     "ms_elution"
+    ],
+    "AVAELWLQH": [
+     "ms_elution"
+    ],
+    "AVALPLQTK": [
+     "ms_elution"
+    ],
+    "AVASRVLGR": [
+     "ms_elution"
+    ],
+    "AVGSGPFFK": [
+     "binding_other"
+    ],
+    "AVRYNSTLK": [
+     "ms_elution"
+    ],
+    "AVSTFAMVK": [
+     "ms_elution"
+    ],
+    "AVYETPTAH": [
+     "ms_elution"
+    ],
+    "DISKLTNFK": [
+     "binding_other"
+    ],
+    "EIRHRSGIQ": [
+     "binding_other"
+    ],
+    "ELEDHITQK": [
+     "ms_elution"
+    ],
+    "EQLSKYVEK": [
+     "binding_other"
+    ],
+    "FKDLFVVYR": [
+     "binding_other"
+    ],
+    "FLCPTFTLK": [
+     "binding_other"
+    ],
+    "GLIGLPGLK": [
+     "ms_elution"
+    ],
+    "GLMLAFEPK": [
+     "binding_other"
+    ],
+    "GLSEKLLAY": [
+     "ms_elution"
+    ],
+    "GTMTGMLYK": [
+     "ms_elution"
+    ],
+    "GTTEVNGLY": [
+     "binding_other"
+    ],
+    "GTYGHLVSH": [
+     "ms_elution"
+    ],
+    "GVAPFTIAR": [
+     "ms_elution"
+    ],
+    "GVFGFPLGR": [
+     "ms_elution"
+    ],
+    "GVYGSFASK": [
+     "ms_elution"
+    ],
+    "GVYPSFMSR": [
+     "binding_other"
+    ],
+    "HAFDAPTLY": [
+     "binding_other"
+    ],
+    "HIGKPSTIR": [
+     "ms_elution"
+    ],
+    "HVSGRVVMK": [
+     "ms_elution"
+    ],
+    "IIAASASVK": [
+     "ms_elution"
+    ],
+    "IINVKQFAK": [
+     "ms_elution"
+    ],
+    "ILARRPTPK": [
+     "binding_other"
+    ],
+    "ILFNNAVKK": [
+     "ms_elution"
+    ],
+    "ILMGSTLRK": [
+     "ms_elution"
+    ],
+    "IQKGMFVVK": [
+     "binding_other"
+    ],
+    "IQTGRVLTK": [
+     "ms_elution"
+    ],
+    "ISIRPRVTK": [
+     "binding_other"
+    ],
+    "ISNKKVLPK": [
+     "ms_elution"
+    ],
+    "ITAGYNRYY": [
+     "binding_other"
+    ],
+    "ITSPVVTQK": [
+     "ms_elution"
+    ],
+    "IVFMWAIHH": [
+     "binding_other"
+    ],
+    "IVGKVIGTK": [
+     "ms_elution"
+    ],
+    "IYSRHKIYK": [
+     "ms_elution"
+    ],
+    "KGNVSALVK": [
+     "binding_other"
+    ],
+    "KIAPESAIK": [
+     "ms_elution"
+    ],
+    "KIDNNPFAK": [
+     "ms_elution"
+    ],
+    "KIIQKALQK": [
+     "ms_elution"
+    ],
+    "KIMEYYEKK": [
+     "ms_elution"
+    ],
+    "KIMKDILEK": [
+     "ms_elution"
+    ],
+    "KIRLGFHWK": [
+     "binding_other"
+    ],
+    "KISENKFLK": [
+     "ms_elution"
+    ],
+    "KIYKDQMEY": [
+     "ms_elution"
+    ],
+    "KKIHHDLTK": [
+     "ms_elution"
+    ],
+    "KLFMEMNQK": [
+     "ms_elution"
+    ],
+    "KLGDIMGVK": [
+     "ms_elution"
+    ],
+    "KLGYRPHAK": [
+     "ms_elution"
+    ],
+    "KLHSQGVLK": [
+     "ms_elution"
+    ],
+    "KLKVVITSK": [
+     "ms_elution"
+    ],
+    "KLLEVWFSR": [
+     "ms_elution"
+    ],
+    "KLLPNGFTK": [
+     "ms_elution"
+    ],
+    "KLLTDVNAK": [
+     "ms_elution"
+    ],
+    "KLLVPSLMK": [
+     "ms_elution"
+    ],
+    "KLQQVMQAK": [
+     "ms_elution"
+    ],
+    "KLTPPHSAR": [
+     "binding_other"
+    ],
+    "KLWSVHGQK": [
+     "ms_elution"
+    ],
+    "KMARAGLGK": [
+     "binding_other"
+    ],
+    "KNEQLPAKK": [
+     "ms_elution"
+    ],
+    "KQNYKILHK": [
+     "ms_elution"
+    ],
+    "KQRLQQLFK": [
+     "ms_elution"
+    ],
+    "KQSSKALQR": [
+     "binding_other"
+    ],
+    "KSFDKNLYR": [
+     "ms_elution"
+    ],
+    "KSYEHQTPF": [
+     "binding_other"
+    ],
+    "KTDGSFLVH": [
+     "ms_elution"
+    ],
+    "KTKVPEVTK": [
+     "ms_elution"
+    ],
+    "KTLGPILKK": [
+     "ms_elution"
+    ],
+    "KTTLFHTFK": [
+     "binding_other"
+    ],
+    "KTYGEIFEK": [
+     "ms_elution"
+    ],
+    "KVHKALSAK": [
+     "ms_elution"
+    ],
+    "KVKPPSVLK": [
+     "ms_elution"
+    ],
+    "LIAATAITK": [
+     "binding_other"
+    ],
+    "LKAQALTQK": [
+     "ms_elution"
+    ],
+    "LLFASMGFK": [
+     "binding_other"
+    ],
+    "LLWFHISCL": [
+     "binding_other"
+    ],
+    "LMRTNFLIK": [
+     "binding_other"
+    ],
+    "LSLPKVFLK": [
+     "ms_elution"
+    ],
+    "LSYRYVTKP": [
+     "ms_elution"
+    ],
+    "LTAEAFGFK": [
+     "ms_elution"
+    ],
+    "LVCFPSTQR": [
+     "binding_other"
+    ],
+    "LVKGGVEVL": [
+     "binding_other"
+    ],
+    "LVKMINHLK": [
+     "binding_other"
+    ],
+    "MGYWIESSK": [
+     "binding_other"
+    ],
+    "MLFEPRSLK": [
+     "ms_elution"
+    ],
+    "MMHEFFGPR": [
+     "binding_other"
+    ],
+    "MSAPPAEYK": [
+     "binding_other"
+    ],
+    "MSHLKVALY": [
+     "binding_other"
+    ],
+    "MTMLIKAFK": [
+     "binding_other"
+    ],
+    "NATFFIFNK": [
+     "binding_other"
+    ],
+    "NSISARALK": [
+     "binding_other"
+    ],
+    "NTFPNITLK": [
+     "binding_other"
+    ],
+    "PPFLQVVPE": [
+     "ms_elution"
+    ],
+    "QIAVIAIFK": [
+     "ms_elution"
+    ],
+    "QIYSTCVSK": [
+     "ms_elution"
+    ],
+    "QLFGKSTVK": [
+     "ms_elution"
+    ],
+    "QLFYLPAKK": [
+     "ms_elution"
+    ],
+    "QLYPRNFLR": [
+     "ms_elution"
+    ],
+    "QLYSYPARR": [
+     "ms_elution"
+    ],
+    "QSPVALRLP": [
+     "ms_elution"
+    ],
+    "QTCRLLLSY": [
+     "ms_elution"
+    ],
+    "QTNPTYLAK": [
+     "ms_elution"
+    ],
+    "QTRSSLLLK": [
+     "ms_elution"
+    ],
+    "QTSGTLGAK": [
+     "ms_elution"
+    ],
+    "QVAEVTLAK": [
+     "ms_elution"
+    ],
+    "QVSPRITFK": [
+     "ms_elution"
+    ],
+    "RIDGPTGQK": [
+     "ms_elution"
+    ],
+    "RISFSTSPR": [
+     "ms_elution"
+    ],
+    "RIYSHIAPY": [
+     "binding_other"
+    ],
+    "RKYDTPKTK": [
+     "ms_elution"
+    ],
+    "RLAGLGALK": [
+     "ms_elution"
+    ],
+    "RLFASRLYY": [
+     "ms_elution"
+    ],
+    "RLFGGLLRR": [
+     "ms_elution"
+    ],
+    "RLFLFQIQK": [
+     "ms_elution"
+    ],
+    "RLFSFKVTK": [
+     "ms_elution"
+    ],
+    "RLGPSGLLY": [
+     "ms_elution"
+    ],
+    "RLMEIYQEK": [
+     "ms_elution"
+    ],
+    "RLNSSTIKY": [
+     "ms_elution"
+    ],
+    "RLNSWFQHR": [
+     "ms_elution"
+    ],
+    "RLPKEVLLK": [
+     "ms_elution"
+    ],
+    "RLPPTPASK": [
+     "ms_elution"
+    ],
+    "RLQEWKALK": [
+     "ms_elution"
+    ],
+    "RLSLKFFQK": [
+     "ms_elution"
+    ],
+    "RLWLGKNYK": [
+     "ms_elution"
+    ],
+    "RLYPTPRVR": [
+     "ms_elution"
+    ],
+    "RMFNAENGK": [
+     "ms_elution"
+    ],
+    "RQASPLVHR": [
+     "ms_elution"
+    ],
+    "RSFKDLLKK": [
+     "binding_other"
+    ],
+    "RSIAMLKSK": [
+     "binding_other"
+    ],
+    "RSSMKLLSY": [
+     "binding_other"
+    ],
+    "RTAGPGGSR": [
+     "ms_elution"
+    ],
+    "RTAPLLLSY": [
+     "ms_elution"
+    ],
+    "RTMVKTLEY": [
+     "ms_elution"
+    ],
+    "RTVLKFFQK": [
+     "ms_elution"
+    ],
+    "RVCEKMALY": [
+     "binding_other"
+    ],
+    "RVFNNYMPY": [
+     "binding_other"
+    ],
+    "RVNKGTGVK": [
+     "binding_other"
+    ],
+    "RVTSQFLVK": [
+     "ms_elution"
+    ],
+    "RVYAHDAQH": [
+     "binding_other"
+    ],
+    "SFIISTLNK": [
+     "binding_other"
+    ],
+    "SIADSLKSK": [
+     "ms_elution"
+    ],
+    "SIIPSGPLK": [
+     "binding_other"
+    ],
+    "SLFLSKYFK": [
+     "ms_elution"
+    ],
+    "SLGHGLINK": [
+     "ms_elution"
+    ],
+    "SLLERVLMK": [
+     "binding_other",
+     "ms_elution"
+    ],
+    "SMFDEVSTK": [
+     "binding_other"
+    ],
+    "SQFTDEEYR": [
+     "binding_other"
+    ],
+    "SQIRRFNLR": [
+     "binding_other"
+    ],
+    "SSAHWPIFK": [
+     "ms_elution"
+    ],
+    "SSYPPAVNK": [
+     "ms_elution"
+    ],
+    "STFNVFVGK": [
+     "ms_elution"
+    ],
+    "STHDLMLLR": [
+     "binding_other"
+    ],
+    "STSRVRLFY": [
+     "ms_elution"
+    ],
+    "STYEKALGY": [
+     "ms_elution"
+    ],
+    "SVAQLLLSK": [
+     "ms_elution"
+    ],
+    "SVLQEPPAK": [
+     "ms_elution"
+    ],
+    "SVNENGLGK": [
+     "ms_elution"
+    ],
+    "SVSNVVITK": [
+     "ms_elution"
+    ],
+    "TFVNFNSVK": [
+     "binding_other"
+    ],
+    "TIHSSGAAK": [
+     "binding_other"
+    ],
+    "TLAQVLLPK": [
+     "ms_elution"
+    ],
+    "TLLESFLFY": [
+     "binding_other"
+    ],
+    "TLSLDYAWK": [
+     "binding_other"
+    ],
+    "TPHVQVAGK": [
+     "ms_elution"
+    ],
+    "TSILQALLK": [
+     "ms_elution"
+    ],
+    "TTIPTNLFR": [
+     "binding_other"
+    ],
+    "TTSDFFVNY": [
+     "binding_other"
+    ],
+    "TVANAVFVK": [
+     "ms_elution"
+    ],
+    "TVGSAISRK": [
+     "ms_elution"
+    ],
+    "VAFAPLLKK": [
+     "ms_elution"
+    ],
+    "VAWTSSFPK": [
+     "ms_elution"
+    ],
+    "VLGGVLKTK": [
+     "ms_elution"
+    ],
+    "VLKGVHSHK": [
+     "ms_elution"
+    ],
+    "VLSAATETY": [
+     "binding_other"
+    ],
+    "VSGQPMEGK": [
+     "binding_other"
+    ],
+    "VTAPPARNR": [
+     "ms_elution"
+    ],
+    "VVFSTSDGK": [
+     "binding_other"
+    ],
+    "VVGADGVGK": [
+     "ms_elution"
+    ],
+    "VVMAYVGIK": [
+     "binding_other"
+    ],
+    "VVSGTPIRR": [
+     "ms_elution"
+    ],
+    "VVYCKPTSK": [
+     "ms_elution"
+    ],
+    "VVYRGTTTY": [
+     "binding_other"
+    ],
+    "YVYFTNELK": [
+     "ms_elution"
+    ]
+   },
+   "post2022_assay": {
+    "AILTKISLK": [
+     "ms_elution"
+    ],
+    "AISSTVLGK": [
+     "ms_elution"
+    ],
+    "ALFPHIMTY": [
+     "binding_other"
+    ],
+    "ALHGGWTTK": [
+     "binding_other",
+     "ms_elution"
+    ],
+    "ALLARALVH": [
+     "ms_elution"
+    ],
+    "ALLELSKKR": [
+     "ms_elution"
+    ],
+    "ALLPAVREK": [
+     "ms_elution"
+    ],
+    "ALLTKHTRK": [
+     "ms_elution"
+    ],
+    "ALPPVSPLK": [
+     "ms_elution"
+    ],
+    "ALSSNVILH": [
+     "ms_elution"
+    ],
+    "ALWKIGFFK": [
+     "ms_elution"
+    ],
+    "ALYKLGFFK": [
+     "ms_elution"
+    ],
+    "ATFPDTLTY": [
+     "ms_elution"
+    ],
+    "ATKTPMSQK": [
+     "ms_elution"
+    ],
+    "ATSLPVTSR": [
+     "ms_elution"
+    ],
+    "AVHFPAIQY": [
+     "ms_elution"
+    ],
+    "AVNRKTIDY": [
+     "ms_elution"
+    ],
+    "DDFRTKFET": [
+     "binding_other"
+    ],
+    "DLGALLANS": [
+     "ms_elution"
+    ],
+    "DVSLTACKV": [
+     "ms_elution"
+    ],
+    "ELGPRLKGK": [
+     "ms_elution"
+    ],
+    "ELGTQPATQ": [
+     "ms_elution"
+    ],
+    "GAFSDGLAH": [
+     "ms_elution"
+    ],
+    "GAFYKAFVK": [
+     "ms_elution"
+    ],
+    "GLFAKQVQK": [
+     "ms_elution"
+    ],
+    "GLLDSPALK": [
+     "ms_elution"
+    ],
+    "GLRQIAAPK": [
+     "ms_elution"
+    ],
+    "GMGTLLLSK": [
+     "ms_elution"
+    ],
+    "GTFIRTIQY": [
+     "ms_elution"
+    ],
+    "GVYPNVCYH": [
+     "ms_elution"
+    ],
+    "GVYYHKNNK": [
+     "binding_other"
+    ],
+    "HAYSVTGAK": [
+     "ms_elution"
+    ],
+    "HICTHAFFK": [
+     "ms_elution"
+    ],
+    "HILDSSRQK": [
+     "ms_elution"
+    ],
+    "HIYTPISCK": [
+     "ms_elution"
+    ],
+    "HLSGYIPPK": [
+     "ms_elution"
+    ],
+    "HTSFAWLLK": [
+     "ms_elution"
+    ],
+    "HVYKHILTF": [
+     "binding_other"
+    ],
+    "IIHGTASYK": [
+     "ms_elution"
+    ],
+    "IIMCEPIQH": [
+     "ms_elution"
+    ],
+    "IIYTGGKPY": [
+     "ms_elution"
+    ],
+    "ILLEQILQK": [
+     "ms_elution"
+    ],
+    "ILNSSTEEK": [
+     "ms_elution"
+    ],
+    "ILRNPVTNK": [
+     "ms_elution"
+    ],
+    "ILSPSMASK": [
+     "ms_elution"
+    ],
+    "IQNAKTLEK": [
+     "ms_elution"
+    ],
+    "IVLAQLITK": [
+     "ms_elution"
+    ],
+    "IVMVPSLIK": [
+     "ms_elution"
+    ],
+    "KCYGVSPTK": [
+     "binding_other"
+    ],
+    "KIFPVPLKF": [
+     "binding_other"
+    ],
+    "KIFSKQQGK": [
+     "ms_elution"
+    ],
+    "KIKDRYLLK": [
+     "ms_elution"
+    ],
+    "KILEKPLEK": [
+     "ms_elution"
+    ],
+    "KILPEVKEK": [
+     "binding_other",
+     "ms_elution"
+    ],
+    "KIPAVTYPK": [
+     "ms_elution"
+    ],
+    "KLAPPTTIR": [
+     "ms_elution"
+    ],
+    "KLDDLVRPY": [
+     "ms_elution"
+    ],
+    "KLDSQVSPK": [
+     "ms_elution"
+    ],
+    "KLFDRKILK": [
+     "ms_elution"
+    ],
+    "KLIPDSIGK": [
+     "ms_elution"
+    ],
+    "KLLGTVIQY": [
+     "ms_elution"
+    ],
+    "KLNSFITQY": [
+     "ms_elution"
+    ],
+    "KLQETIEQK": [
+     "ms_elution"
+    ],
+    "KLSSLPFQK": [
+     "ms_elution"
+    ],
+    "KLTVENSPK": [
+     "ms_elution"
+    ],
+    "KLYPGLSSY": [
+     "ms_elution"
+    ],
+    "KLYPGPILM": [
+     "binding_other"
+    ],
+    "KMFPEVKEK": [
+     "binding_other",
+     "ms_elution"
+    ],
+    "KMRQMWNNK": [
+     "ms_elution"
+    ],
+    "KQDGNTATV": [
+     "binding_other"
+    ],
+    "KQFDVTLYF": [
+     "binding_other"
+    ],
+    "KQFKHTLSM": [
+     "binding_other"
+    ],
+    "KRFDNPVLP": [
+     "binding_other"
+    ],
+    "KSFFQIMFK": [
+     "ms_elution"
+    ],
+    "KSGIQFLKK": [
+     "ms_elution"
+    ],
+    "KSTNLVKNK": [
+     "binding_other"
+    ],
+    "KTFLRTLVR": [
+     "ms_elution"
+    ],
+    "KTFVGTPYY": [
+     "ms_elution"
+    ],
+    "KTREEQIQK": [
+     "ms_elution"
+    ],
+    "KTVYSILRH": [
+     "ms_elution"
+    ],
+    "KVFYPNSNK": [
+     "ms_elution"
+    ],
+    "KVIEPVGNR": [
+     "ms_elution"
+    ],
+    "KVLKCWNYR": [
+     "binding_other"
+    ],
+    "KVLSVIGLK": [
+     "ms_elution"
+    ],
+    "KVRVITLVK": [
+     "ms_elution"
+    ],
+    "KVYSIPHQM": [
+     "binding_other"
+    ],
+    "LAGGIIGVK": [
+     "ms_elution"
+    ],
+    "LFPHQPLSR": [
+     "ms_elution"
+    ],
+    "LIKIETWHK": [
+     "ms_elution"
+    ],
+    "LLDKILRQK": [
+     "ms_elution"
+    ],
+    "LLFDPISSK": [
+     "ms_elution"
+    ],
+    "LLWSVPIAK": [
+     "binding_other"
+    ],
+    "LLYDIVFKH": [
+     "ms_elution"
+    ],
+    "LLYDLVTEK": [
+     "ms_elution"
+    ],
+    "LLYIIETQK": [
+     "ms_elution"
+    ],
+    "LMDKPLTFR": [
+     "ms_elution"
+    ],
+    "LRDGITAGK": [
+     "ms_elution"
+    ],
+    "LSYLNVTRK": [
+     "ms_elution"
+    ],
+    "LTAAPPSSK": [
+     "ms_elution"
+    ],
+    "LTFASTLSH": [
+     "ms_elution"
+    ],
+    "LVSQGVVNQ": [
+     "ms_elution"
+    ],
+    "MLYTPQEMK": [
+     "ms_elution"
+    ],
+    "MVLAAVLLK": [
+     "ms_elution"
+    ],
+    "NQFNSAIGK": [
+     "binding_other"
+    ],
+    "QLILDPIFK": [
+     "ms_elution"
+    ],
+    "QVYRSVLIK": [
+     "ms_elution"
+    ],
+    "RAVSPSNPK": [
+     "ms_elution"
+    ],
+    "RFAFRASLK": [
+     "ms_elution"
+    ],
+    "RIAVVLLDK": [
+     "ms_elution"
+    ],
+    "RILRQTLFR": [
+     "ms_elution"
+    ],
+    "RIWDVKTGK": [
+     "ms_elution"
+    ],
+    "RIYGPPHQF": [
+     "binding_other"
+    ],
+    "RLAEWKATK": [
+     "ms_elution"
+    ],
+    "RLAKDLFLY": [
+     "ms_elution"
+    ],
+    "RLAVHPLLK": [
+     "ms_elution"
+    ],
+    "RLAWALALR": [
+     "ms_elution"
+    ],
+    "RLDETMLVK": [
+     "ms_elution"
+    ],
+    "RLDLPKIRK": [
+     "ms_elution"
+    ],
+    "RLDSTYSQK": [
+     "ms_elution"
+    ],
+    "RLEMSCLSK": [
+     "binding_other"
+    ],
+    "RLEPPFRPK": [
+     "ms_elution"
+    ],
+    "RLFGHITEY": [
+     "binding_other"
+    ],
+    "RLGLPLQQY": [
+     "ms_elution"
+    ],
+    "RLKELVVPK": [
+     "ms_elution"
+    ],
+    "RLLEYVYTH": [
+     "ms_elution"
+    ],
+    "RLLQAFLER": [
+     "ms_elution"
+    ],
+    "RLLSVFMSR": [
+     "ms_elution"
+    ],
+    "RLLTVPFEK": [
+     "ms_elution"
+    ],
+    "RLLYDIVFK": [
+     "ms_elution"
+    ],
+    "RLMDKPHSY": [
+     "binding_other"
+    ],
+    "RLMGLEALK": [
+     "ms_elution"
+    ],
+    "RLQPSPLFH": [
+     "ms_elution"
+    ],
+    "RLSSDQIAK": [
+     "ms_elution"
+    ],
+    "RLTAALILK": [
+     "ms_elution"
+    ],
+    "RLTDKIVRK": [
+     "ms_elution"
+    ],
+    "RLTIAILRH": [
+     "ms_elution"
+    ],
+    "RLTWASHEK": [
+     "ms_elution"
+    ],
+    "RMFADYLAH": [
+     "ms_elution"
+    ],
+    "RMFGPPLTF": [
+     "binding_other"
+    ],
+    "RMRANPLAY": [
+     "ms_elution"
+    ],
+    "RMYDRHYLF": [
+     "binding_other"
+    ],
+    "RMYHKVITF": [
+     "binding_other"
+    ],
+    "RSFGSRTTK": [
+     "ms_elution"
+    ],
+    "RSLGSPLLH": [
+     "ms_elution"
+    ],
+    "RSSLVITTK": [
+     "ms_elution"
+    ],
+    "RTLMLKVYK": [
+     "binding_other"
+    ],
+    "RTQKKYFAK": [
+     "ms_elution"
+    ],
+    "RTTTKLLDR": [
+     "binding_other"
+    ],
+    "RTYEREALK": [
+     "ms_elution"
+    ],
+    "RVAYMILRH": [
+     "ms_elution"
+    ],
+    "RVEEVLSGK": [
+     "ms_elution"
+    ],
+    "RVLGTLLKK": [
+     "ms_elution"
+    ],
+    "RVLHQALLH": [
+     "ms_elution"
+    ],
+    "RVLMKLFIK": [
+     "ms_elution"
+    ],
+    "RVWCGYKNK": [
+     "ms_elution"
+    ],
+    "SFHPGLNPL": [
+     "ms_elution"
+    ],
+    "SGYKINVQK": [
+     "ms_elution"
+    ],
+    "SINLNAINK": [
+     "ms_elution"
+    ],
+    "SLADQAANK": [
+     "ms_elution"
+    ],
+    "SLRDVFQLY": [
+     "ms_elution"
+    ],
+    "SLSELQISY": [
+     "ms_elution"
+    ],
+    "SLSPGAHQK": [
+     "ms_elution"
+    ],
+    "SLSVPIIIK": [
+     "ms_elution"
+    ],
+    "SMFEVILTR": [
+     "ms_elution"
+    ],
+    "SMFYDGWAK": [
+     "binding_other"
+    ],
+    "SMSPNLLNR": [
+     "ms_elution"
+    ],
+    "SPADKTNVK": [
+     "ms_elution"
+    ],
+    "SVWTQPPSV": [
+     "binding_other",
+     "ms_elution"
+    ],
+    "TFRPLFFKL": [
+     "ms_elution"
+    ],
+    "TILNRIISK": [
+     "ms_elution"
+    ],
+    "TILRRVLAK": [
+     "ms_elution"
+    ],
+    "TSFREVLEK": [
+     "ms_elution"
+    ],
+    "TTLSVTKRS": [
+     "ms_elution"
+    ],
+    "TVAWFPLYY": [
+     "ms_elution"
+    ],
+    "TVLSELKLK": [
+     "ms_elution"
+    ],
+    "TVSSLAIRK": [
+     "ms_elution"
+    ],
+    "TYRNLINKL": [
+     "ms_elution"
+    ],
+    "VANTVIQTK": [
+     "ms_elution"
+    ],
+    "VGREPVLSK": [
+     "ms_elution"
+    ],
+    "VILKEWSAY": [
+     "ms_elution"
+    ],
+    "VLDVPLTVK": [
+     "ms_elution"
+    ],
+    "VLEDHTLAH": [
+     "ms_elution"
+    ],
+    "VLLEHSVKK": [
+     "ms_elution"
+    ],
+    "VLLTRSENK": [
+     "ms_elution"
+    ],
+    "VLSPADKTN": [
+     "ms_elution"
+    ],
+    "VLYLQARFT": [
+     "ms_elution"
+    ],
+    "VNLLRELKH": [
+     "ms_elution"
+    ],
+    "VQHFWGVLK": [
+     "ms_elution"
+    ],
+    "VVGASGVGK": [
+     "binding_other"
+    ],
+    "VVLGVTQFK": [
+     "ms_elution"
+    ],
+    "VVRPSVASK": [
+     "binding_other"
+    ],
+    "VVYFLSKEK": [
+     "ms_elution"
+    ],
+    "VYDHQGIFK": [
+     "ms_elution"
+    ],
+    "VYRNPESFK": [
+     "ms_elution"
+    ],
+    "YLISKYIRK": [
+     "ms_elution"
+    ],
+    "YLLGKFSQK": [
+     "ms_elution"
+    ],
+    "YLYVELATK": [
+     "ms_elution"
+    ],
+    "YMNGETSTK": [
+     "ms_elution"
+    ],
+    "YTYKHPIYL": [
+     "binding_other"
+    ],
+    "YVYQHPHTY": [
+     "binding_other"
+    ]
+   },
+   "counts": {
+    "pool_pre2021": 6961,
+    "pool_post2022_all_minyr": 1253,
+    "pool_post2022_unseen": 680,
+    "sampled_pre2021": 200,
+    "sampled_pre2021_in_corpus": 157,
+    "sampled_pre2021_ms": 130,
+    "sampled_pre2021_binding": 71,
+    "sampled_post2022_unseen": 200,
+    "sampled_post2022_in_corpus": 0,
+    "sampled_post2022_ms": 170,
+    "sampled_post2022_binding": 34
+   }
+  },
+  "HLA-B*07:02": {
+   "pre2021": [
+    "APAEQQRLL",
+    "APAIHQIVL",
+    "APARPVNCL",
+    "APAVPALRL",
+    "APGEPGSAF",
+    "APGQPGTIL",
+    "APIEHIASM",
+    "APKRNTSAL",
+    "APLLRKVYL",
+    "APLQRSQSL",
+    "APNERPYSL",
+    "APRAPLRLL",
+    "APRDPIPYL",
+    "APRKPGIFP",
+    "APSARQGIL",
+    "APTGSGKTL",
+    "APYFLGSSF",
+    "AWDEVGDEF",
+    "AYEPLASFL",
+    "CPGYRWMCL",
+    "DLFKDIQSL",
+    "DPMKARVVL",
+    "EPWDIRNLL",
+    "ERGVRLHPL",
+    "ERLWTPSSI",
+    "FHPARPFLL",
+    "FIAPTGHSL",
+    "FLKNRFEAL",
+    "FPAERHNPT",
+    "FPANNIVKF",
+    "FPKDTAYVL",
+    "FPMAVKLFI",
+    "FPSSVRIHL",
+    "FPVEKQLDL",
+    "FPVRPQVPI",
+    "FYEETTQEL",
+    "GPCALRFTS",
+    "GPDYPRQSI",
+    "GPISRVIVF",
+    "GPMGAGNSV",
+    "GPNRSFLSL",
+    "GPRDHSVQL",
+    "GPRGRGLAA",
+    "GPRNVLLFL",
+    "HFDGFVVEV",
+    "HPARKLLSL",
+    "HPLSNPAEL",
+    "HPQKVTKFM",
+    "HPSDRPLML",
+    "HWDPQEVTL",
+    "HYDMNTASL",
+    "IFDVLPNFF",
+    "IPHTDGEKL",
+    "IPREVIERL",
+    "IPRNFPLAL",
+    "KPAKPQPKM",
+    "KPAVPTVAS",
+    "KPGPQPRAL",
+    "KPHPVTVTT",
+    "KPKAPALRF",
+    "KPKPHTPSL",
+    "KPLEPVSTV",
+    "KPLPTVPSL",
+    "KPNPASWIL",
+    "KPRELVLVI",
+    "KPSAEFITL",
+    "KPVPRIAEL",
+    "KPVVPSVPM",
+    "KVRAVGQRL",
+    "KVSKDKRAL",
+    "LAKAIITPI",
+    "LFSSPPVIL",
+    "LNDLVQPPL",
+    "LPAAPGQSI",
+    "LPDETANLL",
+    "LPDRSHPKL",
+    "LPKEVHIGL",
+    "LPKMDITGL",
+    "LPKPKAKTL",
+    "LPNNVKTAV",
+    "LPQFATAAT",
+    "LPQGIVPAL",
+    "LPQKMKGKL",
+    "LPRDRFKRT",
+    "LPRELAEAV",
+    "LPRLPIPKL",
+    "LPRLSLNGV",
+    "LPRQVHRWL",
+    "LPSIPGTSI",
+    "LPVFDKEEL",
+    "LWDSAVSHF",
+    "LYSTPLTTL",
+    "MFDIVGTHL",
+    "MIRWLGGIL",
+    "MPSHPHLPF",
+    "MPSLTLACL",
+    "NFDEENAYF",
+    "NPIQTMTEV",
+    "NPRRVSILL",
+    "NPRTPLSDL",
+    "PANTRYLFL",
+    "PGIRDHESL",
+    "PGLCKLTAL",
+    "PSASHFSQL",
+    "QFPTPEAVL",
+    "QPAGHAIHV",
+    "QPHQLWTTL",
+    "QPILRFLQL",
+    "QPITPGPSI",
+    "QPLIPGSSL",
+    "QPQHPGWPG",
+    "QWDLTTQQI",
+    "RAKDFSLIL",
+    "RARQDSVSL",
+    "RARQKGCTL",
+    "RPAKGADSF",
+    "RPAPAAPLL",
+    "RPARALGAL",
+    "RPDRLLAMA",
+    "RPHGRTVRL",
+    "RPKHVVVKF",
+    "RPLHSLSVL",
+    "RPPRFALTW",
+    "RPQDRQFLL",
+    "RPQPVLPLL",
+    "RPRWLDART",
+    "RPSIRTTAW",
+    "RPSLFRQTV",
+    "RPSTSTAVF",
+    "RPTFYRQGL",
+    "RPVLQATFL",
+    "RPVPWNALL",
+    "RPYKPVVLL",
+    "RRWIAPHPL",
+    "RVAYKRHVL",
+    "SFDLVAQMI",
+    "SIAEGRISL",
+    "SPAGPLSAL",
+    "SPAQNAQQL",
+    "SPDILADIF",
+    "SPDSGVYEM",
+    "SPESVKATL",
+    "SPMALFLKM",
+    "SPNYKLNTM",
+    "SPPDPWGRL",
+    "SPQGPSPVL",
+    "SPRAGLQPL",
+    "SPRDSTKAI",
+    "SPRGGYGHL",
+    "SPRLAEARL",
+    "SPRTPPQRF",
+    "SPSYRKATL",
+    "SPTWPPKVL",
+    "SPVYDIREL",
+    "SVPEPAAGI",
+    "SYDVFQLEF",
+    "TFEDVAVHF",
+    "TPAFLPSSL",
+    "TPAPPASTL",
+    "TPDTGRILS",
+    "TPSSLGPSL",
+    "TPTIPHCSM",
+    "TPYEYPYTL",
+    "TSDPALLSF",
+    "VFDFHAEDV",
+    "VFNEATSSF",
+    "VFPGQVAQL",
+    "VLDDKDYFL",
+    "VPAESAAVL",
+    "VPATATASI",
+    "VPDERRYSL",
+    "VPEEARPAL",
+    "VPGTGKSTL",
+    "VPKAPGLGL",
+    "VPLGAGIAL",
+    "VPMERELSF",
+    "VPNNKITVV",
+    "VPNYNLIVM",
+    "VPPPVSAAL",
+    "VPRVLGSSV",
+    "VPSHKSPVL",
+    "VPTKATLEV",
+    "VPTSWSHAM",
+    "VVRPPFNML",
+    "WLWVSSSDM",
+    "WPEIVGAIV",
+    "YLAGAGLAF",
+    "YPEKIQASL",
+    "YPETLGRLL",
+    "YPHVTQADL",
+    "YPIEFPMEL",
+    "YPITGVKSL",
+    "YPLHEQHGM",
+    "YPNSHTHYF",
+    "YPNVGKSSF",
+    "YPRRFSTLL",
+    "YPSEKRGEL",
+    "YPTRPHIAA",
+    "YPYEHSYGL",
+    "YTRYQTLEL"
+   ],
+   "post2022_unseen": [
+    "AARAVTDSI",
+    "APAKSPKIL",
+    "APAPQRPLT",
+    "APCSGTGVI",
+    "APFPGKKHL",
+    "APIIPTPVL",
+    "APKLRPVST",
+    "APPGLGPIL",
+    "APRGPFPRL",
+    "APRIAHNII",
+    "APRWDQRTF",
+    "APSELLRKF",
+    "APSGTVPVL",
+    "APSHLKVEL",
+    "APSHSTSLL",
+    "APSIQIQEL",
+    "APTSPLGHL",
+    "AVRAASGIL",
+    "CPKTHTKEF",
+    "EPAFHRGDL",
+    "EPAPPVLVL",
+    "EPHGHGPSL",
+    "EPLSGEEAL",
+    "EPRCPSHSM",
+    "EVTDLRRTL",
+    "FAMQMAYRF",
+    "FIRHVVATL",
+    "FPASPGATL",
+    "FPEPRKHAL",
+    "FPKKSGPVV",
+    "FPQATGLSV",
+    "FPQIEGSAL",
+    "FPQSRKDIL",
+    "FPQVPGGAV",
+    "FPSEHFGKL",
+    "GCPVPKAEL",
+    "GIKHKLRYI",
+    "GPAQVPREL",
+    "GPASSAYAL",
+    "GPQRFSSAV",
+    "GVRKGDRIL",
+    "HPHLPRALM",
+    "HPIPNRPVL",
+    "HPKLLAKAL",
+    "HPLARTLAL",
+    "HPLSLGSVL",
+    "HPLVRTSKV",
+    "HPRDDRYFL",
+    "HPSIRTLSA",
+    "HTEQLQMSR",
+    "IARSIARAL",
+    "IPAPGKRIL",
+    "IPFSNKHSL",
+    "IPQPDLTKL",
+    "IPRTVGQEK",
+    "IVRSSRTTL",
+    "KLRHVGSNL",
+    "KLRSLASTL",
+    "KNRLPANSL",
+    "KPASFFKET",
+    "KPHLKLARV",
+    "KPKIESPKL",
+    "KPNGQYQIL",
+    "KPRDGFHLV",
+    "KPRLLHGTL",
+    "KPRQKRTAT",
+    "KPSAIDKCL",
+    "KPSALPSKL",
+    "KPSKELAEL",
+    "KPTFTKQQI",
+    "LIERERSAL",
+    "LLLRFPYAA",
+    "LLPEAKKPR",
+    "LPAEEGKTL",
+    "LPAEVRETL",
+    "LPDERLKKL",
+    "LPDVRKKSL",
+    "LPEDTTSVL",
+    "LPELQQNPL",
+    "LPGRDRLAI",
+    "LPKAAKTPL",
+    "LPPPQHGAI",
+    "LPQIPGKLL",
+    "LPQTLQPPL",
+    "LPRGHRLEL",
+    "LPRHRDTGI",
+    "LPRPWALTF",
+    "LPRRIHESL",
+    "LPRRSSFRL",
+    "LPSDPFTHL",
+    "LPSFPGHTI",
+    "LPTAGRLTI",
+    "LPTAGRLTL",
+    "LPTRALAAL",
+    "LPVLRSGHV",
+    "LVRVGHSEL",
+    "LVYAADPAM",
+    "MPILTIITL",
+    "NAGRGLVRL",
+    "NIRALLSTL",
+    "NIRQLSREL",
+    "NPLFTGQAL",
+    "PDQTRIVAL",
+    "PRDKSLYLT",
+    "PSSIRTKAL",
+    "QPDPQRPQM",
+    "QPDTVQDAL",
+    "QPRVPGERQ",
+    "QPSLGACVV",
+    "QPVKSFPTM",
+    "RAFSQPGTI",
+    "RIDWGRSQL",
+    "RLEEDRQSL",
+    "RPAKPEDLF",
+    "RPASSFAHI",
+    "RPDDYLYSL",
+    "RPDRVGSEL",
+    "RPDVEHSKM",
+    "RPDVKHSKF",
+    "RPEIRKPEV",
+    "RPEQPFIVL",
+    "RPISERFFL",
+    "RPISLGHVV",
+    "RPKASKETV",
+    "RPKDVPGTL",
+    "RPLEGVKLI",
+    "RPLPTSTNV",
+    "RPLQSSALL",
+    "RPQNRDSIL",
+    "RPQTTLEQL",
+    "RPRFDVSLV",
+    "RPRFERNKL",
+    "RPRNIIQRI",
+    "RPSLYRRIL",
+    "RPTEKTIFI",
+    "RPTKDSYTL",
+    "RPTKLKSLI",
+    "RPTLPRFAL",
+    "RPVLRLREI",
+    "RTEELNREV",
+    "RVAPRFSIL",
+    "RVDISRSQL",
+    "RVKGPVGSL",
+    "RVREKLEAL",
+    "RVRVPWQGL",
+    "SPAGRQQLL",
+    "SPAPERLPA",
+    "SPAPQGVTV",
+    "SPDHRHIYL",
+    "SPDSEVTSL",
+    "SPFLRQRVA",
+    "SPGVFPVTV",
+    "SPHEDTESF",
+    "SPHSGLHTI",
+    "SPIPERGDL",
+    "SPKREHLPL",
+    "SPLEFRLYL",
+    "SPLGQEKAL",
+    "SPLIKHPEV",
+    "SPQKTTLIL",
+    "SPQRWVQYL",
+    "SPRIKQLSF",
+    "SPRRARSVA",
+    "SPRVGISAV",
+    "SPSEYRLEI",
+    "SPSLLKAAL",
+    "SPTAYPKAL",
+    "SPTKKAVTF",
+    "SPTNEKTQL",
+    "SPVRPLSSL",
+    "SPVSRTLGL",
+    "TLMNARSEL",
+    "TPINLVRDL",
+    "TPLSDHEAL",
+    "TPQAGTALL",
+    "TPQRTTGAL",
+    "TPRFDSRVF",
+    "TPSLVTSSL",
+    "TPSPGKGSL",
+    "TPYRTPKSV",
+    "VLRNQGSSL",
+    "VPAPKLKEV",
+    "VPGLREQEL",
+    "VPHNPSSAV",
+    "VPKPGTAPT",
+    "VPQSGTLKL",
+    "VPRGPVLHI",
+    "VPRVQEVLL",
+    "VPSKFKEKL",
+    "VPSPHLSHL",
+    "VVRGLIVEL",
+    "WPHLPSPFL",
+    "YPDFSKGHL",
+    "YPDLERRDL",
+    "YPKRPNKPL",
+    "YPQRKPLVL",
+    "YPRLSQGFL",
+    "YPRTHAALL",
+    "YPSYPALII",
+    "YTRAYSEAL"
+   ],
+   "pre2021_assay": {
+    "APAEQQRLL": [
+     "ms_elution"
+    ],
+    "APAIHQIVL": [
+     "ms_elution"
+    ],
+    "APARPVNCL": [
+     "ms_elution"
+    ],
+    "APAVPALRL": [
+     "ms_elution"
+    ],
+    "APGEPGSAF": [
+     "ms_elution"
+    ],
+    "APGQPGTIL": [
+     "ms_elution"
+    ],
+    "APIEHIASM": [
+     "binding_other"
+    ],
+    "APKRNTSAL": [
+     "ms_elution"
+    ],
+    "APLLRKVYL": [
+     "ms_elution"
+    ],
+    "APLQRSQSL": [
+     "ms_elution"
+    ],
+    "APNERPYSL": [
+     "ms_elution"
+    ],
+    "APRAPLRLL": [
+     "ms_elution"
+    ],
+    "APRDPIPYL": [
+     "ms_elution"
+    ],
+    "APRKPGIFP": [
+     "ms_elution"
+    ],
+    "APSARQGIL": [
+     "ms_elution"
+    ],
+    "APTGSGKTL": [
+     "ms_elution"
+    ],
+    "APYFLGSSF": [
+     "ms_elution"
+    ],
+    "AWDEVGDEF": [
+     "ms_elution"
+    ],
+    "AYEPLASFL": [
+     "ms_elution"
+    ],
+    "CPGYRWMCL": [
+     "binding_other"
+    ],
+    "DLFKDIQSL": [
+     "ms_elution"
+    ],
+    "DPMKARVVL": [
+     "ms_elution"
+    ],
+    "EPWDIRNLL": [
+     "ms_elution"
+    ],
+    "ERGVRLHPL": [
+     "binding_other"
+    ],
+    "ERLWTPSSI": [
+     "ms_elution"
+    ],
+    "FHPARPFLL": [
+     "ms_elution"
+    ],
+    "FIAPTGHSL": [
+     "ms_elution"
+    ],
+    "FLKNRFEAL": [
+     "binding_other"
+    ],
+    "FPAERHNPT": [
+     "ms_elution"
+    ],
+    "FPANNIVKF": [
+     "ms_elution"
+    ],
+    "FPKDTAYVL": [
+     "ms_elution"
+    ],
+    "FPMAVKLFI": [
+     "binding_other"
+    ],
+    "FPSSVRIHL": [
+     "ms_elution"
+    ],
+    "FPVEKQLDL": [
+     "ms_elution"
+    ],
+    "FPVRPQVPI": [
+     "binding_other"
+    ],
+    "FYEETTQEL": [
+     "ms_elution"
+    ],
+    "GPCALRFTS": [
+     "binding_other"
+    ],
+    "GPDYPRQSI": [
+     "ms_elution"
+    ],
+    "GPISRVIVF": [
+     "ms_elution"
+    ],
+    "GPMGAGNSV": [
+     "ms_elution"
+    ],
+    "GPNRSFLSL": [
+     "ms_elution"
+    ],
+    "GPRDHSVQL": [
+     "ms_elution"
+    ],
+    "GPRGRGLAA": [
+     "ms_elution"
+    ],
+    "GPRNVLLFL": [
+     "ms_elution"
+    ],
+    "HFDGFVVEV": [
+     "ms_elution"
+    ],
+    "HPARKLLSL": [
+     "ms_elution"
+    ],
+    "HPLSNPAEL": [
+     "ms_elution"
+    ],
+    "HPQKVTKFM": [
+     "binding_other"
+    ],
+    "HPSDRPLML": [
+     "ms_elution"
+    ],
+    "HWDPQEVTL": [
+     "ms_elution"
+    ],
+    "HYDMNTASL": [
+     "ms_elution"
+    ],
+    "IFDVLPNFF": [
+     "ms_elution"
+    ],
+    "IPHTDGEKL": [
+     "ms_elution"
+    ],
+    "IPREVIERL": [
+     "ms_elution"
+    ],
+    "IPRNFPLAL": [
+     "ms_elution"
+    ],
+    "KPAKPQPKM": [
+     "ms_elution"
+    ],
+    "KPAVPTVAS": [
+     "ms_elution"
+    ],
+    "KPGPQPRAL": [
+     "ms_elution"
+    ],
+    "KPHPVTVTT": [
+     "ms_elution"
+    ],
+    "KPKAPALRF": [
+     "ms_elution"
+    ],
+    "KPKPHTPSL": [
+     "ms_elution"
+    ],
+    "KPLEPVSTV": [
+     "ms_elution"
+    ],
+    "KPLPTVPSL": [
+     "ms_elution"
+    ],
+    "KPNPASWIL": [
+     "ms_elution"
+    ],
+    "KPRELVLVI": [
+     "ms_elution"
+    ],
+    "KPSAEFITL": [
+     "ms_elution"
+    ],
+    "KPVPRIAEL": [
+     "ms_elution"
+    ],
+    "KPVVPSVPM": [
+     "ms_elution"
+    ],
+    "KVRAVGQRL": [
+     "ms_elution"
+    ],
+    "KVSKDKRAL": [
+     "ms_elution"
+    ],
+    "LAKAIITPI": [
+     "binding_other"
+    ],
+    "LFSSPPVIL": [
+     "ms_elution"
+    ],
+    "LNDLVQPPL": [
+     "ms_elution"
+    ],
+    "LPAAPGQSI": [
+     "ms_elution"
+    ],
+    "LPDETANLL": [
+     "ms_elution"
+    ],
+    "LPDRSHPKL": [
+     "ms_elution"
+    ],
+    "LPKEVHIGL": [
+     "ms_elution"
+    ],
+    "LPKMDITGL": [
+     "ms_elution"
+    ],
+    "LPKPKAKTL": [
+     "ms_elution"
+    ],
+    "LPNNVKTAV": [
+     "ms_elution"
+    ],
+    "LPQFATAAT": [
+     "binding_other"
+    ],
+    "LPQGIVPAL": [
+     "ms_elution"
+    ],
+    "LPQKMKGKL": [
+     "ms_elution"
+    ],
+    "LPRDRFKRT": [
+     "binding_other"
+    ],
+    "LPRELAEAV": [
+     "ms_elution"
+    ],
+    "LPRLPIPKL": [
+     "ms_elution"
+    ],
+    "LPRLSLNGV": [
+     "ms_elution"
+    ],
+    "LPRQVHRWL": [
+     "ms_elution"
+    ],
+    "LPSIPGTSI": [
+     "binding_other"
+    ],
+    "LPVFDKEEL": [
+     "ms_elution"
+    ],
+    "LWDSAVSHF": [
+     "ms_elution"
+    ],
+    "LYSTPLTTL": [
+     "ms_elution"
+    ],
+    "MFDIVGTHL": [
+     "ms_elution"
+    ],
+    "MIRWLGGIL": [
+     "binding_other"
+    ],
+    "MPSHPHLPF": [
+     "ms_elution"
+    ],
+    "MPSLTLACL": [
+     "binding_other"
+    ],
+    "NFDEENAYF": [
+     "ms_elution"
+    ],
+    "NPIQTMTEV": [
+     "ms_elution"
+    ],
+    "NPRRVSILL": [
+     "ms_elution"
+    ],
+    "NPRTPLSDL": [
+     "ms_elution"
+    ],
+    "PANTRYLFL": [
+     "ms_elution"
+    ],
+    "PGIRDHESL": [
+     "ms_elution"
+    ],
+    "PGLCKLTAL": [
+     "ms_elution"
+    ],
+    "PSASHFSQL": [
+     "ms_elution"
+    ],
+    "QFPTPEAVL": [
+     "ms_elution"
+    ],
+    "QPAGHAIHV": [
+     "ms_elution"
+    ],
+    "QPHQLWTTL": [
+     "binding_other"
+    ],
+    "QPILRFLQL": [
+     "ms_elution"
+    ],
+    "QPITPGPSI": [
+     "ms_elution"
+    ],
+    "QPLIPGSSL": [
+     "ms_elution"
+    ],
+    "QPQHPGWPG": [
+     "ms_elution"
+    ],
+    "QWDLTTQQI": [
+     "ms_elution"
+    ],
+    "RAKDFSLIL": [
+     "ms_elution"
+    ],
+    "RARQDSVSL": [
+     "ms_elution"
+    ],
+    "RARQKGCTL": [
+     "binding_other"
+    ],
+    "RPAKGADSF": [
+     "ms_elution"
+    ],
+    "RPAPAAPLL": [
+     "ms_elution"
+    ],
+    "RPARALGAL": [
+     "ms_elution"
+    ],
+    "RPDRLLAMA": [
+     "ms_elution"
+    ],
+    "RPHGRTVRL": [
+     "ms_elution"
+    ],
+    "RPKHVVVKF": [
+     "ms_elution"
+    ],
+    "RPLHSLSVL": [
+     "ms_elution"
+    ],
+    "RPPRFALTW": [
+     "ms_elution"
+    ],
+    "RPQDRQFLL": [
+     "ms_elution"
+    ],
+    "RPQPVLPLL": [
+     "ms_elution"
+    ],
+    "RPRWLDART": [
+     "binding_other"
+    ],
+    "RPSIRTTAW": [
+     "ms_elution"
+    ],
+    "RPSLFRQTV": [
+     "ms_elution"
+    ],
+    "RPSTSTAVF": [
+     "ms_elution"
+    ],
+    "RPTFYRQGL": [
+     "binding_other"
+    ],
+    "RPVLQATFL": [
+     "ms_elution"
+    ],
+    "RPVPWNALL": [
+     "ms_elution"
+    ],
+    "RPYKPVVLL": [
+     "ms_elution"
+    ],
+    "RRWIAPHPL": [
+     "binding_other"
+    ],
+    "RVAYKRHVL": [
+     "ms_elution"
+    ],
+    "SFDLVAQMI": [
+     "ms_elution"
+    ],
+    "SIAEGRISL": [
+     "ms_elution"
+    ],
+    "SPAGPLSAL": [
+     "ms_elution"
+    ],
+    "SPAQNAQQL": [
+     "ms_elution"
+    ],
+    "SPDILADIF": [
+     "ms_elution"
+    ],
+    "SPDSGVYEM": [
+     "ms_elution"
+    ],
+    "SPESVKATL": [
+     "ms_elution"
+    ],
+    "SPMALFLKM": [
+     "ms_elution"
+    ],
+    "SPNYKLNTM": [
+     "ms_elution"
+    ],
+    "SPPDPWGRL": [
+     "ms_elution"
+    ],
+    "SPQGPSPVL": [
+     "ms_elution"
+    ],
+    "SPRAGLQPL": [
+     "ms_elution"
+    ],
+    "SPRDSTKAI": [
+     "ms_elution"
+    ],
+    "SPRGGYGHL": [
+     "ms_elution"
+    ],
+    "SPRLAEARL": [
+     "ms_elution"
+    ],
+    "SPRTPPQRF": [
+     "ms_elution"
+    ],
+    "SPSYRKATL": [
+     "ms_elution"
+    ],
+    "SPTWPPKVL": [
+     "ms_elution"
+    ],
+    "SPVYDIREL": [
+     "ms_elution"
+    ],
+    "SVPEPAAGI": [
+     "binding_other"
+    ],
+    "SYDVFQLEF": [
+     "ms_elution"
+    ],
+    "TFEDVAVHF": [
+     "ms_elution"
+    ],
+    "TPAFLPSSL": [
+     "ms_elution"
+    ],
+    "TPAPPASTL": [
+     "ms_elution"
+    ],
+    "TPDTGRILS": [
+     "ms_elution"
+    ],
+    "TPSSLGPSL": [
+     "ms_elution"
+    ],
+    "TPTIPHCSM": [
+     "ms_elution"
+    ],
+    "TPYEYPYTL": [
+     "ms_elution"
+    ],
+    "TSDPALLSF": [
+     "ms_elution"
+    ],
+    "VFDFHAEDV": [
+     "ms_elution"
+    ],
+    "VFNEATSSF": [
+     "ms_elution"
+    ],
+    "VFPGQVAQL": [
+     "ms_elution"
+    ],
+    "VLDDKDYFL": [
+     "ms_elution"
+    ],
+    "VPAESAAVL": [
+     "ms_elution"
+    ],
+    "VPATATASI": [
+     "binding_other"
+    ],
+    "VPDERRYSL": [
+     "ms_elution"
+    ],
+    "VPEEARPAL": [
+     "ms_elution"
+    ],
+    "VPGTGKSTL": [
+     "ms_elution"
+    ],
+    "VPKAPGLGL": [
+     "ms_elution"
+    ],
+    "VPLGAGIAL": [
+     "ms_elution"
+    ],
+    "VPMERELSF": [
+     "ms_elution"
+    ],
+    "VPNNKITVV": [
+     "ms_elution"
+    ],
+    "VPNYNLIVM": [
+     "binding_other"
+    ],
+    "VPPPVSAAL": [
+     "ms_elution"
+    ],
+    "VPRVLGSSV": [
+     "ms_elution"
+    ],
+    "VPSHKSPVL": [
+     "ms_elution"
+    ],
+    "VPTKATLEV": [
+     "ms_elution"
+    ],
+    "VPTSWSHAM": [
+     "binding_other"
+    ],
+    "VVRPPFNML": [
+     "binding_other"
+    ],
+    "WLWVSSSDM": [
+     "binding_other"
+    ],
+    "WPEIVGAIV": [
+     "binding_other"
+    ],
+    "YLAGAGLAF": [
+     "binding_other"
+    ],
+    "YPEKIQASL": [
+     "ms_elution"
+    ],
+    "YPETLGRLL": [
+     "ms_elution"
+    ],
+    "YPHVTQADL": [
+     "ms_elution"
+    ],
+    "YPIEFPMEL": [
+     "ms_elution"
+    ],
+    "YPITGVKSL": [
+     "binding_other"
+    ],
+    "YPLHEQHGM": [
+     "binding_other"
+    ],
+    "YPNSHTHYF": [
+     "ms_elution"
+    ],
+    "YPNVGKSSF": [
+     "ms_elution"
+    ],
+    "YPRRFSTLL": [
+     "ms_elution"
+    ],
+    "YPSEKRGEL": [
+     "ms_elution"
+    ],
+    "YPTRPHIAA": [
+     "ms_elution"
+    ],
+    "YPYEHSYGL": [
+     "ms_elution"
+    ],
+    "YTRYQTLEL": [
+     "ms_elution"
+    ]
+   },
+   "post2022_assay": {
+    "AARAVTDSI": [
+     "ms_elution"
+    ],
+    "APAKSPKIL": [
+     "ms_elution"
+    ],
+    "APAPQRPLT": [
+     "ms_elution"
+    ],
+    "APCSGTGVI": [
+     "ms_elution"
+    ],
+    "APFPGKKHL": [
+     "ms_elution"
+    ],
+    "APIIPTPVL": [
+     "ms_elution"
+    ],
+    "APKLRPVST": [
+     "ms_elution"
+    ],
+    "APPGLGPIL": [
+     "ms_elution"
+    ],
+    "APRGPFPRL": [
+     "ms_elution"
+    ],
+    "APRIAHNII": [
+     "ms_elution"
+    ],
+    "APRWDQRTF": [
+     "ms_elution"
+    ],
+    "APSELLRKF": [
+     "ms_elution"
+    ],
+    "APSGTVPVL": [
+     "ms_elution"
+    ],
+    "APSHLKVEL": [
+     "ms_elution"
+    ],
+    "APSHSTSLL": [
+     "ms_elution"
+    ],
+    "APSIQIQEL": [
+     "ms_elution"
+    ],
+    "APTSPLGHL": [
+     "ms_elution"
+    ],
+    "AVRAASGIL": [
+     "ms_elution"
+    ],
+    "CPKTHTKEF": [
+     "ms_elution"
+    ],
+    "EPAFHRGDL": [
+     "ms_elution"
+    ],
+    "EPAPPVLVL": [
+     "ms_elution"
+    ],
+    "EPHGHGPSL": [
+     "ms_elution"
+    ],
+    "EPLSGEEAL": [
+     "ms_elution"
+    ],
+    "EPRCPSHSM": [
+     "binding_other"
+    ],
+    "EVTDLRRTL": [
+     "binding_other"
+    ],
+    "FAMQMAYRF": [
+     "binding_other"
+    ],
+    "FIRHVVATL": [
+     "ms_elution"
+    ],
+    "FPASPGATL": [
+     "ms_elution"
+    ],
+    "FPEPRKHAL": [
+     "ms_elution"
+    ],
+    "FPKKSGPVV": [
+     "ms_elution"
+    ],
+    "FPQATGLSV": [
+     "ms_elution"
+    ],
+    "FPQIEGSAL": [
+     "ms_elution"
+    ],
+    "FPQSRKDIL": [
+     "ms_elution"
+    ],
+    "FPQVPGGAV": [
+     "ms_elution"
+    ],
+    "FPSEHFGKL": [
+     "ms_elution"
+    ],
+    "GCPVPKAEL": [
+     "ms_elution"
+    ],
+    "GIKHKLRYI": [
+     "ms_elution"
+    ],
+    "GPAQVPREL": [
+     "ms_elution"
+    ],
+    "GPASSAYAL": [
+     "ms_elution"
+    ],
+    "GPQRFSSAV": [
+     "ms_elution"
+    ],
+    "GVRKGDRIL": [
+     "ms_elution"
+    ],
+    "HPHLPRALM": [
+     "binding_other"
+    ],
+    "HPIPNRPVL": [
+     "ms_elution"
+    ],
+    "HPKLLAKAL": [
+     "ms_elution"
+    ],
+    "HPLARTLAL": [
+     "ms_elution"
+    ],
+    "HPLSLGSVL": [
+     "ms_elution"
+    ],
+    "HPLVRTSKV": [
+     "binding_other"
+    ],
+    "HPRDDRYFL": [
+     "ms_elution"
+    ],
+    "HPSIRTLSA": [
+     "ms_elution"
+    ],
+    "HTEQLQMSR": [
+     "binding_other"
+    ],
+    "IARSIARAL": [
+     "ms_elution"
+    ],
+    "IPAPGKRIL": [
+     "ms_elution"
+    ],
+    "IPFSNKHSL": [
+     "ms_elution"
+    ],
+    "IPQPDLTKL": [
+     "ms_elution"
+    ],
+    "IPRTVGQEK": [
+     "ms_elution"
+    ],
+    "IVRSSRTTL": [
+     "ms_elution"
+    ],
+    "KLRHVGSNL": [
+     "ms_elution"
+    ],
+    "KLRSLASTL": [
+     "ms_elution"
+    ],
+    "KNRLPANSL": [
+     "ms_elution"
+    ],
+    "KPASFFKET": [
+     "ms_elution"
+    ],
+    "KPHLKLARV": [
+     "ms_elution"
+    ],
+    "KPKIESPKL": [
+     "ms_elution"
+    ],
+    "KPNGQYQIL": [
+     "ms_elution"
+    ],
+    "KPRDGFHLV": [
+     "ms_elution"
+    ],
+    "KPRLLHGTL": [
+     "ms_elution"
+    ],
+    "KPRQKRTAT": [
+     "binding_other"
+    ],
+    "KPSAIDKCL": [
+     "binding_other"
+    ],
+    "KPSALPSKL": [
+     "ms_elution"
+    ],
+    "KPSKELAEL": [
+     "ms_elution"
+    ],
+    "KPTFTKQQI": [
+     "ms_elution"
+    ],
+    "LIERERSAL": [
+     "ms_elution"
+    ],
+    "LLLRFPYAA": [
+     "ms_elution"
+    ],
+    "LLPEAKKPR": [
+     "ms_elution"
+    ],
+    "LPAEEGKTL": [
+     "ms_elution"
+    ],
+    "LPAEVRETL": [
+     "ms_elution"
+    ],
+    "LPDERLKKL": [
+     "ms_elution"
+    ],
+    "LPDVRKKSL": [
+     "ms_elution"
+    ],
+    "LPEDTTSVL": [
+     "ms_elution"
+    ],
+    "LPELQQNPL": [
+     "ms_elution"
+    ],
+    "LPGRDRLAI": [
+     "ms_elution"
+    ],
+    "LPKAAKTPL": [
+     "ms_elution"
+    ],
+    "LPPPQHGAI": [
+     "ms_elution"
+    ],
+    "LPQIPGKLL": [
+     "ms_elution"
+    ],
+    "LPQTLQPPL": [
+     "ms_elution"
+    ],
+    "LPRGHRLEL": [
+     "ms_elution"
+    ],
+    "LPRHRDTGI": [
+     "ms_elution"
+    ],
+    "LPRPWALTF": [
+     "ms_elution"
+    ],
+    "LPRRIHESL": [
+     "ms_elution"
+    ],
+    "LPRRSSFRL": [
+     "ms_elution"
+    ],
+    "LPSDPFTHL": [
+     "ms_elution"
+    ],
+    "LPSFPGHTI": [
+     "ms_elution"
+    ],
+    "LPTAGRLTI": [
+     "ms_elution"
+    ],
+    "LPTAGRLTL": [
+     "ms_elution"
+    ],
+    "LPTRALAAL": [
+     "ms_elution"
+    ],
+    "LPVLRSGHV": [
+     "ms_elution"
+    ],
+    "LVRVGHSEL": [
+     "ms_elution"
+    ],
+    "LVYAADPAM": [
+     "binding_other"
+    ],
+    "MPILTIITL": [
+     "binding_other"
+    ],
+    "NAGRGLVRL": [
+     "ms_elution"
+    ],
+    "NIRALLSTL": [
+     "ms_elution"
+    ],
+    "NIRQLSREL": [
+     "ms_elution"
+    ],
+    "NPLFTGQAL": [
+     "ms_elution"
+    ],
+    "PDQTRIVAL": [
+     "ms_elution"
+    ],
+    "PRDKSLYLT": [
+     "ms_elution"
+    ],
+    "PSSIRTKAL": [
+     "ms_elution"
+    ],
+    "QPDPQRPQM": [
+     "ms_elution"
+    ],
+    "QPDTVQDAL": [
+     "ms_elution"
+    ],
+    "QPRVPGERQ": [
+     "ms_elution"
+    ],
+    "QPSLGACVV": [
+     "ms_elution"
+    ],
+    "QPVKSFPTM": [
+     "ms_elution"
+    ],
+    "RAFSQPGTI": [
+     "ms_elution"
+    ],
+    "RIDWGRSQL": [
+     "ms_elution"
+    ],
+    "RLEEDRQSL": [
+     "ms_elution"
+    ],
+    "RPAKPEDLF": [
+     "ms_elution"
+    ],
+    "RPASSFAHI": [
+     "ms_elution"
+    ],
+    "RPDDYLYSL": [
+     "ms_elution"
+    ],
+    "RPDRVGSEL": [
+     "ms_elution"
+    ],
+    "RPDVEHSKM": [
+     "binding_other"
+    ],
+    "RPDVKHSKF": [
+     "binding_other"
+    ],
+    "RPEIRKPEV": [
+     "ms_elution"
+    ],
+    "RPEQPFIVL": [
+     "ms_elution"
+    ],
+    "RPISERFFL": [
+     "ms_elution"
+    ],
+    "RPISLGHVV": [
+     "ms_elution"
+    ],
+    "RPKASKETV": [
+     "ms_elution"
+    ],
+    "RPKDVPGTL": [
+     "ms_elution"
+    ],
+    "RPLEGVKLI": [
+     "binding_other"
+    ],
+    "RPLPTSTNV": [
+     "ms_elution"
+    ],
+    "RPLQSSALL": [
+     "ms_elution"
+    ],
+    "RPQNRDSIL": [
+     "ms_elution"
+    ],
+    "RPQTTLEQL": [
+     "ms_elution"
+    ],
+    "RPRFDVSLV": [
+     "ms_elution"
+    ],
+    "RPRFERNKL": [
+     "ms_elution"
+    ],
+    "RPRNIIQRI": [
+     "ms_elution"
+    ],
+    "RPSLYRRIL": [
+     "ms_elution"
+    ],
+    "RPTEKTIFI": [
+     "ms_elution"
+    ],
+    "RPTKDSYTL": [
+     "ms_elution"
+    ],
+    "RPTKLKSLI": [
+     "ms_elution"
+    ],
+    "RPTLPRFAL": [
+     "ms_elution"
+    ],
+    "RPVLRLREI": [
+     "ms_elution"
+    ],
+    "RTEELNREV": [
+     "binding_other"
+    ],
+    "RVAPRFSIL": [
+     "ms_elution"
+    ],
+    "RVDISRSQL": [
+     "ms_elution"
+    ],
+    "RVKGPVGSL": [
+     "ms_elution"
+    ],
+    "RVREKLEAL": [
+     "ms_elution"
+    ],
+    "RVRVPWQGL": [
+     "ms_elution"
+    ],
+    "SPAGRQQLL": [
+     "ms_elution"
+    ],
+    "SPAPERLPA": [
+     "ms_elution"
+    ],
+    "SPAPQGVTV": [
+     "ms_elution"
+    ],
+    "SPDHRHIYL": [
+     "ms_elution"
+    ],
+    "SPDSEVTSL": [
+     "ms_elution"
+    ],
+    "SPFLRQRVA": [
+     "ms_elution"
+    ],
+    "SPGVFPVTV": [
+     "ms_elution"
+    ],
+    "SPHEDTESF": [
+     "ms_elution"
+    ],
+    "SPHSGLHTI": [
+     "ms_elution"
+    ],
+    "SPIPERGDL": [
+     "ms_elution"
+    ],
+    "SPKREHLPL": [
+     "ms_elution"
+    ],
+    "SPLEFRLYL": [
+     "ms_elution"
+    ],
+    "SPLGQEKAL": [
+     "ms_elution"
+    ],
+    "SPLIKHPEV": [
+     "ms_elution"
+    ],
+    "SPQKTTLIL": [
+     "ms_elution"
+    ],
+    "SPQRWVQYL": [
+     "ms_elution"
+    ],
+    "SPRIKQLSF": [
+     "ms_elution"
+    ],
+    "SPRRARSVA": [
+     "binding_other"
+    ],
+    "SPRVGISAV": [
+     "ms_elution"
+    ],
+    "SPSEYRLEI": [
+     "ms_elution"
+    ],
+    "SPSLLKAAL": [
+     "ms_elution"
+    ],
+    "SPTAYPKAL": [
+     "ms_elution"
+    ],
+    "SPTKKAVTF": [
+     "ms_elution"
+    ],
+    "SPTNEKTQL": [
+     "ms_elution"
+    ],
+    "SPVRPLSSL": [
+     "ms_elution"
+    ],
+    "SPVSRTLGL": [
+     "ms_elution"
+    ],
+    "TLMNARSEL": [
+     "ms_elution"
+    ],
+    "TPINLVRDL": [
+     "ms_elution"
+    ],
+    "TPLSDHEAL": [
+     "ms_elution"
+    ],
+    "TPQAGTALL": [
+     "ms_elution"
+    ],
+    "TPQRTTGAL": [
+     "ms_elution"
+    ],
+    "TPRFDSRVF": [
+     "ms_elution"
+    ],
+    "TPSLVTSSL": [
+     "ms_elution"
+    ],
+    "TPSPGKGSL": [
+     "ms_elution"
+    ],
+    "TPYRTPKSV": [
+     "ms_elution"
+    ],
+    "VLRNQGSSL": [
+     "ms_elution"
+    ],
+    "VPAPKLKEV": [
+     "ms_elution"
+    ],
+    "VPGLREQEL": [
+     "ms_elution"
+    ],
+    "VPHNPSSAV": [
+     "ms_elution"
+    ],
+    "VPKPGTAPT": [
+     "ms_elution"
+    ],
+    "VPQSGTLKL": [
+     "ms_elution"
+    ],
+    "VPRGPVLHI": [
+     "ms_elution"
+    ],
+    "VPRVQEVLL": [
+     "ms_elution"
+    ],
+    "VPSKFKEKL": [
+     "ms_elution"
+    ],
+    "VPSPHLSHL": [
+     "ms_elution"
+    ],
+    "VVRGLIVEL": [
+     "ms_elution"
+    ],
+    "WPHLPSPFL": [
+     "ms_elution"
+    ],
+    "YPDFSKGHL": [
+     "ms_elution"
+    ],
+    "YPDLERRDL": [
+     "ms_elution"
+    ],
+    "YPKRPNKPL": [
+     "ms_elution"
+    ],
+    "YPQRKPLVL": [
+     "ms_elution"
+    ],
+    "YPRLSQGFL": [
+     "ms_elution"
+    ],
+    "YPRTHAALL": [
+     "ms_elution"
+    ],
+    "YPSYPALII": [
+     "ms_elution"
+    ],
+    "YTRAYSEAL": [
+     "ms_elution"
+    ]
+   },
+   "counts": {
+    "pool_pre2021": 11303,
+    "pool_post2022_all_minyr": 1359,
+    "pool_post2022_unseen": 930,
+    "sampled_pre2021": 200,
+    "sampled_pre2021_in_corpus": 156,
+    "sampled_pre2021_ms": 171,
+    "sampled_pre2021_binding": 29,
+    "sampled_post2022_unseen": 200,
+    "sampled_post2022_in_corpus": 0,
+    "sampled_post2022_ms": 185,
+    "sampled_post2022_binding": 15
+   }
+  },
+  "HLA-B*44:03": {
+   "pre2021": [
+    "AEAERLLLI",
+    "AEAHAKVRL",
+    "AEAHARIHL",
+    "AEDQRTSTY",
+    "AEEEIMKKI",
+    "AEFKRDLEW",
+    "AEGAYQVRL",
+    "AEGGGDRQL",
+    "AEIAAKDKL",
+    "AEIDSIHQL",
+    "AEIIKNDLW",
+    "AEINQKWNL",
+    "AEKECKIEY",
+    "AELHPSSFW",
+    "AELNGKDGF",
+    "AELPLDYKF",
+    "AELQTYLRQ",
+    "AEMQWKRDY",
+    "AENELNQSY",
+    "AENGFQDNY",
+    "AENSYVETL",
+    "AEQGRLCGY",
+    "AEQYFSTLY",
+    "AESAVVLDL",
+    "AESLFKESY",
+    "AESSMKNSF",
+    "AESYRIQTY",
+    "AETDLPVVF",
+    "AETEALSKL",
+    "AETGSVKDF",
+    "AETLLLSVF",
+    "AEVAGQFVI",
+    "AEVAKNEFM",
+    "AEVGVWDNY",
+    "AEVKVGYRA",
+    "AEVLDLRRL",
+    "AEWEWKAGF",
+    "AEYLIKEGY",
+    "AQLRFIQAW",
+    "DEAESLKLW",
+    "DENSTQKRL",
+    "DESDYALRY",
+    "DESGIVAEF",
+    "EDAALFKAW",
+    "EEAEIIRKY",
+    "EEALKYIGF",
+    "EEATFQQIY",
+    "EEATKPHTF",
+    "EEDDHHMEF",
+    "EEDEHSVNY",
+    "EEEQSQSRW",
+    "EEFWKLVDR",
+    "EEGGIRAYF",
+    "EEGHIGVYY",
+    "EEIERHLAY",
+    "EEINYLTRI",
+    "EEIPKIFQI",
+    "EEISHLISF",
+    "EEKTIIKKL",
+    "EELAQYQKW",
+    "EELFFDYRY",
+    "EELGDGLAM",
+    "EELGFRPEY",
+    "EELKFKTGL",
+    "EELLTSTGF",
+    "EELPHIHAF",
+    "EELTGFREL",
+    "EEMGHAETY",
+    "EEQAVRPKY",
+    "EERGFDKAY",
+    "EESAATQAL",
+    "EESDPKPAF",
+    "EESKGSATY",
+    "EESPENLFL",
+    "EETALAAFL",
+    "EETGIKSEF",
+    "EEVEAHQSW",
+    "EEVQRKLGF",
+    "EEYGYDDTY",
+    "GEAGVPAEF",
+    "GEFVTTIAY",
+    "GEGKISKDL",
+    "GEIGAIALD",
+    "GEIKVLQGF",
+    "GENSAVLHY",
+    "GESKAILLW",
+    "GEVALGNMY",
+    "GEVIDSVTW",
+    "HEEEKSYLW",
+    "IEADSRTLW",
+    "IVEPPTDLN",
+    "KEFEDFWEY",
+    "KEHDILSQL",
+    "KEKDERILW",
+    "KELAEFLTF",
+    "KEVAVTLIY",
+    "LEALPQESW",
+    "LEENQVKKY",
+    "LEESTIRHF",
+    "LEHSFIKRY",
+    "LESVVQERF",
+    "MEIDIPHVW",
+    "MEIRPVKEK",
+    "MELIDGISL",
+    "MERSPNISW",
+    "METDLYKLL",
+    "MEYFPTTRF",
+    "NENDIRVMF",
+    "NENSNIQVL",
+    "NEVRKVKKY",
+    "NEYESRSLW",
+    "NQIPFIIQY",
+    "PEIWLQLNT",
+    "PESASFQEY",
+    "QEAESAVRL",
+    "QEALIGQSF",
+    "QEAMDVKEF",
+    "QEEAAAQSF",
+    "QEGKNVIGL",
+    "QEHARHISF",
+    "QEIAEAQQL",
+    "QEIDGKSLL",
+    "QEIQLLAAV",
+    "QEISQELLY",
+    "QEKQLMKQY",
+    "QELLLANNW",
+    "QELLQTQDF",
+    "QELYFFHEL",
+    "QENSSGQSF",
+    "QEPFVFREF",
+    "QEPNVKETY",
+    "QEQGTHPKF",
+    "QESAEANKF",
+    "QESNVQLKL",
+    "QEVDDYHAF",
+    "QEVDLQQLI",
+    "QEVETSVTY",
+    "QEVHPLLTL",
+    "QEVHTLIKY",
+    "QEVLADIGF",
+    "QEVPEFRNY",
+    "QEWAEPNSF",
+    "REGAITFTW",
+    "REIEVPDQY",
+    "RELPGHTGY",
+    "RENDIKSYF",
+    "RENNNPVEF",
+    "RETEAALEF",
+    "SAISSVRLY",
+    "SDDGTVRIW",
+    "SEAESITSF",
+    "SEAPQDVTY",
+    "SEDAKSVHF",
+    "SEDEIKKAY",
+    "SEDTAKAGF",
+    "SEFALRPTF",
+    "SEFDRDAAM",
+    "SEFGKESTF",
+    "SEGGQSLRL",
+    "SEGLIKALF",
+    "SEIAKEQGF",
+    "SEIDCADKF",
+    "SEINIAPRI",
+    "SELKFNEYW",
+    "SEMEMAHLY",
+    "SENASVPSL",
+    "SENNIQTIF",
+    "SENQNAQRI",
+    "SESAGGFYY",
+    "SESALEKKL",
+    "SESAVFHGF",
+    "SESEDYNLY",
+    "SESTVSPRL",
+    "SESVTVNSF",
+    "SETATAIAY",
+    "SETGIIDVF",
+    "SETRTIYQF",
+    "SETTLQSTY",
+    "SEVGSVVSF",
+    "SEVGTDHKL",
+    "SEVKGLDAF",
+    "SIKTKSAEM",
+    "TDVYVNNEW",
+    "TEADLQYGY",
+    "TEALYPAFW",
+    "TEASALLYF",
+    "TEFQPHQLW",
+    "TEFSLPKFY",
+    "TEGQGAQKW",
+    "TEHSSVSEY",
+    "TEIDKPSQM",
+    "TELLLKEGF",
+    "TESDDLHTF",
+    "TEVYLEHRM",
+    "VEFGTILVY",
+    "VEGLSGATW",
+    "VESGRMWSW",
+    "VEVPEKEGY",
+    "YEEKTGNAW",
+    "YENEDQLLW"
+   ],
+   "post2022_unseen": [
+    "AENKAKIHM",
+    "ALDGRNSLM",
+    "FQTRAGCLI",
+    "FVFKNIDGY",
+    "FVVSTGYHF",
+    "IAMACLVGL",
+    "KAYNVTQAF",
+    "KQDGNTATV",
+    "LISGIEAQL",
+    "QEIATYRSL",
+    "QESASKEQY",
+    "QEYQRLMDI",
+    "RAMPNMLRI",
+    "RTKFETEQA",
+    "SEMARYLKE",
+    "TEQALRMSV",
+    "TLAETEARF",
+    "YEQYIKWPW",
+    "YVYSRVKNL"
+   ],
+   "pre2021_assay": {
+    "AEAERLLLI": [
+     "ms_elution"
+    ],
+    "AEAHAKVRL": [
+     "ms_elution"
+    ],
+    "AEAHARIHL": [
+     "ms_elution"
+    ],
+    "AEDQRTSTY": [
+     "ms_elution"
+    ],
+    "AEEEIMKKI": [
+     "ms_elution"
+    ],
+    "AEFKRDLEW": [
+     "ms_elution"
+    ],
+    "AEGAYQVRL": [
+     "ms_elution"
+    ],
+    "AEGGGDRQL": [
+     "ms_elution"
+    ],
+    "AEIAAKDKL": [
+     "ms_elution"
+    ],
+    "AEIDSIHQL": [
+     "ms_elution"
+    ],
+    "AEIIKNDLW": [
+     "ms_elution"
+    ],
+    "AEINQKWNL": [
+     "ms_elution"
+    ],
+    "AEKECKIEY": [
+     "ms_elution"
+    ],
+    "AELHPSSFW": [
+     "ms_elution"
+    ],
+    "AELNGKDGF": [
+     "ms_elution"
+    ],
+    "AELPLDYKF": [
+     "ms_elution"
+    ],
+    "AELQTYLRQ": [
+     "binding_other"
+    ],
+    "AEMQWKRDY": [
+     "ms_elution"
+    ],
+    "AENELNQSY": [
+     "ms_elution"
+    ],
+    "AENGFQDNY": [
+     "ms_elution"
+    ],
+    "AENSYVETL": [
+     "ms_elution"
+    ],
+    "AEQGRLCGY": [
+     "ms_elution"
+    ],
+    "AEQYFSTLY": [
+     "ms_elution"
+    ],
+    "AESAVVLDL": [
+     "ms_elution"
+    ],
+    "AESLFKESY": [
+     "ms_elution"
+    ],
+    "AESSMKNSF": [
+     "ms_elution"
+    ],
+    "AESYRIQTY": [
+     "ms_elution"
+    ],
+    "AETDLPVVF": [
+     "ms_elution"
+    ],
+    "AETEALSKL": [
+     "ms_elution"
+    ],
+    "AETGSVKDF": [
+     "ms_elution"
+    ],
+    "AETLLLSVF": [
+     "ms_elution"
+    ],
+    "AEVAGQFVI": [
+     "ms_elution"
+    ],
+    "AEVAKNEFM": [
+     "ms_elution"
+    ],
+    "AEVGVWDNY": [
+     "ms_elution"
+    ],
+    "AEVKVGYRA": [
+     "binding_other"
+    ],
+    "AEVLDLRRL": [
+     "ms_elution"
+    ],
+    "AEWEWKAGF": [
+     "ms_elution"
+    ],
+    "AEYLIKEGY": [
+     "ms_elution"
+    ],
+    "AQLRFIQAW": [
+     "ms_elution"
+    ],
+    "DEAESLKLW": [
+     "ms_elution"
+    ],
+    "DENSTQKRL": [
+     "ms_elution"
+    ],
+    "DESDYALRY": [
+     "ms_elution"
+    ],
+    "DESGIVAEF": [
+     "ms_elution"
+    ],
+    "EDAALFKAW": [
+     "ms_elution"
+    ],
+    "EEAEIIRKY": [
+     "ms_elution"
+    ],
+    "EEALKYIGF": [
+     "ms_elution"
+    ],
+    "EEATFQQIY": [
+     "ms_elution"
+    ],
+    "EEATKPHTF": [
+     "ms_elution"
+    ],
+    "EEDDHHMEF": [
+     "ms_elution"
+    ],
+    "EEDEHSVNY": [
+     "ms_elution"
+    ],
+    "EEEQSQSRW": [
+     "ms_elution"
+    ],
+    "EEFWKLVDR": [
+     "binding_other"
+    ],
+    "EEGGIRAYF": [
+     "ms_elution"
+    ],
+    "EEGHIGVYY": [
+     "ms_elution"
+    ],
+    "EEIERHLAY": [
+     "ms_elution"
+    ],
+    "EEINYLTRI": [
+     "ms_elution"
+    ],
+    "EEIPKIFQI": [
+     "ms_elution"
+    ],
+    "EEISHLISF": [
+     "ms_elution"
+    ],
+    "EEKTIIKKL": [
+     "ms_elution"
+    ],
+    "EELAQYQKW": [
+     "ms_elution"
+    ],
+    "EELFFDYRY": [
+     "ms_elution"
+    ],
+    "EELGDGLAM": [
+     "binding_other"
+    ],
+    "EELGFRPEY": [
+     "ms_elution"
+    ],
+    "EELKFKTGL": [
+     "ms_elution"
+    ],
+    "EELLTSTGF": [
+     "ms_elution"
+    ],
+    "EELPHIHAF": [
+     "ms_elution"
+    ],
+    "EELTGFREL": [
+     "ms_elution"
+    ],
+    "EEMGHAETY": [
+     "ms_elution"
+    ],
+    "EEQAVRPKY": [
+     "ms_elution"
+    ],
+    "EERGFDKAY": [
+     "ms_elution"
+    ],
+    "EESAATQAL": [
+     "ms_elution"
+    ],
+    "EESDPKPAF": [
+     "ms_elution"
+    ],
+    "EESKGSATY": [
+     "ms_elution"
+    ],
+    "EESPENLFL": [
+     "ms_elution"
+    ],
+    "EETALAAFL": [
+     "ms_elution"
+    ],
+    "EETGIKSEF": [
+     "ms_elution"
+    ],
+    "EEVEAHQSW": [
+     "ms_elution"
+    ],
+    "EEVQRKLGF": [
+     "ms_elution"
+    ],
+    "EEYGYDDTY": [
+     "ms_elution"
+    ],
+    "GEAGVPAEF": [
+     "ms_elution"
+    ],
+    "GEFVTTIAY": [
+     "ms_elution"
+    ],
+    "GEGKISKDL": [
+     "ms_elution"
+    ],
+    "GEIGAIALD": [
+     "binding_other"
+    ],
+    "GEIKVLQGF": [
+     "ms_elution"
+    ],
+    "GENSAVLHY": [
+     "ms_elution"
+    ],
+    "GESKAILLW": [
+     "ms_elution"
+    ],
+    "GEVALGNMY": [
+     "ms_elution"
+    ],
+    "GEVIDSVTW": [
+     "ms_elution"
+    ],
+    "HEEEKSYLW": [
+     "ms_elution"
+    ],
+    "IEADSRTLW": [
+     "ms_elution"
+    ],
+    "IVEPPTDLN": [
+     "ms_elution"
+    ],
+    "KEFEDFWEY": [
+     "ms_elution"
+    ],
+    "KEHDILSQL": [
+     "ms_elution"
+    ],
+    "KEKDERILW": [
+     "ms_elution"
+    ],
+    "KELAEFLTF": [
+     "ms_elution"
+    ],
+    "KEVAVTLIY": [
+     "ms_elution"
+    ],
+    "LEALPQESW": [
+     "ms_elution"
+    ],
+    "LEENQVKKY": [
+     "ms_elution"
+    ],
+    "LEESTIRHF": [
+     "ms_elution"
+    ],
+    "LEHSFIKRY": [
+     "ms_elution"
+    ],
+    "LESVVQERF": [
+     "ms_elution"
+    ],
+    "MEIDIPHVW": [
+     "ms_elution"
+    ],
+    "MEIRPVKEK": [
+     "binding_other"
+    ],
+    "MELIDGISL": [
+     "binding_other"
+    ],
+    "MERSPNISW": [
+     "ms_elution"
+    ],
+    "METDLYKLL": [
+     "ms_elution"
+    ],
+    "MEYFPTTRF": [
+     "ms_elution"
+    ],
+    "NENDIRVMF": [
+     "ms_elution"
+    ],
+    "NENSNIQVL": [
+     "ms_elution"
+    ],
+    "NEVRKVKKY": [
+     "ms_elution"
+    ],
+    "NEYESRSLW": [
+     "ms_elution"
+    ],
+    "NQIPFIIQY": [
+     "ms_elution"
+    ],
+    "PEIWLQLNT": [
+     "binding_other"
+    ],
+    "PESASFQEY": [
+     "ms_elution"
+    ],
+    "QEAESAVRL": [
+     "ms_elution"
+    ],
+    "QEALIGQSF": [
+     "ms_elution"
+    ],
+    "QEAMDVKEF": [
+     "ms_elution"
+    ],
+    "QEEAAAQSF": [
+     "ms_elution"
+    ],
+    "QEGKNVIGL": [
+     "ms_elution"
+    ],
+    "QEHARHISF": [
+     "ms_elution"
+    ],
+    "QEIAEAQQL": [
+     "ms_elution"
+    ],
+    "QEIDGKSLL": [
+     "ms_elution"
+    ],
+    "QEIQLLAAV": [
+     "binding_other"
+    ],
+    "QEISQELLY": [
+     "ms_elution"
+    ],
+    "QEKQLMKQY": [
+     "ms_elution"
+    ],
+    "QELLLANNW": [
+     "ms_elution"
+    ],
+    "QELLQTQDF": [
+     "ms_elution"
+    ],
+    "QELYFFHEL": [
+     "ms_elution"
+    ],
+    "QENSSGQSF": [
+     "ms_elution"
+    ],
+    "QEPFVFREF": [
+     "ms_elution"
+    ],
+    "QEPNVKETY": [
+     "ms_elution"
+    ],
+    "QEQGTHPKF": [
+     "ms_elution"
+    ],
+    "QESAEANKF": [
+     "ms_elution"
+    ],
+    "QESNVQLKL": [
+     "ms_elution"
+    ],
+    "QEVDDYHAF": [
+     "ms_elution"
+    ],
+    "QEVDLQQLI": [
+     "ms_elution"
+    ],
+    "QEVETSVTY": [
+     "ms_elution"
+    ],
+    "QEVHPLLTL": [
+     "ms_elution"
+    ],
+    "QEVHTLIKY": [
+     "ms_elution"
+    ],
+    "QEVLADIGF": [
+     "ms_elution"
+    ],
+    "QEVPEFRNY": [
+     "ms_elution"
+    ],
+    "QEWAEPNSF": [
+     "ms_elution"
+    ],
+    "REGAITFTW": [
+     "ms_elution"
+    ],
+    "REIEVPDQY": [
+     "ms_elution"
+    ],
+    "RELPGHTGY": [
+     "ms_elution"
+    ],
+    "RENDIKSYF": [
+     "ms_elution"
+    ],
+    "RENNNPVEF": [
+     "ms_elution"
+    ],
+    "RETEAALEF": [
+     "ms_elution"
+    ],
+    "SAISSVRLY": [
+     "ms_elution"
+    ],
+    "SDDGTVRIW": [
+     "ms_elution"
+    ],
+    "SEAESITSF": [
+     "ms_elution"
+    ],
+    "SEAPQDVTY": [
+     "ms_elution"
+    ],
+    "SEDAKSVHF": [
+     "ms_elution"
+    ],
+    "SEDEIKKAY": [
+     "ms_elution"
+    ],
+    "SEDTAKAGF": [
+     "ms_elution"
+    ],
+    "SEFALRPTF": [
+     "ms_elution"
+    ],
+    "SEFDRDAAM": [
+     "binding_other"
+    ],
+    "SEFGKESTF": [
+     "ms_elution"
+    ],
+    "SEGGQSLRL": [
+     "ms_elution"
+    ],
+    "SEGLIKALF": [
+     "ms_elution"
+    ],
+    "SEIAKEQGF": [
+     "ms_elution"
+    ],
+    "SEIDCADKF": [
+     "ms_elution"
+    ],
+    "SEINIAPRI": [
+     "ms_elution"
+    ],
+    "SELKFNEYW": [
+     "ms_elution"
+    ],
+    "SEMEMAHLY": [
+     "ms_elution"
+    ],
+    "SENASVPSL": [
+     "ms_elution"
+    ],
+    "SENNIQTIF": [
+     "ms_elution"
+    ],
+    "SENQNAQRI": [
+     "ms_elution"
+    ],
+    "SESAGGFYY": [
+     "ms_elution"
+    ],
+    "SESALEKKL": [
+     "ms_elution"
+    ],
+    "SESAVFHGF": [
+     "ms_elution"
+    ],
+    "SESEDYNLY": [
+     "ms_elution"
+    ],
+    "SESTVSPRL": [
+     "ms_elution"
+    ],
+    "SESVTVNSF": [
+     "ms_elution"
+    ],
+    "SETATAIAY": [
+     "ms_elution"
+    ],
+    "SETGIIDVF": [
+     "ms_elution"
+    ],
+    "SETRTIYQF": [
+     "ms_elution"
+    ],
+    "SETTLQSTY": [
+     "ms_elution"
+    ],
+    "SEVGSVVSF": [
+     "ms_elution"
+    ],
+    "SEVGTDHKL": [
+     "ms_elution"
+    ],
+    "SEVKGLDAF": [
+     "ms_elution"
+    ],
+    "SIKTKSAEM": [
+     "ms_elution"
+    ],
+    "TDVYVNNEW": [
+     "ms_elution"
+    ],
+    "TEADLQYGY": [
+     "ms_elution"
+    ],
+    "TEALYPAFW": [
+     "ms_elution"
+    ],
+    "TEASALLYF": [
+     "ms_elution"
+    ],
+    "TEFQPHQLW": [
+     "binding_other"
+    ],
+    "TEFSLPKFY": [
+     "ms_elution"
+    ],
+    "TEGQGAQKW": [
+     "ms_elution"
+    ],
+    "TEHSSVSEY": [
+     "ms_elution"
+    ],
+    "TEIDKPSQM": [
+     "ms_elution"
+    ],
+    "TELLLKEGF": [
+     "ms_elution"
+    ],
+    "TESDDLHTF": [
+     "ms_elution"
+    ],
+    "TEVYLEHRM": [
+     "binding_other"
+    ],
+    "VEFGTILVY": [
+     "ms_elution"
+    ],
+    "VEGLSGATW": [
+     "binding_other"
+    ],
+    "VESGRMWSW": [
+     "ms_elution"
+    ],
+    "VEVPEKEGY": [
+     "ms_elution"
+    ],
+    "YEEKTGNAW": [
+     "ms_elution"
+    ],
+    "YENEDQLLW": [
+     "ms_elution"
+    ]
+   },
+   "post2022_assay": {
+    "AENKAKIHM": [
+     "ms_elution"
+    ],
+    "ALDGRNSLM": [
+     "binding_other"
+    ],
+    "FQTRAGCLI": [
+     "binding_other"
+    ],
+    "FVFKNIDGY": [
+     "binding_other"
+    ],
+    "FVVSTGYHF": [
+     "binding_other"
+    ],
+    "IAMACLVGL": [
+     "binding_other"
+    ],
+    "KAYNVTQAF": [
+     "binding_other"
+    ],
+    "KQDGNTATV": [
+     "binding_other"
+    ],
+    "LISGIEAQL": [
+     "binding_other"
+    ],
+    "QEIATYRSL": [
+     "binding_other"
+    ],
+    "QESASKEQY": [
+     "ms_elution"
+    ],
+    "QEYQRLMDI": [
+     "binding_other"
+    ],
+    "RAMPNMLRI": [
+     "binding_other"
+    ],
+    "RTKFETEQA": [
+     "binding_other"
+    ],
+    "SEMARYLKE": [
+     "ms_elution"
+    ],
+    "TEQALRMSV": [
+     "binding_other"
+    ],
+    "TLAETEARF": [
+     "binding_other"
+    ],
+    "YEQYIKWPW": [
+     "binding_other"
+    ],
+    "YVYSRVKNL": [
+     "binding_other"
+    ]
+   },
+   "counts": {
+    "pool_pre2021": 4121,
+    "pool_post2022_all_minyr": 21,
+    "pool_post2022_unseen": 19,
+    "sampled_pre2021": 200,
+    "sampled_pre2021_in_corpus": 162,
+    "sampled_pre2021_ms": 187,
+    "sampled_pre2021_binding": 13,
+    "sampled_post2022_unseen": 19,
+    "sampled_post2022_in_corpus": 0,
+    "sampled_post2022_ms": 3,
+    "sampled_post2022_binding": 16
+   }
+  }
+ }
+}

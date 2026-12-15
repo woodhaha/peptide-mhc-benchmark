@@ -1,0 +1,45 @@
+{
+  "mhcflurry_version": "2.2.1",
+  "alleles": {
+    "HLA-A*02:01": {
+      "n_canon": 8073,
+      "n_noncanon": 2421,
+      "aff_pct_lt2_canon": 98.58,
+      "aff_pct_lt2_noncanon": 61.92,
+      "aff_median_pct_canon": 0.119,
+      "aff_median_pct_noncanon": 0.72
+    },
+    "HLA-A*01:01": {
+      "n_canon": 1639,
+      "n_noncanon": 719,
+      "aff_pct_lt2_canon": 99.82,
+      "aff_pct_lt2_noncanon": 62.87,
+      "aff_median_pct_canon": 0.016,
+      "aff_median_pct_noncanon": 0.922
+    },
+    "HLA-A*03:01": {
+      "n_canon": 2927,
+      "n_noncanon": 324,
+      "aff_pct_lt2_canon": 99.86,
+      "aff_pct_lt2_noncanon": 57.41,
+      "aff_median_pct_canon": 0.069,
+      "aff_median_pct_noncanon": 1.651
+    },
+    "HLA-B*07:02": {
+      "n_canon": 5732,
+      "n_noncanon": 2641,
+      "aff_pct_lt2_canon": 100.0,
+      "aff_pct_lt2_noncanon": 85.57,
+      "aff_median_pct_canon": 0.029,
+      "aff_median_pct_noncanon": 0.517
+    },
+    "HLA-B*44:03": {
+      "n_canon": 1107,
+      "n_noncanon": 18,
+      "aff_pct_lt2_canon": 100.0,
+      "aff_pct_lt2_noncanon": 44.44,
+      "aff_median_pct_canon": 0.032,
+      "aff_median_pct_noncanon": 3.108
+    }
+  }
+}

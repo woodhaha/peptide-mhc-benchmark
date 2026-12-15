@@ -1,0 +1,34 @@
+{
+  "homopolymers20": {
+    "4.1b": {
+      "n": 20,
+      "el_tn": 19,
+      "el_spec": 95.0,
+      "ba_tn": 18,
+      "ba_spec": 90.0
+    },
+    "4.2f": {
+      "n": 20,
+      "el_tn": 20,
+      "el_spec": 100.0,
+      "ba_tn": 18,
+      "ba_spec": 90.0
+    }
+  },
+  "realnegs20": {
+    "4.1b": {
+      "n": 20,
+      "el_tn": 20,
+      "el_spec": 100.0,
+      "ba_tn": 20,
+      "ba_spec": 100.0
+    },
+    "4.2f": {
+      "n": 20,
+      "el_tn": 20,
+      "el_spec": 100.0,
+      "ba_tn": 19,
+      "ba_spec": 95.0
+    }
+  }
+}

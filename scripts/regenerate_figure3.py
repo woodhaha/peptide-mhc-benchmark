@@ -38,21 +38,24 @@ bench = {r["peptide"]: r for r in csv.DictReader(open("02_Data/cleaned/iedb_benc
 pos = [p for p in bench if bench[p]["true_label"] == "POS" and ver[p] == "A2-POS"]
 neg = [p for p in bench if bench[p]["true_label"] == "NEG"]
 
+def binder_prob(row):
+    return float(row["prob_SB"]) + float(row["prob_WB"])
+
 scores, y = [], []
 for p in pos:
-    scores.append(float(bench[p]["binding_score"])); y.append(1)
+    scores.append(binder_prob(bench[p])); y.append(1)
 for p in neg:
-    scores.append(float(bench[p]["binding_score"])); y.append(0)
+    scores.append(binder_prob(bench[p])); y.append(0)
 fpr, tpr, _ = roc_curve(y, scores)
 a = auc(fpr, tpr)
-pred = [1 if bench[p]["pred_binary"] == "1" else 0 for p in (pos + neg)]
+pred = [1 if s >= 0.5 else 0 for s in scores]
 cm = confusion_matrix(y, pred)  # [[TN,FP],[FN,TP]]
 
 # per-epitope outcomes (42 positives only; homopolymer negatives are in the confusion matrix)
 rows = []
 for p in pos:
-    is_tp = bench[p]["pred_binary"] == "1"
-    rows.append((float(bench[p]["binding_score"]), p, "TP" if is_tp else "FN"))
+    sc = binder_prob(bench[p])
+    rows.append((sc, p, "TP" if sc >= 0.5 else "FN"))
 rows.sort(key=lambda r: r[0], reverse=True)
 s_vals = [r[0] for r in rows]
 names = [r[1] for r in rows]

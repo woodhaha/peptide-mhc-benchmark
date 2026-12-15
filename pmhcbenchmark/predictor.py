@@ -23,7 +23,7 @@ BLOSUM62 = np.array([
     [-1,-2,-2,-1,-3,-1,-1,-2,-2,-3,-3,-1,-2,-4, 7,-1,-1,-4,-3,-2],
     [ 1,-1, 1, 0,-1, 0, 0, 0,-1,-2,-2, 0,-1,-2,-1, 4, 1,-3,-2,-2],
     [ 0,-1, 0,-1,-1,-1,-1,-2,-2,-1,-1,-1,-1,-2,-1, 1, 5,-2,-2, 0],
-    [-3,-3,-4,-4,-2,-2,-3,-2, 2,-3,-2,-3,-1, 1,-4,-3,-2,11, 2,-3],
+    [-3,-3,-4,-4,-2,-2,-3,-2,-2,-3,-2,-3,-1, 1,-4,-3,-2,11, 2,-3],
     [-2,-2,-2,-3,-2,-1,-2,-3, 2,-1,-1,-2,-1, 3,-3,-2,-2, 2, 7,-1],
     [ 0,-3,-3,-3,-1,-2,-2,-3,-3, 3, 1,-2, 1,-1,-2,-2, 0,-3,-1, 4],
 ], dtype=np.float32)
@@ -40,19 +40,25 @@ def encode(peptide):
     return np.array(v, dtype=np.float32)
 
 
-def load_predictor(allele="HLA-A*02:01", model_dir="models"):
-    """Load the trained per-allele Deep FFN (.keras) for the given allele."""
-    import keras
-
+def load_predictor(allele="HLA-A*02:01", model_dir=None, weights_path=None):
+    """Load the per-allele Deep FFN (pure-NumPy by default; Keras if model_dir is given)."""
     if allele not in ALLELES:
         raise ValueError(f"unsupported allele {allele!r}; choose from {ALLELES}")
-    path = f"{model_dir}/deep_ffn_{SAFE(allele)}.keras"
-    return keras.models.load_model(path, compile=False)
+    if model_dir is not None:
+        import keras
+
+        path = f"{model_dir}/deep_ffn_{SAFE(allele)}.keras"
+        return keras.models.load_model(path, compile=False)
+    from .numpy_model import load_numpy_models
+
+    return load_numpy_models(weights_path)[allele]
 
 
-def predict(peptides, allele="HLA-A*02:01", model_dir="models"):
+def predict(peptides, allele="HLA-A*02:01", model_dir=None, weights_path=None):
     """Score 9-mer peptides; returns P(weak binder) + P(strong binder) in [0,1]."""
-    m = load_predictor(allele, model_dir)
+    m = load_predictor(allele, model_dir=model_dir, weights_path=weights_path)
+    if hasattr(m, "score"):
+        return m.score(peptides)
     X = np.array([encode(p) for p in peptides], dtype=np.float32)
     probs = m.predict(X, verbose=0)
     return probs[:, 1] + probs[:, 2]

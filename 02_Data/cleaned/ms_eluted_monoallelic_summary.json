@@ -1,0 +1,146 @@
+{
+  "source": "IEDB mhc_ligand_full_single_file.zip",
+  "created_utc": "2026-12-14T11:09:58Z",
+  "alleles": {
+    "HLA-A*02:01": {
+      "n_unique_9mers": 10494,
+      "n_pmids": 22,
+      "n_canonical_unified": 8073,
+      "n_noncanonical_unified": 2421,
+      "noncanonical_pct": 23.07,
+      "empirical_ge5pct": {
+        "p2": {
+          "L": 65.8,
+          "I": 7.3,
+          "V": 6.7,
+          "P": 6.2
+        },
+        "p3": {
+          "L": 14.9,
+          "D": 11.0,
+          "A": 11.0,
+          "S": 7.6,
+          "I": 6.3,
+          "Q": 5.6,
+          "F": 5.3
+        },
+        "p9": {
+          "V": 39.4,
+          "L": 38.7,
+          "A": 9.3,
+          "I": 8.0
+        }
+      }
+    },
+    "HLA-A*01:01": {
+      "n_unique_9mers": 2358,
+      "n_pmids": 7,
+      "n_canonical_unified": 1639,
+      "n_noncanonical_unified": 719,
+      "noncanonical_pct": 30.49,
+      "empirical_ge5pct": {
+        "p2": {
+          "T": 25.9,
+          "S": 22.9,
+          "L": 14.8,
+          "V": 7.9,
+          "P": 6.6
+        },
+        "p3": {
+          "D": 49.7,
+          "E": 22.0
+        },
+        "p9": {
+          "Y": 76.5,
+          "L": 8.9
+        }
+      }
+    },
+    "HLA-A*03:01": {
+      "n_unique_9mers": 3251,
+      "n_pmids": 10,
+      "n_canonical_unified": 2927,
+      "n_noncanonical_unified": 324,
+      "noncanonical_pct": 9.97,
+      "empirical_ge5pct": {
+        "p2": {
+          "L": 36.5,
+          "V": 19.6,
+          "T": 13.4,
+          "I": 12.6,
+          "S": 5.1
+        },
+        "p3": {
+          "Y": 15.1,
+          "L": 13.3,
+          "F": 12.9,
+          "A": 10.8,
+          "S": 7.8,
+          "N": 5.8
+        },
+        "p9": {
+          "K": 60.7,
+          "Y": 13.7,
+          "R": 13.1,
+          "H": 7.9
+        }
+      }
+    },
+    "HLA-B*07:02": {
+      "n_unique_9mers": 8373,
+      "n_pmids": 11,
+      "n_canonical_unified": 5732,
+      "n_noncanonical_unified": 2641,
+      "noncanonical_pct": 31.54,
+      "empirical_ge5pct": {
+        "p2": {
+          "P": 73.6,
+          "F": 6.5
+        },
+        "p3": {
+          "R": 15.1,
+          "D": 14.6,
+          "A": 12.1,
+          "S": 8.0
+        },
+        "p9": {
+          "L": 62.4,
+          "F": 12.1,
+          "V": 9.0,
+          "I": 5.5
+        }
+      }
+    },
+    "HLA-B*44:03": {
+      "n_unique_9mers": 1125,
+      "n_pmids": 4,
+      "n_canonical_unified": 1107,
+      "n_noncanonical_unified": 18,
+      "noncanonical_pct": 1.6,
+      "empirical_ge5pct": {
+        "p2": {
+          "E": 98.8
+        },
+        "p3": {
+          "A": 11.1,
+          "I": 10.2,
+          "N": 9.7,
+          "L": 9.3,
+          "S": 9.1,
+          "V": 8.8,
+          "F": 7.4,
+          "T": 5.8,
+          "G": 5.2
+        },
+        "p9": {
+          "F": 30.8,
+          "Y": 27.1,
+          "L": 17.7,
+          "W": 13.7,
+          "I": 6.8
+        }
+      }
+    }
+  },
+  "total_unique_allele_peptide_pairs": 25601
+}

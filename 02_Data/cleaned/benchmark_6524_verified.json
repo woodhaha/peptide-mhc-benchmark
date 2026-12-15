@@ -1,0 +1,48 @@
+{
+  "n_binders": 3438,
+  "n_nonbinders": 3086,
+  "n_total": 6524,
+  "mhcflurry_version": "2.2.1",
+  "models": {
+    "single_allele_Deep_FFN": {
+      "auc": 0.9425,
+      "auc_ci95": [
+        0.9364,
+        0.9483
+      ],
+      "threshold": 0.5,
+      "sens": 0.9444,
+      "spec": 0.7466
+    },
+    "per_allele_A0201_Deep_FFN": {
+      "auc": 0.9445,
+      "auc_ci95": [
+        0.9386,
+        0.9501
+      ],
+      "threshold": 0.5,
+      "sens": 0.897,
+      "spec": 0.8869
+    },
+    "mhcflurry_221_affinity_nM": {
+      "auc": 0.9498,
+      "auc_ci95": [
+        0.9445,
+        0.9553
+      ],
+      "threshold": 500.0,
+      "sens": 0.8848,
+      "spec": 0.9157
+    },
+    "mhcflurry_221_pct_rank": {
+      "auc": 0.9498,
+      "auc_ci95": [
+        0.9445,
+        0.9553
+      ],
+      "threshold": 2.0,
+      "sens": 0.9273,
+      "spec": 0.86
+    }
+  }
+}

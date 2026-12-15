@@ -296,3 +296,17 @@
   cover_letter_gpb.md 日期更新至 2026-12-13；peptide_audit.py 补 `.agents/sub-modules/global/paper-audit` 回退路径。
 - 全套重建：manuscript_plos_numbered.md / manuscript_plos+gpb.{docx,pdf} / cover_letter_gpb.{docx,pdf}；
   全稿一致性审计 + GPB 10 图闸门均 PASS（0 FAIL）。
+
+
+### Phase 15: GPB 投稿前四审稿人对抗式多轮会审与根因重构 (2026-12-14 — 2026-12-15)
+- **Round 1（40 Major / 30 Minor）** → 全部根因级数据与代码重构：
+  1. 修复全部 21 份 Python 源码（含 `03_Analysis/blosum_utils.py` `[M,A]=-2→-1` 及 20 处 `[W,H]=+2→-2`）为严格对称 NCBI BLOSUM62 并加对称断言；重跑 Table 2（5-seed: Deep FFN 92.5±1.0%, LSTM 91.0±0.8%, CNN 90.8±0.6%, FFN 89.8±1.1%, ResNet 53,059 params 87.6±1.3%, RF 78.7±0.8%）、Table 4 统一 5-fold CV（BLOSUM62 93.1±0.6% vs ESM-2 t12 91.0% / t33 90.5%）与 6,524 亲和力基准（Deep FFN single 0.942 / per-allele 0.945 / verified MHCflurry 2.2.1 0.950）。
+  2. 修复 `src/train_allele_v2.py` HLA-B\*07:02 P3→P2 锚定位点 bug（训练集 606→16,098）并以严格分层后逆频加权重写 `src/train_pan_multiseed.py`（消除过采样泄漏；5-seed 测试精度 95.0±0.2% 持久化入 JSON）；将 `pmhcbenchmark` 改造成默认纯 NumPy 推理（`pmhcbenchmark/data/pmhc_models.npz`，零 Keras 依赖）。
+  3. 下载 IEDB 官方全量归档（646.6 万行），离线构建三大洁净基准：① 25,601 条验证单等位无 PTM MS 配体（`Single allele present`）；② 零污染时间留出（精确最早年份 + post-2022 0/812 MHCflurry 2.2.0 重叠）；③ 统一对称五等位 motif 下的非经典基准（117/125 重叠），并在本地 WSL 完成 NetMHCpan-4.1b & 4.2f（EL/BA）及 MHCflurry 2.2.1/2.5.37 对照；定量剥离 A\*02:01 `p2=P`（26.9% NC）与 B\*07:02 C1R HLA-C\*04:01 `p2∈{F,Y}`（32.7% NC）内源共洗脱污染（解释 NetMHCpan-4.2f 噪音拒识提升 32.6%→11.3% 及 MHCflurry MS 联合训练/56–100% 重叠/4× 切点差异）。
+  4. 统一 `P(SB)+P(WB)` 评分（Table 7 / Fig 3 AUC 0.974），统一 motif 重分层 Fig S2A（n=4,027 经典 / 2,197 非经典：0.268 / 0.384 / 0.530 / 0.585），剔除 `NB→NB` KRAS A146T（Table 8 为 7 事件），修正探索性 TCGA（38 有限检验、`n_mut≥5`、统一 log2 尺度、BH p=0.985、明确无 HLA-A\*02:01 分型局限）。
+  5. 重写 `peptide_audit.py` 为零私有路径独立 CLI，补齐根目录 MIT `LICENSE`，按 GPB Research Article 规范重构文稿顺序（去 Author summary、文末 Tables 1–8、独立 `supplementary_tables.pdf/.docx`、44/44 AMA 引用含新核验 6 条 DOI 与折叠区间 `[31–33]`/`[38–41]`、Lundegaard 2010）。
+- **Round 2–4 闭环复审**：
+  - Round 2（R3: 3M/6m, R4: 2M/6m）→ 全修并重建全部图件/PDF/ZIP；
+  - Round 3（R1: 1M/4m, R2: 2M/4m, R3: **0M/0m Accept**, R4: **0M/0m Accept**）→ 全修 Table S2、统一 motif Fig S2A、C1R HLA-C\*04:01 污染与时间 motif 漂移分析；
+  - Round 4 最终确认：**R1/R2/R3/R4 全员 0 Major / 0 Minor — 4/4 Accept**。
+- **交付验收**：10 幅 GPB EPS 图 `audit_gpb_figures.py --column 146.6` **0 FAIL / 0 warn**；`peptide_audit.py` **AUDIT PASSED**；全部 PDF 零缺字警告；摘要 186 词，正文 §1–4 共 5,764 词（含 Box 1 共 5,950 词 < 6,000）；`supplementary_data.zip` 50 文件 SHA-256 1:1 校验一致。

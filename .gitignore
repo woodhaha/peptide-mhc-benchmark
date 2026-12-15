@@ -35,8 +35,8 @@ desktop.ini
 06_Logs/qwen_*.txt
 06_Logs/gpb_figure_audit.json
 
-# Legacy path junctions (backwards compatibility)
-data/
+# Legacy path junctions (backwards compatibility — root only, do not ignore pmhcbenchmark/data/)
+/data/
 
 # State directories + withdrawn artifacts
 .claude/

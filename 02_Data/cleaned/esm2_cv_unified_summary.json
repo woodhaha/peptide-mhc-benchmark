@@ -1,0 +1,92 @@
+{
+  "BLOSUM62": {
+    "dim": 180,
+    "cv_acc_mean": 93.12,
+    "cv_acc_sd": 0.63,
+    "folds": [
+      92.87,
+      93.64,
+      92.68,
+      93.93,
+      92.49
+    ],
+    "macro_f1_mean": 0.9315,
+    "macro_f1_sd": 0.0064,
+    "paired_t_p_vs_blosum62": 1.0
+  },
+  "ESM-2 t6 mean pool": {
+    "dim": 320,
+    "cv_acc_mean": 62.5,
+    "cv_acc_sd": 0.75,
+    "folds": [
+      62.91,
+      63.29,
+      62.91,
+      61.85,
+      61.56
+    ],
+    "macro_f1_mean": 0.6225,
+    "macro_f1_sd": 0.007,
+    "paired_t_p_vs_blosum62": 0.0
+  },
+  "ESM-2 t6 per-pos": {
+    "dim": 2880,
+    "cv_acc_mean": 81.58,
+    "cv_acc_sd": 0.66,
+    "folds": [
+      80.73,
+      81.6,
+      82.47,
+      81.89,
+      81.21
+    ],
+    "macro_f1_mean": 0.8168,
+    "macro_f1_sd": 0.0063,
+    "paired_t_p_vs_blosum62": 0.0
+  },
+  "ESM-2 t12 per-pos": {
+    "dim": 4320,
+    "cv_acc_mean": 91.02,
+    "cv_acc_sd": 0.55,
+    "folds": [
+      90.75,
+      91.43,
+      90.17,
+      91.33,
+      91.43
+    ],
+    "macro_f1_mean": 0.9108,
+    "macro_f1_sd": 0.0057,
+    "paired_t_p_vs_blosum62": 0.0016
+  },
+  "ESM-2 t12 + L2": {
+    "dim": 4320,
+    "cv_acc_mean": 90.79,
+    "cv_acc_sd": 1.43,
+    "folds": [
+      88.34,
+      91.71,
+      91.91,
+      90.94,
+      91.04
+    ],
+    "macro_f1_mean": 0.9083,
+    "macro_f1_sd": 0.014,
+    "paired_t_p_vs_blosum62": 0.0238
+  },
+  "ESM-2 t33 (650M) per-pos": {
+    "dim": 11520,
+    "cv_acc_mean": 90.54,
+    "cv_acc_sd": 0.7,
+    "folds": [
+      90.17,
+      91.62,
+      89.79,
+      90.37,
+      90.75
+    ],
+    "macro_f1_mean": 0.9058,
+    "macro_f1_sd": 0.0068,
+    "paired_t_p_vs_blosum62": 0.0013
+  }
+}

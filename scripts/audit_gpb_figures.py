@@ -17,7 +17,7 @@ GPB (Genomics Proteomics Bioinformatics, OUP) rules verified live 2026-11-26:
 import json, re, sys, pathlib
 import pymupdf
 
-ROOT = pathlib.Path(r"F:/Researching/Peptide epitope")
+ROOT = pathlib.Path(__file__).resolve().parents[1]
 EPS = ROOT / "gpb_submission/figures"
 PDF = ROOT / "06_Bioinformatics_Submission/figures"
 
@@ -102,9 +102,10 @@ def audit(pdf_path: pathlib.Path):
             warns.append(f"embedded raster {r['px']} at {ppi:.0f} ppi "
                          f"({r['w_mm']}x{r['h_mm']} mm) -> {ppi*scale:.0f} ppi printed; "
                          f"GPB wants {RPI_LINEART} for line art")
+    SINGLE_PANEL_FILES = {"FigureS4_ms_eluted_recognition.pdf"}
     if lowers:
         fails.append(f"panel letters lowercase {lowers}; GPB requires uppercase A/B/C/D")
-    if not uppers and not lowers:
+    if not uppers and not lowers and pdf_path.name not in SINGLE_PANEL_FILES:
         fails.append("no panel letters drawn at all")
 
     # Off-canvas text. A title or legend wider than its column is cropped by the publisher, and

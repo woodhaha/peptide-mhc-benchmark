@@ -4,7 +4,7 @@ suppressMessages({
   library(forcats); library(stringr); library(patchwork)
 })
 
-outdir <- "F:/Researching/Peptide epitope/06_Bioinformatics_Submission/figures"
+outdir <- "06_Bioinformatics_Submission/figures"
 dir.create(outdir, showWarnings = FALSE)
 
 npg_navy <- "#3C5488FF"; npg_red <- "#E64B35FF"; npg_green <- "#00A087FF"
@@ -42,7 +42,7 @@ pA <- scan %>%
 # ── Panel B: 突变 ──
 mut <- read_csv("02_Data/cleaned/mutation_scan_results.csv", show_col_types = FALSE)
 delta <- mut %>%
-  filter(effect != "unchanged", abs(delta_score) >= 0.2) %>%  # Table 7 adjudicated events
+  filter(effect != "unchanged", abs(delta_score) >= 0.2, !(wt_class == "NB" & mut_class == "NB")) %>%  # Table 8 class-changing / binder-altering events (excludes NB->NB KRAS A146T)
   mutate(
     mut_clean = str_replace(mutation, " -- .*", ""),
     protein   = ifelse(str_detect(mut_clean, "p53"), "p53", "KRAS"),
@@ -68,7 +68,7 @@ pB <- ggplot(delta, aes(x = reorder(label, delta_score), y = delta_score, fill =
                      breaks = c(-0.6, -0.4, -0.2, 0.0, 0.2, 0.4, 0.6)) +
   coord_flip() +
   labs(
-       subtitle = "HLA-A*02:01 | 8 epitope-altering events",
+       subtitle = "HLA-A*02:01 | 7 epitope-altering events",
        x = NULL, y = "\u0394 binding score", fill = "Effect") +
   theme_minimal(base_size = 9.5) +
   theme(plot.title = element_text(face = "bold", size = 10.5),

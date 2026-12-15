@@ -1,0 +1,170 @@
+{
+  "unique_pmids_deduplicated": 0,
+  "allele_pmid_sum": 0,
+  "alleles": {
+    "HLA-A*02:01": {
+      "n_total": 10494,
+      "n_noncanon": 2421,
+      "mhcflurry_220_overlap_all_n": 5889,
+      "mhcflurry_220_overlap_all_pct": 56.1,
+      "mhcflurry_220_overlap_nc_n": 804,
+      "mhcflurry_220_overlap_nc_pct": 33.2,
+      "contaminant_tag": "P2=P",
+      "contaminant_subset": {
+        "n": 651,
+        "corpus_ov_n": 15,
+        "corpus_ov_pct": 2.3,
+        "deepffn_pct": 1.1,
+        "nmp41_el_pct": 0.2,
+        "nmp41_ba_pct": 0.0,
+        "nmp42_el_pct": 0.2,
+        "nmp42_ba_pct": 0.0
+      },
+      "noncanon_excl_contaminant": {
+        "n": 1770,
+        "corpus_ov_n": 789,
+        "corpus_ov_pct": 44.6,
+        "deepffn_pct": 78.7,
+        "nmp41_el_pct": 79.9,
+        "nmp41_ba_pct": 58.2,
+        "nmp42_el_pct": 79.3,
+        "nmp42_ba_pct": 60.5
+      }
+    },
+    "HLA-A*01:01": {
+      "n_total": 2358,
+      "n_noncanon": 719,
+      "mhcflurry_220_overlap_all_n": 2118,
+      "mhcflurry_220_overlap_all_pct": 89.8,
+      "mhcflurry_220_overlap_nc_n": 536,
+      "mhcflurry_220_overlap_nc_pct": 74.5
+    },
+    "HLA-A*03:01": {
+      "n_total": 3251,
+      "n_noncanon": 324,
+      "mhcflurry_220_overlap_all_n": 2479,
+      "mhcflurry_220_overlap_all_pct": 76.3,
+      "mhcflurry_220_overlap_nc_n": 182,
+      "mhcflurry_220_overlap_nc_pct": 56.2
+    },
+    "HLA-B*07:02": {
+      "n_total": 8373,
+      "n_noncanon": 2641,
+      "mhcflurry_220_overlap_all_n": 5053,
+      "mhcflurry_220_overlap_all_pct": 60.3,
+      "mhcflurry_220_overlap_nc_n": 1187,
+      "mhcflurry_220_overlap_nc_pct": 44.9,
+      "contaminant_tag": "P2 in {F,Y} (C1R HLA-C*04:01)",
+      "contaminant_subset": {
+        "n": 864,
+        "corpus_ov_n": 263,
+        "corpus_ov_pct": 30.4,
+        "deepffn_pct": 5.1,
+        "nmp41_el_pct": 32.6,
+        "nmp41_ba_pct": 0.0,
+        "nmp42_el_pct": 11.3,
+        "nmp42_ba_pct": 0.0
+      },
+      "noncanon_excl_contaminant": {
+        "n": 1777,
+        "corpus_ov_n": 924,
+        "corpus_ov_pct": 52.0,
+        "deepffn_pct": 51.5,
+        "nmp41_el_pct": 66.7,
+        "nmp41_ba_pct": 56.8,
+        "nmp42_el_pct": 65.1,
+        "nmp42_ba_pct": 56.3
+      }
+    },
+    "HLA-B*44:03": {
+      "n_total": 1125,
+      "n_noncanon": 18,
+      "mhcflurry_220_overlap_all_n": 1125,
+      "mhcflurry_220_overlap_all_pct": 100.0,
+      "mhcflurry_220_overlap_nc_n": 18,
+      "mhcflurry_220_overlap_nc_pct": 100.0
+    }
+  },
+  "temporal_motif_stratification": {
+    "HLA-A*02:01": {
+      "pre2021": {
+        "n": 200,
+        "n_canon": 127,
+        "canon_pct": 63.5,
+        "sens_canon_pct": 95.3,
+        "sens_nc_pct": 34.2
+      },
+      "post2022_unseen": {
+        "n": 200,
+        "n_canon": 115,
+        "canon_pct": 57.5,
+        "sens_canon_pct": 87.8,
+        "sens_nc_pct": 28.2
+      }
+    },
+    "HLA-A*01:01": {
+      "pre2021": {
+        "n": 200,
+        "n_canon": 115,
+        "canon_pct": 57.5,
+        "sens_canon_pct": 87.8,
+        "sens_nc_pct": 23.5
+      },
+      "post2022_unseen": {
+        "n": 193,
+        "n_canon": 86,
+        "canon_pct": 44.6,
+        "sens_canon_pct": 93.0,
+        "sens_nc_pct": 15.9
+      }
+    },
+    "HLA-A*03:01": {
+      "pre2021": {
+        "n": 200,
+        "n_canon": 171,
+        "canon_pct": 85.5,
+        "sens_canon_pct": 92.4,
+        "sens_nc_pct": 17.2
+      },
+      "post2022_unseen": {
+        "n": 200,
+        "n_canon": 162,
+        "canon_pct": 81.0,
+        "sens_canon_pct": 93.8,
+        "sens_nc_pct": 15.8
+      }
+    },
+    "HLA-B*07:02": {
+      "pre2021": {
+        "n": 200,
+        "n_canon": 137,
+        "canon_pct": 68.5,
+        "sens_canon_pct": 98.5,
+        "sens_nc_pct": 14.3
+      },
+      "post2022_unseen": {
+        "n": 200,
+        "n_canon": 151,
+        "canon_pct": 75.5,
+        "sens_canon_pct": 100.0,
+        "sens_nc_pct": 24.5
+      }
+    },
+    "HLA-B*44:03": {
+      "pre2021": {
+        "n": 200,
+        "n_canon": 189,
+        "canon_pct": 94.5,
+        "sens_canon_pct": 100.0,
+        "sens_nc_pct": 18.2
+      },
+      "post2022_unseen": {
+        "n": 19,
+        "n_canon": 6,
+        "canon_pct": 31.6,
+        "sens_canon_pct": 100.0,
+        "sens_nc_pct": 0.0
+      }
+    }
+  }
+}

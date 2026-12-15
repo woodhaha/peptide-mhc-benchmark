@@ -32,8 +32,12 @@ def main():
             out[f"{key}_bn{i}_b"] = be
             out[f"{key}_bn{i}_mean"] = mean
             out[f"{key}_bn{i}_var"] = var
+    from pathlib import Path
+    pkg_dst = Path("pmhcbenchmark/data/pmhc_models.npz")
+    pkg_dst.parent.mkdir(parents=True, exist_ok=True)
+    np.savez_compressed(pkg_dst, **out)
     np.savez_compressed("pmhc_models.npz", **out)
-    print(f"saved pmhc_models.npz ({len(out)} arrays for {len(ALLELES)} alleles)")
+    print(f"saved {pkg_dst} and pmhc_models.npz ({len(out)} arrays for {len(ALLELES)} alleles)")
 
 
 if __name__ == "__main__":
