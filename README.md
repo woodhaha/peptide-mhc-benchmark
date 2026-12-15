@@ -8,7 +8,7 @@
 
 Systematic computational benchmark of six model architectures (5-seed paired evaluation), six peptide encodings (unified 5-fold cross-validation), label-source controls, external experimental validation, and five-allele generalization (*HLA-A\*02:01*, *A\*01:01*, *A\*03:01*, *B\*07:02*, and *B\*44:03*) including 25,601 verified mono-allelic mass-spectrometry-eluted ligands and a zero-contamination post-2022 temporal holdout.
 
-**Manuscript**: `06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md` (author-year source) → `06_Bioinformatics_Submission/manuscript_plos_numbered.md` (44 numbered AMA references, 6 main figures + Figures S1–S4, Tables 1–8 + Tables S1–S3) — targeting *Genomics, Proteomics & Bioinformatics* (GPB).
+**Manuscript**: `06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md` (author-year source) → `06_Bioinformatics_Submission/manuscript_plos_numbered.md` (44 numbered AMA references, 6 main figures + Figures S1–S6, Tables 1–8 + Tables S1–S3) — targeting *Genomics, Proteomics & Bioinformatics* (GPB).
 
 ---
 
@@ -114,11 +114,10 @@ python scripts/recompute_tcga_immune.py
 Rscript scripts/merge_figures.R
 python src/regenerate_multi_allele_figures.py
 python scripts/regenerate_figure3.py
-python scripts/regenerate_figure8.py
-python scripts/merge_fig5_fig7.py
+python scripts/merge_fig4_fig5.py
+python scripts/fig_sequence_motif_rules.py
 Rscript scripts/merge_figures_fig6.R
 python scripts/merge_supplementary.py
-python scripts/fig_ms_eluted_recognition.py
 python scripts/audit_gpb_figures.py --column 146.6
 ```
 
@@ -148,7 +147,7 @@ python scripts/audit_gpb_figures.py --column 146.6
 
 ```bibtex
 @article{zhuang2026noncanonical,
-  title={The Non-Canonical Frontier of Peptide--MHC-I Binding: A Benchmark-Hygiene Audit with Five-Allele Generalization},
+  title={Benchmark Hygiene in Peptide--MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier},
   author={Zhuang, Xiaopeng and Huang, Yunshi and Chen, Weisheng and Cai, Yiqi and Zhou, Zhuxian and Zhou, Zhuha},
   journal={Submitted to Genomics, Proteomics \& Bioinformatics},
   year={2026}

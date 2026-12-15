@@ -2,7 +2,7 @@
 
 > 目标刊：**Genomics, Proteomics & Bioinformatics (GPB)** — 中科院北京基因组所 + 中国遗传学会主办，现由 Oxford University Press 出版。
 > 中科院 2 区 · IF 7.2 · 全 OA · 收 benchmark/algorithm/tools/software（2026-08 刚发 "Benchmarking..." 文）
-> 稿件：《The Non-Canonical Frontier of Peptide–MHC-I Binding: A Benchmark-Hygiene Audit with Five-Allele Generalization》（reframed 五等位版，原 PLOS CB 稿 PCOMPBIOL-D-26-02715 被拒后改投；标题 2026-11 统一）
+> 稿件：《Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier》（reframed 五等位终版）
 
 ---
 
@@ -24,13 +24,13 @@
 | 项 | 要求 | 现状 |
 |----|------|------|
 | 摘要 | **≤200 词**，无引用、无缩写 | ✅ 实测 **186 词**（无引用、无未定义缩写；已移除 PLOS Author summary）|
-| Title page | 标题/作者+单位/通讯邮箱/**running head ≤50 字符**/2-6 关键词/基金/致谢 | ✅ running head "Non-canonical frontier of peptide-MHC-I binding" = 47 字符（≤50）；单位按出现顺序 1–3 编号 |
-| 正文 | Research article <6000 词 | ✅ `manuscript_plos_numbered.md` §1–4 正文 **5,764 词**（含 Box 1 共 **5,950 词**；1 Intro → 2 Results → 3 Discussion → 4 Methods）|
-| **图片格式** | **仅 .jpeg/.jpg/.tiff/.eps**（.pdf/.bmp/.gif/.docx 一律不收）| ✅ **10 个 EPS**（6 主图 + S1–S4），`audit_gpb_figures.py --column 146.6` 实测 **10/10 0 FAIL / 0 warn**（全部 min_pt ≥ 6.02 pt）|
-| 多面板图 | 一图一个文件，面板标 A/B/C（左上角）| ✅ 全部大写 A/B/C/D，严格单调排列，由 `scripts/audit_gpb_figures.py` 回读验证 |
+| Title page | 标题/作者+单位/通讯邮箱/**running head ≤50 字符**/2-6 关键词/基金/致谢 | ✅ running head "Benchmark hygiene in peptide-MHC-I prediction" = 45 字符（≤50）；单位按出现顺序 1–3 编号 |
+| 正文 | Research article <6000 词 | ✅ `manuscript_plos_numbered.md` §1–4 正文 **~5,799 词**（无插表 Box 1，余量充裕；1 Intro → 2 Results → 3 Discussion → 4 Methods）|
+| **图片格式** | **仅 .jpeg/.jpg/.tiff/.eps**（.pdf/.bmp/.gif/.docx 一律不收）| ✅ **10 个 EPS**（6 主图 + S1–S4；同目录另附 10 个 `.pdf` 仅作本地预览），`audit_gpb_figures.py --column 146.6` 实测 **10/10 0 FAIL / 0 warn**（全部 min_pt ≥ 6.02 pt）|
+| 多面板图 | 一图一个文件，面板标 A/B/C（左上角）| ✅ 全部 10 张均为多面板图，全大写 A/B/C/D，严格单调排列，由 `scripts/audit_gpb_figures.py` 回读验证 |
 | 分辨率 | 照片/图片 ≥**350dpi**；line art ≥**600dpi**（精细线图 1200dpi）；矢量无分辨率限制 | ✅ 全矢量 EPS；内嵌栅格段（heatmap/colorbar）700 ppi 源分辨率 |
 | 图题/图注 | 写在正文，不放进图文件；**每图须附 alt text**（`Alt text:` 前缀，置于图注下方）| ✅ **10/10 图**（Figure 1–6 + Figure S1–S4）均有 alt text，位于文末 Figure legends |
-| 表格 | 编号，置正文末尾，可编辑格式（勿作图片）| ✅ Tables 1–8 位于文末（严格递增 1→8），Tables S1–S3 位于 `supplementary_tables.pdf/.docx` |
+| 表格 | 编号，置正文末尾，可编辑格式（勿作图片）| ✅ **Tables 1–3** 位于文末（严格递增 1→3，2 页整洁收尾无跨页/无碰撞），**Tables S1–S8** 位于横版 `supplementary_tables.pdf/.docx`（严格递增 S1→S8，含 8 列五等位总表 S4）|
 | 参考文献 | **任意可读格式**，AMA 11th 推荐（EndNote 模板 GPB3.ens）| ✅ **44 引用**，`peptide_audit.py` 校验 1..44 连续 + AMA first-cite 顺序 + 无 phantom/orphan |
 | 补充材料 | 文档 PDF、数据 .zip；须正文引用 | ✅ `supplementary_figures.pdf` + `supplementary_tables.pdf/.docx` + `supplementary_data.zip` |
 | Graphical abstract | **鼓励**（单独文件，如 graphical_abstract.tiff）| ✅ `graphical_abstract.tiff`（2026-12-13 已更新为统一标题、350 dpi LZW TIFF）|
@@ -61,20 +61,21 @@
 - [x] ⑩ 6 作者 ORCID 核对 —— 全部经 pub.orcid.org 验证存在且姓名与作者表一致
 
 ## 图件 QA（历史记录已归档；当前最终结果见下方 2026-12-14 状态）
-- **当前最终状态（2026-12-14）**：`scripts/audit_gpb_figures.py --column 146.6` 实测 **10 figures | 0 FAIL | 0 warn**（全部印刷字号 ≥ 6.02 pt，Arial/Consolas 嵌入，内嵌栅格 700 ppi，Figure 1D 横轴刻度限定 0–100，Figure S4 移除单面板多余字母 `A` 并按精确比例打印 `99.1%`；历史 2026-11-26/29 过程记录已保留于 `06_Logs/`）。
+- **当前最终状态（2026-12-15）**：`scripts/audit_gpb_figures.py --column 146.6` 实测 **10 figures | 0 FAIL | 0 warn**（全部印刷字号 ≥ 6.02 pt，Arial/Consolas 嵌入，内嵌栅格 700 ppi；`Fig 3` 重做为 6,524 ROC + 5方法对比 + 三队列分布、`Fig 4` 2×2合并校准/相关性/t-SNE、`Fig 5` A\*02:01序列规律升格、`S1–S4` 精简为4张均衡补充图）。
 
 ## 源文件位置
 - 主稿（reframed 五等位，权威源）：`../06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md`
 - 主稿 numbered/投稿件：`../06_Bioinformatics_Submission/manuscript_plos_numbered.md` → `gpb_submission/manuscript_gpb.docx` & `manuscript_gpb.pdf`
-- 图（**6 主图 + S1–S4 = 10 图**，PLOS 时代的 10 主图 + S1–S6 已在 2026-11-26 合并；S4 为 2026-11-27 新增）：
-  源 PDF `../06_Bioinformatics_Submission/figures/`，提交用 EPS 在本目录 `figures/`
+- 图（**6 主图 + S1–S4 = 10 图**，2026-12-15 终版重构）：
+  源 PDF `../06_Bioinformatics_Submission/figures/`，提交用 EPS（+ 同名本地预览 PDF）在本目录 `figures/`
   - 面板→图映射：Fig 1 = 架构/per-class F1/标签源/编码（`scripts/merge_figures.R`）；
-    Fig 2 = 原 Figure10 多等位 + 时间 holdout（`src/regenerate_multi_allele_figures.py`）；
-    Fig 3 = ROC/混淆矩阵/逐表位（`scripts/regenerate_figure3.py`）；
-    Fig 4 = cutpoint（`scripts/regenerate_figure8.py`）；
-    Fig 5 = 跨预测器相关 + t-SNE（`scripts/merge_fig5_fig7.py`）；
+    Fig 2 = 多等位 + 时间 holdout（`src/regenerate_multi_allele_figures.py`）；
+    Fig 3 = 6,524 ROC + 5方法头对头 + 三队列分布（`scripts/regenerate_figure3.py`）；
+    Fig 4 = 2×2 校准偏移 + 跨目标相关性 + t-SNE（`scripts/merge_fig4_fig5.py`）；
+    Fig 5 = A\*02:01 阳/阴/预测序列规则与个案归因（`scripts/fig_sequence_motif_rules.py`）；
     Fig 6 = 蛋白/突变扫描（`scripts/merge_figures_fig6.R`）；
-    S1 = 原 S1+S3+S5；S2 = 原 S2+S4；S3 = 原 S6+S7（`scripts/merge_supplementary.py`）；S4 = MS-eluted 配体识别（`scripts/fig_ms_eluted_recognition.py`）
-  - 正文只引用 Figure 1–6 与 Figure S1–S4，无残留 Figure 7–10 引用（已核）
+    S1 = 质控对照；S2 = 跨预测器+25,601单等位MS非经典瓶颈；S3 = 4×校准+探索性TCGA（`scripts/merge_supplementary.py`）；
+    S4 = 五等位单等位MS SeqLogo图谱（`scripts/fig_sequence_motif_rules.py`）
+  - 正文只引用 Figure 1–6 与 Figure S1–S4，无残留 Figure 7–10 / S5–S6 引用（已核）
 - Cover letter：`gpb_submission/_internal/cover_letter_gpb.md` → `gpb_submission/cover_letter_gpb.docx/pdf`（已完成 GPB 定稿）
 - ⚠️ 旧单等位版在 `../plos/`（**勿用**）

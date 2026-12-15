@@ -310,3 +310,17 @@
   - Round 3（R1: 1M/4m, R2: 2M/4m, R3: **0M/0m Accept**, R4: **0M/0m Accept**）→ 全修 Table S2、统一 motif Fig S2A、C1R HLA-C\*04:01 污染与时间 motif 漂移分析；
   - Round 4 最终确认：**R1/R2/R3/R4 全员 0 Major / 0 Minor — 4/4 Accept**。
 - **交付验收**：10 幅 GPB EPS 图 `audit_gpb_figures.py --column 146.6` **0 FAIL / 0 warn**；`peptide_audit.py` **AUDIT PASSED**；全部 PDF 零缺字警告；摘要 186 词，正文 §1–4 共 5,764 词（含 Box 1 共 5,950 词 < 6,000）；`supplementary_data.zip` 50 文件 SHA-256 1:1 校验一致。
+
+### Phase 16: 序列规律深化、主/附图表全面视觉重构与定稿标题统一 (2026-12-15)
+- **序列基序规律与靶点归因（`scripts/analyze_sequence_motif_rules.py` + `scripts/fig_sequence_motif_rules.py`）**：
+  - 提取 6,524 定量实验 HLA-A\*02:01 肽四象限（`TP=3,084`, `FN=354`, `TN=2,737`, `FP=349`）与 25,601 条单等位 MS 五等位序列规律，撰写 `04_Manuscript/reports/sequence_motif_rules_report.md` 及 `sequence_motif_rules_summary.json`。
+  - 打磨 SeqLogo 清晰度（衬线粗体 `I` 消除无衬线实心蓝块、白色微描边防同色粘连、`Exp Neg` 独立 `0–0.85 bits` 放大纵轴 + Top-3 频率框、`n<15` 自动 `[freq]`），将其正式升格为主图 **Figure 5**，五等位 MS SeqLogo 图谱为 **Figure S4**。
+- **主图与补充图全面视觉重构（最终 **6 主图 + 4 补充图 = 10 张全多面板 EPS + 10 张本地预览 PDF**）**：
+  - **新 Figure 3**：彻底替换空洞平线点图，重构为 `A` 6,524 定量 ROC（`0.942/0.945/0.950`）+ `B` 5 方法头对头柱图（含 Wilson 95% CI，同步透明披露 single-allele `17/20 = 85.0%` 与 per-allele `18/20 = 90.0%` 真实阴性特异度及 Anchor rule `16/20 = 80.0%`）+ `C` 三队列横向打分分布图（直标 `TLGIVCPIC`、`FIFLLFLTL/GASPAVSSL/QLAAGGKHL` 与 `poly-L/M/V/I/F`）。
+  - **新 Figure 4**：2×2 合并原 Fig 4（校准偏移）+ 原 Fig 5（4 预测器 `|Spearman ρ|` + t-SNE）并统一出版色系。
+  - **补充图重组 S1–S4**：`S1` 独立上下行左边距左移对齐 `A/C`；`S2` 合并原 S2A + 原 S4 并以斜线参考柱区分固定 `0.95` 对齐基准与实测 MS 柱；`S3` 精简为 1×2（Rank–rank + TCGA）；`S4` 五等位 MS SeqLogo 图谱。`build_supplementary_figures.py` 改为 `pymupdf` 等比宽度锁定，消除 Pandoc 双维拉伸（精确 5 页）。
+- **表格精简与标题统一（最终 **3 主表 + 8 横版补充表，0 Box**）**：
+  - 移除 Discussion 中间占位 `Box 1` 并转正为文末标准表，8 列五等位表移入横版 `Table S4`（消除竖版表头碰撞），最终正文留 **Tables 1–3**（文末 2 页无跨页）、附表为横版 **Tables S1–S8**。
+  - 全链路统一新定稿标题：*Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier*（Running head `Benchmark hygiene in peptide-MHC-I prediction` = 45 字符），同步更新 `manuscript_gpb.{docx,pdf}`、`cover_letter_gpb.{docx,pdf}`、`graphical_abstract.tiff`（350 dpi LZW）、`supplementary_figures.pdf`、`supplementary_tables.{docx,pdf}`、`supplementary_data.zip`（56 文件，454.6 KB）与 `README.md`。
+- **终检全绿**：`MAIN_FIG_ORDER [1..6]` · `SUPP_FIG_ORDER [1..4]` · `MAIN_TBL_ORDER [1..3]` · `SUPP_TBL_ORDER [1..8]` · 正文 §1–4 **5,895 词** `< 6,000` · `44/44` AMA 文献 · `audit_gpb_figures.py` **10/10 0 FAIL / 0 warn** · `peptide_audit.py` **AUDIT PASSED**。
+- **技能进化**：同步将 SeqLogo 衬线 `I`、固定校准柱斜线区分、反空洞横向分布带、非对称 `GridSpec` 与 Pandoc 纵横比锁沉淀至全局 `paper-figure-hub` 及 4 个子技能。

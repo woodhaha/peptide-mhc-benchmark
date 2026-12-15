@@ -1,17 +1,22 @@
 # HANDOFF — Peptide–MHC-I Benchmark (GPB Submission)
 
-**Updated**: 2026-12-15 05:56 CST  
+**Updated**: 2026-12-15 22:35 CST  
 **Project root**: `F:\Researching\Peptide epitope`  
+**Title**: *Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier*  
+**Running head**: `Benchmark hygiene in peptide-MHC-I prediction` (45 chars)  
 **Target journal**: *Genomics, Proteomics & Bioinformatics* (GPB), Research Article  
-**Current status**: **Phase 15 complete — Unanimous 4/4 Accept (0 Major / 0 Minor)** across independent adversarial review (R1 Statistics, R2 Immunoinformatics, R3 Code/Data, R4 GPB Editor). Submission package ready; awaiting user confirmation for Git commit/push, Zenodo release, and Editorial Manager upload.
+**Current status**: **Phase 16 finalized & locally committed** — 6 balanced multi-panel main figures (`Figure 1–6`), 3 zero-redundancy main tables (`Tables 1–3`, 0 inline Boxes), 4 supplementary figures (`Figure S1–S4`, 5-page PDF), 8 landscape supplementary tables (`Tables S1–S8`), 350 dpi LZW `graphical_abstract.tiff` with updated title, and 56-file `supplementary_data.zip` — all passing `audit_gpb_figures.py` (10/10 0 FAIL / 0 warn) and `peptide_audit.py` (AUDIT PASSED). Ready for GitHub push, Zenodo release, and GPB Editorial Manager upload.
 
 ---
 
 ## 1. Key Decisions & Verified State
 
-- **Git baseline**: Prior Phase 14d committed at `165c002` on `master` (not pushed). All Phase 15 work (~126 modified/added files) is currently uncommitted in working tree pending user approval.
-- **Manuscript metrics**: Abstract **186 words** (≤200, 0 citations, 0 undefined abbreviations, no PLOS Author summary); main body §1–4 **5,764 words** prose / **5,950 words** incl. Box 1 (<6,000 limit); **44/44** AMA-11th references (first-cite `1..44`, `[31–33]` & `[38–41]` ranges, Lundegaard 2010, 38/44 DOIs); **Tables 1–8** at end of manuscript; **Tables S1–S3** separate.
-- **Figures & QA**: All 10 GPB EPS figures (`Figure 1–6`, `Figure S1–S4`) pass `C:\anaconda3\envs\smvt-md\python.exe scripts/audit_gpb_figures.py --column 146.6` with **10/10 | 0 FAIL | 0 warn** (`min_pt ≥ 6.02 pt`); `graphical_abstract.tiff` verified 350 dpi LZW.
+- **Git baseline**: All Phase 15 & Phase 16 finalized submission deliverables are committed locally on `master` (not pushed to remote; obsolete pre-redesign figure backups remain untouched in untracked `04_Manuscript/figures_archive_*`).
+- **Manuscript metrics**: Abstract **186 words** (≤200, 0 citations, 0 undefined abbreviations, no PLOS Author summary); main body §1–4 **5,895 words** (0 inline Boxes; comfortably under 6,000 limit); **44/44** AMA-11th references (first-cite `1..44`, `[31–33]` & `[38–41]` ranges, Lundegaard 2010, 38/44 DOIs); **Tables 1–3** at end of manuscript (`Table 1` 14-row data overview on 1 clean page, `Table 2` zero-contamination temporal holdout, `Table 3` benchmark-hygiene checklist); **Tables S1–S8** in landscape Supplementary Tables (incl. 8-column 5-allele generalization as `Table S4`).
+- **Figures & QA**: All 10 GPB EPS figures (`Figure 1–6`, `Figure S1–S4`) + 10 matching local-preview PDFs in `gpb_submission/figures/` pass `C:\anaconda3\envs\smvt-md\python.exe scripts/audit_gpb_figures.py --column 146.6` with **10/10 | 0 FAIL | 0 warn** (`min_pt ≥ 6.02 pt`; Fig 3 `6.56 pt`, Fig 4 `6.94 pt`, Fig 5 `6.32 pt`, S2 `7.09 pt`, S3 `6.67 pt`, S4 `7.35 pt`); `graphical_abstract.tiff` verified 350 dpi LZW.
+- **Sequence-level motif & target-design rules (`Figure 5`, `Figure S4`, `04_Manuscript/reports/sequence_motif_rules_report.md`)**:
+  - **Figure 5** (promoted to main text; HLA-A\*02:01, 6,524 experimental affinities: `TP=3,084`, `FN=354`, `TN=2,737`, `FP=349`): Exp Pos / Pred Pos / Exp Neg (zoomed `0–0.85 bits`) SeqLogos with serif `I` & top-3 frequency callouts, 20×9 `log2(OR)` + DMS driver heatmap, `(P2, P9)` experimental positivity matrix (`(M,A)` 91.7%, `(L,A)` 88.5%, `(Q,V)` 79.1%), and 7-case LOPO attribution (`GILGFVFTL`, `SLLMWITQC`, `TLGIVCPIC`, `TCDGNTFTY`, FP trap `MLREQLDQV`, `KRAS G12V` `LVVVGAVGV` [S=1.00] vs WT `LVVVGAGGV` [S=0.45, `P7=G` −0.42]).
+  - **Figure S4** (5-allele × 3-stratum SeqLogo atlas across 25,601 verified mono-allelic MS ligands): Canonical MS Pos vs Model-Recovered Non-Canon vs Model-Missed Non-Canon (exposes compensatory `P2=Q`/`P9=A`/`P3=R` motifs vs endogenous `P2=P` and C1R `HLA-C*04:01` `P2∈{F,Y}` backgrounds).
 - **Core verified numbers (all symmetric NCBI BLOSUM62, zero-leakage)**:
   - **Table 2 (5-seed, n=519)**: Deep FFN 92.5±1.0%, LSTM 91.0±0.8%, CNN 90.8±0.6%, FFN (Nielsen) 89.8±1.1%, ResNet (53,059 params) 87.6±1.3%, RF 78.7±0.8%.
   - **Table 4 (unified 5-fold CV)**: BLOSUM62 93.1±0.6% vs ESM-2 t12 91.0±0.6% (`p=0.002`), t12+L2 90.8±1.4% (`p=0.024`), t33 650M 90.5±0.7% (`p=0.001`), t6 81.6±0.7%, t6 mean pool 62.5±0.8%.
@@ -30,9 +35,10 @@
 - **Upload to GPB Editorial Manager** (`https://www.editorialmanager.com/gpb/`):
   - Main manuscript: `gpb_submission/manuscript_gpb.docx` & `gpb_submission/manuscript_gpb.pdf`
   - Cover letter: `gpb_submission/cover_letter_gpb.docx` & `gpb_submission/cover_letter_gpb.pdf`
-  - Figures (10 EPS): `gpb_submission/figures/Figure{1..6,S1..S4}_*.eps`
+  - Figures (10 EPS for upload + 10 preview PDFs): `gpb_submission/figures/Figure{1..6,S1..S4}_*.eps`
   - Graphical abstract: `gpb_submission/graphical_abstract.tiff`
-  - Supplementary files: `gpb_submission/supplementary_figures.pdf`, `gpb_submission/supplementary_tables.docx` & `.pdf`, `gpb_submission/supplementary_data.zip` (50 files, SHA-256 1:1 verified)
+  - Supplementary files: `gpb_submission/supplementary_figures.pdf` (5 pages: cover + S1–S4), `gpb_submission/supplementary_tables.docx` & `.pdf` (Tables S1–S8, landscape), `gpb_submission/supplementary_data.zip` (56 files, SHA-256 1:1 verified)
+  - Sequence-rules report: `04_Manuscript/reports/sequence_motif_rules_report.md` & `02_Data/cleaned/sequence_motif_rules_summary.json`
 - **Authoritative sources & tools**:
   - `06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md` → `manuscript_plos_numbered.md`
   - `peptide_audit.py` + `audit_config.json` (standalone zero-private-path CLI)

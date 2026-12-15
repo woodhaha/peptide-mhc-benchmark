@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Build gpb_submission/supplementary_figures.pdf from the manuscript + current figure PDFs.
 
-Reads the Figure S1-S3 legends straight out of manuscript_plos_numbered.md, so the supplementary
+Reads the Figure S1–S4 legends straight out of manuscript_plos_numbered.md, so the supplementary
 PDF cannot drift from the manuscript the way the hand-assembled copy did (it was stale by one
 figure rebuild on 2026-11-26). One figure per page, caption + 'Alt text:' under it, per GPB.
 
 Usage: python scripts/build_supplementary_figures.py
 """
 import re, subprocess, sys, tempfile, pathlib
+import pymupdf
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 MS = ROOT / "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
@@ -36,8 +37,13 @@ for head, body in blocks:
     assert cap, f"empty caption for {head}"
     img = next(iter(FIGS.glob(f"Figure{sid}_*.pdf")), None)
     assert img, f"no PDF matching Figure{sid}_*.pdf in {FIGS}"
-    # empty alt text -> pandoc emits no "Figure N:" caption line
-    pages.append(f"![]({img.as_posix()}){{width=175mm}}\n\n"
+    # Fit strictly inside 170 x 168 mm while passing ONLY width=... so LaTeX preserves exact 1:1 aspect ratio
+    doc = pymupdf.open(str(img))
+    r = doc[0].rect
+    doc.close()
+    w_mm, h_mm = r.width * 25.4 / 72.0, r.height * 25.4 / 72.0
+    fit_w = w_mm * min(170.0 / w_mm, 168.0 / h_mm)
+    pages.append(f"![]({img.as_posix()}){{width={fit_w:.1f}mm}}\n\n"
                  f"**{head}** {cap}\n\nAlt text: {alt.group(1).strip() if alt else 'MISSING'}\n\n\\newpage\n")
 
 md = f"# {title}\n\n## Supplementary Figures\n\n\\newpage\n\n" + "\n\n".join(pages)

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Merge supplementary figures S1-S7 into three multi-panel figures.
+"""Merge supplementary figures into three multi-panel figures (S1–S3):
 
-Fig S1 (3 panels): S1 pan replication + S3 random null + S5 non-canonical recovery
-Fig S2 (2 panels): S2 non-canonical gap + S4 rank-rank offset
-Fig S3 (2 panels): S6 ROC 6524 + S7 TCGA log2FC heatmap (rebuilt from CSV)
+Fig S1 (3 panels): S1A random null + S1B pan replication + S1C 42-epitope non-canonical recovery
+Fig S2 (2 panels): S2A matched 4-predictor non-canonical gap + S2B 25,601 mono-allelic MS ligands
+Fig S3 (2 panels): S3A NetMHCpan/MHCflurry rank-rank offset + S3B exploratory TCGA heatmap
 """
 import csv, json
 import matplotlib
@@ -74,7 +74,8 @@ def plot_s1_null(ax):
     ax.set_xticks(x); ax.set_xticklabels(labels, fontsize=7, rotation=45, ha="right")
     ax.set_ylabel("Test accuracy (%)"); ax.set_ylim(0, 118)
     ax.set_yticks([0, 20, 40, 60, 80, 100])
-    ax.legend(loc="upper center", ncol=3, fontsize=7.0)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.50, 1.03), ncol=3, fontsize=6.8,
+              columnspacing=0.9, handlelength=1.2, handletextpad=0.4)
 
 # ================= S1C: non-canonical recovery (unified P(SB)+P(WB) score) =================
 def plot_s1_recovery(ax):
@@ -105,24 +106,54 @@ def plot_s1_recovery(ax):
 def plot_s2(ax):
     s2 = json.load(open("02_Data/cleaned/s2a_matched_alignment.json", encoding="utf-8"))
     predictors = ["Deep FFN", "MHCflurry 2.2.1", "BigMHC", "MUNIS"]
-    short = ["Deep FFN", "MHCflurry 2.2.1", "BigMHC", "MUNIS"]
+    short = ["Deep\nFFN", "MHCflurry\n2.2.1", "BigMHC", "MUNIS"]
     canon = [s2["predictors"][p]["canonical_sens_achieved"] for p in predictors]
     noncan = [s2["predictors"][p]["anchor_violating_sens"] for p in predictors]
     nc_err = np.array([[max(0.0, s2["predictors"][p]["anchor_violating_sens"] - s2["predictors"][p]["anchor_violating_ci95"][0]),
                         max(0.0, s2["predictors"][p]["anchor_violating_ci95"][1] - s2["predictors"][p]["anchor_violating_sens"])] for p in predictors]).T
-    x = np.arange(len(predictors)); w = 0.34
-    ax.bar(x-w/2, canon, w, color=BLUE, label="Canonical (aligned)")
-    ax.bar(x+w/2, noncan, w, yerr=nc_err, capsize=2, error_kw=dict(lw=0.6), color=ORANGE, label="Anchor-violating")
-    ax.axhline(0.95, color="#BBBBBB", ls="--", lw=0.7)
-    ax.text(3.55, 0.97, "canonical 0.95", fontsize=7, color="#555555", ha="right", va="bottom")
-    ax.set_xticks(x); ax.set_xticklabels(short, fontsize=7, rotation=45, ha="right")
-    ax.set_ylabel("Sensitivity"); ax.set_ylim(0, 1.30)
+    x = np.arange(len(predictors)); w = 0.34; g = 0.025
+    ax.bar(x - w/2 - g, canon, w, facecolor=BLUE, alpha=0.38, edgecolor=BLUE, hatch="///", lw=0.7,
+           label="Canonical (fixed 0.95, A)")
+    ax.bar(x + w/2 + g, noncan, w, yerr=nc_err, capsize=2.2, error_kw=dict(lw=0.65, zorder=10),
+           color=ORANGE, label="Non-canonical")
+    ax.axhline(0.95, color="#999999", ls="--", lw=0.75)
+    ax.text(3.55, 0.975, "fixed at 0.95 (aligned)", fontsize=7.2, color="#555555", ha="right", va="bottom")
+    ax.set_xticks(x); ax.set_xticklabels(short, fontsize=7.4)
+    ax.set_ylabel("Sensitivity (6,224 IEDB pos)", fontsize=7.8); ax.set_ylim(0, 1.14)
     ax.set_yticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
-    ax.legend(loc="upper center", bbox_to_anchor=(0.55, 1.0), ncol=2, fontsize=6.5)
+    ax.tick_params(axis="y", labelsize=7.4)
     for i in range(4):
-        ax.annotate(f"{noncan[i]:.2f}", (x[i]+w/2, noncan[i] + nc_err[1, i]), textcoords="offset points", xytext=(0,3), ha="center", fontsize=6.5)
+        ax.annotate(f"{noncan[i]:.2f}", (x[i] + w/2 + g + 0.03, noncan[i] + nc_err[1, i]),
+                    textcoords="offset points", xytext=(0, 3), ha="center", fontsize=7.2)
 
-# ================= S4: rank-rank offset =================
+# ================= S2B: 25,601 verified mono-allelic MS ligands across 5 alleles =================
+def plot_ms_eluted(ax):
+    rows = list(csv.DictReader(open("02_Data/cleaned/ms_eluted_monoallelic_recognition.csv", encoding="utf-8")))
+    labels = [r["allele"].replace("HLA-", "") for r in rows]
+    canon = [100.0 * round(float(r["rec_canon_pct"]) / 100.0 * int(r["n_canon"])) / int(r["n_canon"]) for r in rows]
+    noncanon = [100.0 * round(float(r["rec_noncanon_pct"]) / 100.0 * int(r["n_noncanon"])) / int(r["n_noncanon"]) for r in rows]
+    c_err = np.array([[max(0.0, float(r["rec_canon_pct"]) - float(r["canon_ci95_lo"])),
+                       max(0.0, float(r["canon_ci95_hi"]) - float(r["rec_canon_pct"]))] for r in rows]).T
+    nc_err = np.array([[max(0.0, float(r["rec_noncanon_pct"]) - float(r["noncanon_ci95_lo"])),
+                        max(0.0, float(r["noncanon_ci95_hi"]) - float(r["rec_noncanon_pct"]))] for r in rows]).T
+    ns = [int(r["n"]) for r in rows]
+    n_nc = [int(r["n_noncanon"]) for r in rows]
+    x = np.arange(len(labels)); w = 0.34; g = 0.025
+    ax.bar(x - w/2 - g, canon, w, yerr=c_err, capsize=2.2, error_kw=dict(lw=0.65, zorder=10), color=BLUE, label="Canonical")
+    ax.bar(x + w/2 + g, noncanon, w, yerr=nc_err, capsize=2.2, error_kw=dict(lw=0.65, zorder=10), color=ORANGE, label="Non-canonical")
+    ax.axhline(90, color="#BBBBBB", ls="--", lw=0.75)
+    ax.set_xlim(-0.55, 4.72)
+    ax.text(4.06, 88.2, "90% ref", fontsize=7.2, color="#555555", ha="left", va="top")
+    ax.set_xticks(x)
+    ax.set_xticklabels([f"{lb}\nn={n:,}\n(nc={nc:,})" for lb, n, nc in zip(labels, ns, n_nc)], fontsize=7.2)
+    ax.set_ylim(0, 114); ax.set_yticks([0, 20, 40, 60, 80, 100])
+    ax.tick_params(axis="y", labelsize=7.4)
+    ax.set_ylabel("Mono-allelic MS ligands\nrecognized (%)", fontsize=7.8)
+    for i in range(len(labels)):
+        ax.text(x[i] - w/2 - g, canon[i] + c_err[1, i] + 2.0, f"{canon[i]:.1f}", ha="center", fontsize=7.2)
+        ax.text(x[i] + w/2 + g + 0.03, noncanon[i] + nc_err[1, i] + 2.0, f"{noncanon[i]:.1f}", ha="center", fontsize=7.2)
+
+# ================= S3A: rank-rank offset =================
 def plot_s4(ax):
     real = {}
     for r in csv.DictReader(open("02_Data/raw/real_peptides.csv", encoding="utf-8-sig")):
@@ -144,16 +175,17 @@ def plot_s4(ax):
     ax.plot(xs, xs, color=GREY, ls="--", lw=0.8, label="y = x")
     ax.plot(xc, yc, "-o", color=BLUE, lw=1.4, ms=4, label="Median NetMHCpan rank")
     ax.axvline(2, color=ORANGE, ls=":", lw=1.0); ax.axhline(8, color=ORANGE, ls=":", lw=1.0)
-    ax.annotate("MHCflurry 2% → NetMHCpan ~8%", xy=(2,8), fontsize=6.5, color="#B2182B",
-                xytext=(9, 0.035), ha="left", arrowprops=dict(arrowstyle="->", color="#B2182B", lw=0.6))
+    ax.annotate("MHCflurry 2% →\nNetMHCpan ~8%", xy=(2,8), fontsize=7.2, color="#B2182B",
+                xytext=(5.5, 0.03), ha="left", arrowprops=dict(arrowstyle="->", color="#B2182B", lw=0.7))
     ax.set_xscale("log"); ax.set_yscale("log")
     ax.set_xlim(0.005,110); ax.set_ylim(0.005,110)
-    ax.set_xticks([0.01,0.1,1,10,100]); ax.set_xticklabels(["0.01","0.1","1","10","100"])
-    ax.set_yticks([0.01,0.1,1,10,100]); ax.set_yticklabels(["0.01","0.1","1","10","100"])
-    ax.set_xlabel("MHCflurry percentile rank (%)"); ax.set_ylabel("NetMHCpan percentile rank (%)")
-    ax.legend(loc="upper left", fontsize=6.5)
+    ax.set_xticks([0.01,0.1,1,10,100]); ax.set_xticklabels(["0.01","0.1","1","10","100"], fontsize=7.4)
+    ax.set_yticks([0.01,0.1,1,10,100]); ax.set_yticklabels(["0.01","0.1","1","10","100"], fontsize=7.4)
+    ax.set_xlabel("MHCflurry percentile rank (%)", fontsize=7.8)
+    ax.set_ylabel("NetMHCpan percentile rank (%)", fontsize=7.8)
+    ax.legend(loc="upper left", fontsize=7.2)
 
-# ================= S6: ROC 6524 (verified single-allele, per-allele, MHCflurry 2.2.1) =================
+# ================= S3B: ROC 6524 (verified single-allele, per-allele, MHCflurry 2.2.1) =================
 def plot_s6(ax):
     from sklearn.metrics import roc_curve, auc
     rows = list(csv.DictReader(open("06_Logs/roc_6524_scores.csv", encoding="utf-8")))
@@ -168,17 +200,17 @@ def plot_s6(ax):
     ax.plot(fpr2, tpr2, color=GREEN, lw=1.4, ls="-.", label=f"Deep FFN per-allele (AUC {a2:.3f})")
     ax.plot(fpr3, tpr3, color=ORANGE, lw=1.4, label=f"MHCflurry 2.2.1 (AUC {a3:.3f})")
     ax.plot([0,1],[0,1], color=GREY, ls="--", lw=0.8, label="Chance (AUC = 0.5)")
-    ax.set_xlabel("False positive rate"); ax.set_ylabel("True positive rate")
+    ax.set_xlabel("False positive rate", fontsize=7.8); ax.set_ylabel("True positive rate", fontsize=7.8)
     ax.set_xlim(0,1); ax.set_ylim(0,1.02)
-    ax.legend(loc="lower right", fontsize=6.5)
+    ax.tick_params(labelsize=7.4)
+    ax.legend(loc="lower right", fontsize=7.2)
 
-# ================= S7: TCGA log2FC heatmap (rebuilt) =================
+# ================= S3C: TCGA log2FC heatmap (rebuilt) =================
 def plot_s7(ax):
     rows = list(csv.DictReader(open("02_Data/cleaned/tcga_immune_test_results.csv", encoding="utf-8")))
     genes = sorted(set(r["gene"] for r in rows))
     groups = sorted(set(r["mutation_group"] for r in rows))
     cancers = sorted(set(r["cancer_type"] for r in rows))
-    # pivot: index = gene, columns = (mutation_group, cancer_type); drop all-NA columns
     col = [(g, c) for g in groups for c in cancers]
     present = {j for r in rows if r["log2FC"] not in ("NA", "")
                for j in [col.index((r["mutation_group"], r["cancer_type"]))]}
@@ -189,39 +221,62 @@ def plot_s7(ax):
         i = genes.index(r["gene"]); j = col.index((r["mutation_group"], r["cancer_type"]))
         M[i, j] = float(r["log2FC"])
     _cmap = plt.cm.RdBu_r.copy()
-    _cmap.set_bad("#B0B0B0")   # grey = NA (was indistinguishable from log2FC≈0 white)
+    _cmap.set_bad("#B0B0B0")
     im = ax.imshow(M, cmap=_cmap, vmin=-0.6, vmax=0.6, aspect="auto")
-    ax.set_yticks(range(len(genes))); ax.set_yticklabels(genes, fontsize=6.5)
+    ax.set_yticks(range(len(genes))); ax.set_yticklabels(genes, fontsize=7.4)
     ax.set_xticks(range(len(col)))
-    ax.set_xticklabels([f"{c.split(' (')[0]} {g.split('.')[-1]}" for g, c in col],
-                       fontsize=6, rotation=90, ha="center", va="top")
-    ax.set_xlabel("Cancer type (per mutation group)")
+    ax.set_xticklabels([f"{c.split(' (')[0]}\n{g.split('.')[-1]}" for g, c in col],
+                       fontsize=7.2, ha="center")
+    ax.set_xlabel("Exploratory TCGA cohort (mutation group; all BH p = 0.985)", fontsize=7.6)
     cb = plt.colorbar(im, ax=ax, fraction=0.04, pad=0.03)
-    cb.set_label("log2FC (mut vs WT); grey = NA", fontsize=6.5)
+    cb.set_label("log2FC (mut vs WT); grey = NA", fontsize=7.4)
+    cb.ax.tick_params(labelsize=7.2)
 
 # ================= combine =================
-# Fig S1: 3 panels (2x2 grid, bottom full-width; A=random null, B=pan scatter, C=non-canonical recovery)
-fig1 = plt.figure(figsize=(146.6/25.4, 7.0*146.6/(25.4*7.2)))
-gs = fig1.add_gridspec(2, 2, height_ratios=[1, 1.1], hspace=0.45, wspace=0.45)
-ax_s1 = fig1.add_subplot(gs[0, 0]); plot_s1_null(ax_s1)
-ax_s3 = fig1.add_subplot(gs[0, 1]); plot_s1_pan(ax_s3)
-ax_s5 = fig1.add_subplot(gs[1, :]); plot_s1_recovery(ax_s5)
-for ax, tag in [(ax_s1, "A"), (ax_s3, "B"), (ax_s5, "C")]:
-    ax.text(-0.15, 1.08, tag, transform=ax.transAxes, fontweight="bold", fontsize=13, va="bottom")
+# Fig S1: 3 panels — independent top/bottom left margins so Panel A sits flush-left
+# aligned with Panel C's long peptide labels, giving Panel A & its legend generous room
+fig1 = plt.figure(figsize=(152/25.4, 144/25.4))
+gs_top = fig1.add_gridspec(1, 2, left=0.11, right=0.98, top=0.92, bottom=0.55,
+                           width_ratios=[1.22, 1.0], wspace=0.30)
+gs_bot = fig1.add_gridspec(1, 1, left=0.30, right=0.98, top=0.42, bottom=0.09)
+ax_s1 = fig1.add_subplot(gs_top[0, 0]); plot_s1_null(ax_s1)
+ax_s3 = fig1.add_subplot(gs_top[0, 1]); plot_s1_pan(ax_s3)
+ax_s5 = fig1.add_subplot(gs_bot[0, 0]); plot_s1_recovery(ax_s5)
+fig1.text(0.015, 0.945, "A", fontweight="bold", fontsize=13, va="bottom", ha="left")
+fig1.text(0.545, 0.945, "B", fontweight="bold", fontsize=13, va="bottom", ha="left")
+fig1.text(0.015, 0.445, "C", fontweight="bold", fontsize=13, va="bottom", ha="left")
 save(fig1, "FigureS1_benchmark_controls")
 
-# Fig S2: 2 panels (1x2)
-fig2, axes = plt.subplots(1, 2, figsize=(146.6/25.4, 3.8*146.6/(25.4*7.2)), gridspec_kw={'wspace': 0.45})
-plot_s2(axes[0]); plot_s4(axes[1])
-for ax, tag in zip(axes, "AB"):
-    ax.text(-0.15, 1.08, tag, transform=ax.transAxes, fontweight="bold", fontsize=13, va="bottom")
-save(fig2, "FigureS2_gaps_offsets")
+# Fig S2: Non-canonical deficit across predictors (A) and 25,601 mono-allelic MS ligands (B)
+fig2, (ax2a, ax2b) = plt.subplots(
+    1, 2, figsize=(172/25.4, 86/25.4),
+    gridspec_kw={"width_ratios": [1.08, 1.48], "wspace": 0.34},
+)
+plot_s2(ax2a)
+plot_ms_eluted(ax2b)
+from matplotlib.patches import Patch
+fig2.legend(
+    handles=[
+        Patch(facecolor=BLUE, alpha=0.38, edgecolor=BLUE, hatch="///", lw=0.7, label="Canonical (fixed 0.95, A)"),
+        Patch(color=BLUE, label="Canonical (empirical, B)"),
+        Patch(color=ORANGE, label="Non-canonical"),
+    ],
+    loc="upper center", bbox_to_anchor=(0.52, 1.05), ncol=3, fontsize=7.5, frameon=False,
+    columnspacing=1.1, handlelength=1.4,
+)
+ax2a.text(-0.20, 1.05, "A", transform=ax2a.transAxes, fontweight="bold", fontsize=12, va="bottom")
+ax2b.text(-0.14, 1.05, "B", transform=ax2b.transAxes, fontweight="bold", fontsize=12, va="bottom")
+save(fig2, "FigureS2_noncanonical_ms_gaps")
 
-# Fig S3: 2 panels (1x2)
-fig3, axes = plt.subplots(1, 2, figsize=(146.6/25.4, 3.9*146.6/(25.4*7.2)), gridspec_kw={'wspace': 0.45})
-plot_s6(axes[0]); plot_s7(axes[1])
-for ax, tag in zip(axes, "AB"):
-    ax.text(-0.15, 1.08, tag, transform=ax.transAxes, fontweight="bold", fontsize=13, va="bottom")
-save(fig3, "FigureS3_validation_translation")
+# Fig S3: A*02:01 rank-rank calibration offset (A) and exploratory TCGA immune-gene context (B)
+fig3, (ax3a, ax3b) = plt.subplots(
+    1, 2, figsize=(168/25.4, 84/25.4),
+    gridspec_kw={"width_ratios": [1.0, 1.18], "wspace": 0.36},
+)
+plot_s4(ax3a)
+plot_s7(ax3b)
+ax3a.text(-0.20, 1.06, "A", transform=ax3a.transAxes, fontweight="bold", fontsize=12, va="bottom")
+ax3b.text(-0.18, 1.06, "B", transform=ax3b.transAxes, fontweight="bold", fontsize=12, va="bottom")
+save(fig3, "FigureS3_calibration_tcga")
 
 print("done")
