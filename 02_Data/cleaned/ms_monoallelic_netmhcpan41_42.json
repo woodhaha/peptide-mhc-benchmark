@@ -1,0 +1,89 @@
+{
+  "alleles": {
+    "HLA-A*02:01": {
+      "n_noncanon": 2421,
+      "4.1b": {
+        "n_scored": 2421,
+        "el_lt2_pct": 58.49,
+        "ba_lt2_pct": 42.59,
+        "el_median_rank": 0.833,
+        "ba_median_rank": 3.163
+      },
+      "4.2f": {
+        "n_scored": 2421,
+        "el_lt2_pct": 57.99,
+        "ba_lt2_pct": 44.24,
+        "el_median_rank": 0.839,
+        "ba_median_rank": 2.86
+      }
+    },
+    "HLA-A*01:01": {
+      "n_noncanon": 719,
+      "4.1b": {
+        "n_scored": 719,
+        "el_lt2_pct": 55.22,
+        "ba_lt2_pct": 43.67,
+        "el_median_rank": 1.563,
+        "ba_median_rank": 2.932
+      },
+      "4.2f": {
+        "n_scored": 719,
+        "el_lt2_pct": 55.22,
+        "ba_lt2_pct": 47.15,
+        "el_median_rank": 1.571,
+        "ba_median_rank": 2.356
+      }
+    },
+    "HLA-A*03:01": {
+      "n_noncanon": 324,
+      "4.1b": {
+        "n_scored": 324,
+        "el_lt2_pct": 38.58,
+        "ba_lt2_pct": 29.32,
+        "el_median_rank": 3.681,
+        "ba_median_rank": 6.48
+      },
+      "4.2f": {
+        "n_scored": 324,
+        "el_lt2_pct": 37.65,
+        "ba_lt2_pct": 32.1,
+        "el_median_rank": 4.099,
+        "ba_median_rank": 5.729
+      }
+    },
+    "HLA-B*07:02": {
+      "n_noncanon": 2641,
+      "4.1b": {
+        "n_scored": 2641,
+        "el_lt2_pct": 55.59,
+        "ba_lt2_pct": 38.21,
+        "el_median_rank": 1.615,
+        "ba_median_rank": 6.426
+      },
+      "4.2f": {
+        "n_scored": 2641,
+        "el_lt2_pct": 47.48,
+        "ba_lt2_pct": 37.86,
+        "el_median_rank": 2.255,
+        "ba_median_rank": 7.41
+      }
+    },
+    "HLA-B*44:03": {
+      "n_noncanon": 18,
+      "4.1b": {
+        "n_scored": 18,
+        "el_lt2_pct": 38.89,
+        "ba_lt2_pct": 38.89,
+        "el_median_rank": 5.475,
+        "ba_median_rank": 17.939
+      },
+      "4.2f": {
+        "n_scored": 18,
+        "el_lt2_pct": 38.89,
+        "ba_lt2_pct": 44.44,
+        "el_median_rank": 4.892,
+        "ba_median_rank": 15.103
+      }
+    }
+  }
+}

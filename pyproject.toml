@@ -4,15 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pmhcbenchmark"
-version = "1.0.0"
-description = "Peptide-MHC-I binding prediction with a per-allele Deep FFN (BLOSUM62)."
+version = "2.0.0"
+description = "Pure-NumPy peptide-MHC-I binding prediction with a per-allele Deep FFN (BLOSUM62)."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 dependencies = [
     "numpy>=1.21",
+]
+
+[project.optional-dependencies]
+keras = [
     "keras>=3.0",
-    "tensorflow>=2.11",
+    "torch>=2.0",
 ]
 
 [project.scripts]
@@ -20,3 +24,6 @@ pmhc-predict = "pmhcbenchmark.cli:main"
 
 [tool.setuptools]
 packages = ["pmhcbenchmark"]
+
+[tool.setuptools.package-data]
+pmhcbenchmark = ["data/pmhc_models.npz"]

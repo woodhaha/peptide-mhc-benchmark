@@ -1,146 +1,225 @@
 {
   "root": ".",
   "references": {
+    "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md": "authoryear",
     "06_Bioinformatics_Submission/manuscript_plos_numbered.md": "numbered"
   },
   "figure_dirs": [
-    "06_Bioinformatics_Submission/figures",
-    "06_Bioinformatics_Submission/latex_template/figures"
+    "06_Bioinformatics_Submission/figures"
   ],
   "tripwires": {
     "must_contain": {
       "41/42": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "README.md",
-        "CLAUDE.md"
-      ],
-      "36/42": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "85.7%": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "40 of the 42": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "McNemar": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "cutpoint sensitivity": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "Spearman": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "0.97": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "0.937": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "97.6%": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "README.md",
-        "CLAUDE.md"
-      ],
-      "0.970": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "README.md",
-        "CLAUDE.md"
-      ],
-      "0.942": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "6,524": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "5,190": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
-      ],
-      "MHCflurry 2.2.1": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
         "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
         "README.md"
       ],
-      "91.5": [
+      "36/42": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+      ],
+      "85.7%": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "McNemar": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+      ],
+      "cutpoint sensitivity": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+      ],
+      "Spearman": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+      ],
+      "0.956": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "97.6%": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "0.974": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "0.942": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "0.950": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "6,524": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "5,190": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+      ],
+      "MHCflurry 2.2.1": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "92.5": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "93.1": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "25,601": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "53,059": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
         "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
         "README.md"
       ],
       "zhouzhuha@wmu.edu.cn": [
-        "06_Bioinformatics_Submission/cover_letter_plos.md"
+        "gpb_submission/_internal/cover_letter_gpb.md",
+        "README.md"
       ],
       "BigMHC": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
         "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
       ],
-      "92.4": [
+      "2.5.37": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+      ],
+      "117 of the 125": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+      ],
+      "Shalon N": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
         "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
       ]
     },
     "must_not_contain": {
       "46/49": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
         "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
       ],
       "large majority": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
         "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
       ],
       "label-definition divergence": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ],
       "energy-compensated": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ],
       "46/48": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "README.md",
-        "CLAUDE.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "README.md"
       ],
       "95.8%": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "README.md",
-        "CLAUDE.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "README.md"
       ],
       "0.953": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "README.md",
-        "CLAUDE.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "README.md"
       ],
       "93.9%": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "README.md",
-        "CLAUDE.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "README.md"
       ],
       "0.947": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "README.md",
-        "CLAUDE.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "README.md"
       ],
       "11/15": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ],
       "5,088": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ],
-      "94.8%": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "CLAUDE.md"
-      ],
-      "MHCflurry 2.2.0": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "README.md",
-        "CLAUDE.md"
+      " 94.8%": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ],
       "Deep FFN best": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "CLAUDE.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
       ],
       "0.0006": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "06_Bioinformatics_Submission/cover_letter_plos.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "gpb_submission/_internal/cover_letter_gpb.md"
       ],
       "significantly outperformed": [
-        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
-        "06_Bioinformatics_Submission/cover_letter_plos.md"
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "gpb_submission/_internal/cover_letter_gpb.md"
       ],
       "Reveals Label Circularity": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "MHCflurry (2.4.0)": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "MHCflurry 2.4.0": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "gpb_submission/_internal/cover_letter_gpb.md"
+      ],
+      "openRxiv": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "Nathan A, Barzilay R": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md"
+      ],
+      "0.970": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md",
+        "gpb_submission/_internal/cover_letter_gpb.md"
+      ],
+      "0.952": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md",
+        "gpb_submission/_internal/cover_letter_gpb.md"
+      ],
+      "120 of the 125": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "gpb_submission/_internal/cover_letter_gpb.md"
+      ],
+      "4/5 recovery": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "gpb_submission/_internal/cover_letter_gpb.md"
+      ],
+      "33.9%": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "gpb_submission/_internal/cover_letter_gpb.md"
+      ],
+      "325,523": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "README.md"
+      ],
+      "Author summary": [
+        "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",
         "06_Bioinformatics_Submission/manuscript_plos_numbered.md"
       ]
     }

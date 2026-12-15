@@ -40,7 +40,7 @@ BLOSUM62 = np.array([
     [-1,-2,-2,-1,-3,-1,-1,-2,-2,-3,-3,-1,-2,-4, 7,-1,-1,-4,-3,-2],
     [ 1,-1, 1, 0,-1, 0, 0, 0,-1,-2,-2, 0,-1,-2,-1, 4, 1,-3,-2,-2],
     [ 0,-1, 0,-1,-1,-1,-1,-2,-2,-1,-1,-1,-1,-2,-1, 1, 5,-2,-2, 0],
-    [-3,-3,-4,-4,-2,-2,-3,-2, 2,-3,-2,-3,-1, 1,-4,-3,-2,11, 2,-3],
+    [-3,-3,-4,-4,-2,-2,-3,-2,-2,-3,-2,-3,-1, 1,-4,-3,-2,11, 2,-3],
     [-2,-2,-2,-3,-2,-1,-2,-3, 2,-1,-1,-2,-1, 3,-3,-2,-2, 2, 7,-1],
     [ 0,-3,-3,-3,-1,-2,-2,-3,-3, 3, 1,-2, 1,-1,-2,-2, 0,-3,-1, 4],
 ], dtype=np.float32)
@@ -51,7 +51,7 @@ ANCHORS = {
     "HLA-A*01:01": {2: "DE", 8: "YF"},
     "HLA-A*03:01": {1: "LVIM", 8: "KR"},
     "HLA-B*44:03": {1: "ED", 8: "FWYL"},
-    "HLA-B*07:02": {2: "P", 8: "LIMF"},     # P2 proline dominant, P9 aliphatic
+    "HLA-B*07:02": {1: "P", 8: "LIMF"},     # P2 proline dominant (0-based idx 1), P9 aliphatic
     "HLA-A*02:01": {1: "LMIVAT", 8: "LVIM"},
 }
 
@@ -133,27 +133,24 @@ def build_deep_ffn(input_dim=180, n_classes=3):
 
 def train(data_path, out_path):
     import keras
+    from sklearn.model_selection import train_test_split
+    keras.utils.set_random_seed(RANDOM_SEED)
     npz = np.load(data_path, allow_pickle=True)
     X, y = npz['X'], npz['y']
-    peps = npz['peptides'].tolist()
-    n = len(X)
-    # Fixed stratified 90/10 split (seed 42), computed deterministically
-    rng = np.random.RandomState(RANDOM_SEED)
-    idx = np.arange(n)
-    rng.shuffle(idx)
-    n_train = int(n * 0.9)
-    tr, te = idx[:n_train], idx[n_train:]
-    X_train, y_train = X[tr], y[tr]
-    X_test, y_test = X[te], y[te]
-    print(f"Train {len(tr)}, Test {len(te)}")
+    # Fixed stratified 90/10 train/test split + stratified 10% validation split (seed 42)
+    X_tr_full, X_test, y_tr_full, y_test = train_test_split(
+        X, y, test_size=0.1, stratify=y, random_state=RANDOM_SEED)
+    X_train, X_val, y_train, y_val = train_test_split(
+        X_tr_full, y_tr_full, test_size=0.1, stratify=y_tr_full, random_state=RANDOM_SEED)
+    print(f"Train {len(X_train)}, Val {len(X_val)}, Test {len(X_test)}")
 
     model = build_deep_ffn()
     callbacks = [
         keras.callbacks.EarlyStopping(monitor='val_loss', patience=15, restore_best_weights=True),
         keras.callbacks.ReduceLROnPlateau(monitor='val_loss', factor=0.5, patience=5, min_lr=1e-6),
     ]
-    model.fit(X_train, y_train, epochs=150, batch_size=64, validation_split=0.1,
-              callbacks=callbacks, verbose=1)
+    model.fit(X_train, y_train, epochs=150, batch_size=64, validation_data=(X_val, y_val),
+              callbacks=callbacks, verbose=0)
     test_loss, test_acc = model.evaluate(X_test, y_test, verbose=0)
     print(f"Test accuracy: {test_acc:.4f}")
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)

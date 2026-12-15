@@ -1,9 +1,11 @@
-"""Tensorflow-free inference from exported weights (pmhc_models.npz)."""
+"""TensorFlow/Keras-free inference from exported weights (pmhc_models.npz)."""
+from pathlib import Path
 import numpy as np
 
 from .predictor import ALLELES, SAFE, encode
 
 EPS = 1e-3  # Keras BatchNormalization default epsilon
+DEFAULT_WEIGHTS = Path(__file__).resolve().parent / "data" / "pmhc_models.npz"
 
 
 class NumpyModel:
@@ -40,8 +42,13 @@ class NumpyModel:
         return p[:, 1] + p[:, 2]
 
 
-def load_numpy_models(path="pmhc_models.npz"):
-    data = np.load(path)
+def load_numpy_models(path=None):
+    """Load pure-NumPy per-allele models from packaged or custom .npz weights."""
+    if path is None:
+        p = DEFAULT_WEIGHTS if DEFAULT_WEIGHTS.exists() else Path("pmhc_models.npz")
+    else:
+        p = Path(path)
+    data = np.load(p)
     models = {}
     for allele in ALLELES:
         key = SAFE(allele)

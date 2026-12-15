@@ -1,0 +1,354 @@
+{
+  "HLA-A*02:01": {
+    "canonical": {
+      "n_pos": 25,
+      "n_neg": 100,
+      "sens": 1.0,
+      "sens_hits": 25,
+      "sens_ci95": [
+        0.8668,
+        1.0
+      ],
+      "spec": 0.96,
+      "spec_tn": 96,
+      "spec_ci95": [
+        0.9016,
+        0.9843
+      ],
+      "f1": 0.9259
+    },
+    "noncanonical_per_allele": {
+      "n_pos": 25,
+      "n_neg": 100,
+      "sens": 1.0,
+      "sens_hits": 25,
+      "sens_ci95": [
+        0.8668,
+        1.0
+      ],
+      "spec": 0.95,
+      "spec_tn": 95,
+      "spec_ci95": [
+        0.8882,
+        0.9785
+      ],
+      "ooc_n": 0,
+      "ooc_hits": 0
+    },
+    "noncanonical_pan_downsampled": {
+      "sens": 1.0,
+      "hits": 25,
+      "spec": 0.95,
+      "sens_ci95": [
+        0.8668,
+        1.0
+      ]
+    },
+    "noncanonical_pan_unweighted": {
+      "sens": 1.0,
+      "hits": 25,
+      "spec": 0.95,
+      "sens_ci95": [
+        0.8668,
+        1.0
+      ]
+    },
+    "noncanonical_pan_weighted_5seed": {
+      "sens_mean": 1.0,
+      "sens_sd": 0.0,
+      "spec_mean": 0.95,
+      "spec_sd": 0.0,
+      "per_seed_sens": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "HLA-A*01:01": {
+    "canonical": {
+      "n_pos": 25,
+      "n_neg": 100,
+      "sens": 1.0,
+      "sens_hits": 25,
+      "sens_ci95": [
+        0.8668,
+        1.0
+      ],
+      "spec": 0.98,
+      "spec_tn": 98,
+      "spec_ci95": [
+        0.93,
+        0.9945
+      ],
+      "f1": 0.9615
+    },
+    "noncanonical_per_allele": {
+      "n_pos": 25,
+      "n_neg": 100,
+      "sens": 0.72,
+      "sens_hits": 18,
+      "sens_ci95": [
+        0.5242,
+        0.8572
+      ],
+      "spec": 0.97,
+      "spec_tn": 97,
+      "spec_ci95": [
+        0.9155,
+        0.9897
+      ],
+      "ooc_n": 0,
+      "ooc_hits": 0
+    },
+    "noncanonical_pan_downsampled": {
+      "sens": 0.84,
+      "hits": 21,
+      "spec": 0.97,
+      "sens_ci95": [
+        0.6535,
+        0.936
+      ]
+    },
+    "noncanonical_pan_unweighted": {
+      "sens": 0.76,
+      "hits": 19,
+      "spec": 0.99,
+      "sens_ci95": [
+        0.5657,
+        0.885
+      ]
+    },
+    "noncanonical_pan_weighted_5seed": {
+      "sens_mean": 0.76,
+      "sens_sd": 0.0693,
+      "spec_mean": 0.978,
+      "spec_sd": 0.0084,
+      "per_seed_sens": [
+        0.72,
+        0.76,
+        0.72,
+        0.72,
+        0.88
+      ]
+    }
+  },
+  "HLA-A*03:01": {
+    "canonical": {
+      "n_pos": 25,
+      "n_neg": 100,
+      "sens": 1.0,
+      "sens_hits": 25,
+      "sens_ci95": [
+        0.8668,
+        1.0
+      ],
+      "spec": 0.96,
+      "spec_tn": 96,
+      "spec_ci95": [
+        0.9016,
+        0.9843
+      ],
+      "f1": 0.9259
+    },
+    "noncanonical_per_allele": {
+      "n_pos": 25,
+      "n_neg": 100,
+      "sens": 0.96,
+      "sens_hits": 24,
+      "sens_ci95": [
+        0.8046,
+        0.9929
+      ],
+      "spec": 0.97,
+      "spec_tn": 97,
+      "spec_ci95": [
+        0.9155,
+        0.9897
+      ],
+      "ooc_n": 0,
+      "ooc_hits": 0
+    },
+    "noncanonical_pan_downsampled": {
+      "sens": 0.64,
+      "hits": 16,
+      "spec": 0.98,
+      "sens_ci95": [
+        0.4452,
+        0.7975
+      ]
+    },
+    "noncanonical_pan_unweighted": {
+      "sens": 0.8,
+      "hits": 20,
+      "spec": 0.98,
+      "sens_ci95": [
+        0.6087,
+        0.9114
+      ]
+    },
+    "noncanonical_pan_weighted_5seed": {
+      "sens_mean": 0.912,
+      "sens_sd": 0.0335,
+      "spec_mean": 0.978,
+      "spec_sd": 0.0045,
+      "per_seed_sens": [
+        0.96,
+        0.92,
+        0.88,
+        0.92,
+        0.88
+      ]
+    }
+  },
+  "HLA-B*07:02": {
+    "canonical": {
+      "n_pos": 25,
+      "n_neg": 100,
+      "sens": 1.0,
+      "sens_hits": 25,
+      "sens_ci95": [
+        0.8668,
+        1.0
+      ],
+      "spec": 0.99,
+      "spec_tn": 99,
+      "spec_ci95": [
+        0.9455,
+        0.9982
+      ],
+      "f1": 0.9804
+    },
+    "noncanonical_per_allele": {
+      "n_pos": 25,
+      "n_neg": 100,
+      "sens": 0.56,
+      "sens_hits": 14,
+      "sens_ci95": [
+        0.3707,
+        0.7333
+      ],
+      "spec": 0.98,
+      "spec_tn": 98,
+      "spec_ci95": [
+        0.93,
+        0.9945
+      ],
+      "ooc_n": 0,
+      "ooc_hits": 0
+    },
+    "noncanonical_pan_downsampled": {
+      "sens": 0.68,
+      "hits": 17,
+      "spec": 0.98,
+      "sens_ci95": [
+        0.4841,
+        0.828
+      ]
+    },
+    "noncanonical_pan_unweighted": {
+      "sens": 0.84,
+      "hits": 21,
+      "spec": 0.98,
+      "sens_ci95": [
+        0.6535,
+        0.936
+      ]
+    },
+    "noncanonical_pan_weighted_5seed": {
+      "sens_mean": 0.744,
+      "sens_sd": 0.0456,
+      "spec_mean": 0.98,
+      "spec_sd": 0.0,
+      "per_seed_sens": [
+        0.68,
+        0.72,
+        0.8,
+        0.76,
+        0.76
+      ]
+    }
+  },
+  "HLA-B*44:03": {
+    "canonical": {
+      "n_pos": 25,
+      "n_neg": 100,
+      "sens": 1.0,
+      "sens_hits": 25,
+      "sens_ci95": [
+        0.8668,
+        1.0
+      ],
+      "spec": 0.98,
+      "spec_tn": 98,
+      "spec_ci95": [
+        0.93,
+        0.9945
+      ],
+      "f1": 0.9615
+    },
+    "noncanonical_per_allele": {
+      "n_pos": 25,
+      "n_neg": 100,
+      "sens": 0.16,
+      "sens_hits": 4,
+      "sens_ci95": [
+        0.064,
+        0.3465
+      ],
+      "spec": 0.99,
+      "spec_tn": 99,
+      "spec_ci95": [
+        0.9455,
+        0.9982
+      ],
+      "ooc_n": 8,
+      "ooc_hits": 1
+    },
+    "noncanonical_pan_downsampled": {
+      "sens": 0.28,
+      "hits": 7,
+      "spec": 1.0,
+      "sens_ci95": [
+        0.1428,
+        0.4758
+      ]
+    },
+    "noncanonical_pan_unweighted": {
+      "sens": 0.28,
+      "hits": 7,
+      "spec": 1.0,
+      "sens_ci95": [
+        0.1428,
+        0.4758
+      ]
+    },
+    "noncanonical_pan_weighted_5seed": {
+      "sens_mean": 0.296,
+      "sens_sd": 0.0456,
+      "spec_mean": 0.994,
+      "spec_sd": 0.0055,
+      "per_seed_sens": [
+        0.28,
+        0.28,
+        0.32,
+        0.24,
+        0.36
+      ]
+    }
+  },
+  "_pan_weighted_5seed_test_accuracy": {
+    "n_test_pooled": 6029,
+    "per_seed": {
+      "0": 0.9532,
+      "1": 0.9496,
+      "42": 0.9481,
+      "123": 0.9497,
+      "2024": 0.9492
+    },
+    "mean": 0.95,
+    "sd": 0.0019
+  }
+}

@@ -1,0 +1,2326 @@
+{
+  "a0201_6524_quadrants": {
+    "TP": 3084,
+    "FN": 354,
+    "TN": 2737,
+    "FP": 349
+  },
+  "a0201_top_fp_traps": [
+    {
+      "peptide": "MLREQLDQV",
+      "deepffn": 1.0,
+      "mhcflurry_nM": 20.2
+    },
+    {
+      "peptide": "SLFITSDHL",
+      "deepffn": 1.0,
+      "mhcflurry_nM": 41.4
+    },
+    {
+      "peptide": "NMFQHLPYL",
+      "deepffn": 1.0,
+      "mhcflurry_nM": 11.3
+    },
+    {
+      "peptide": "LVAGGLLTV",
+      "deepffn": 1.0,
+      "mhcflurry_nM": 20.0
+    },
+    {
+      "peptide": "RVYNIIQLV",
+      "deepffn": 1.0,
+      "mhcflurry_nM": 17.3
+    },
+    {
+      "peptide": "KLVETGFVI",
+      "deepffn": 1.0,
+      "mhcflurry_nM": 26.0
+    },
+    {
+      "peptide": "ILCKDLSTV",
+      "deepffn": 1.0,
+      "mhcflurry_nM": 25.3
+    },
+    {
+      "peptide": "LLEAVEPEV",
+      "deepffn": 1.0,
+      "mhcflurry_nM": 45.2
+    },
+    {
+      "peptide": "FLTDVACRV",
+      "deepffn": 1.0,
+      "mhcflurry_nM": 12.3
+    },
+    {
+      "peptide": "KLSDGVAVL",
+      "deepffn": 1.0,
+      "mhcflurry_nM": 22.8
+    }
+  ],
+  "a0201_top_fn_misses": [
+    {
+      "peptide": "LYKTIVNIW",
+      "deepffn": 0.0,
+      "mhcflurry_nM": 26888.4
+    },
+    {
+      "peptide": "MHNQDGLIC",
+      "deepffn": 0.0,
+      "mhcflurry_nM": 26912.5
+    },
+    {
+      "peptide": "MPQMKKILK",
+      "deepffn": 0.0,
+      "mhcflurry_nM": 23434.3
+    },
+    {
+      "peptide": "CGKAGCQTY",
+      "deepffn": 0.0,
+      "mhcflurry_nM": 24338.1
+    },
+    {
+      "peptide": "WSILRQRCW",
+      "deepffn": 0.0,
+      "mhcflurry_nM": 27482.9
+    },
+    {
+      "peptide": "PNGTHSWEY",
+      "deepffn": 0.0,
+      "mhcflurry_nM": 29464.4
+    },
+    {
+      "peptide": "GGYKAADMW",
+      "deepffn": 0.0,
+      "mhcflurry_nM": 26766.8
+    },
+    {
+      "peptide": "DGLRAQDDY",
+      "deepffn": 0.0,
+      "mhcflurry_nM": 29576.7
+    },
+    {
+      "peptide": "IFRRDQIWF",
+      "deepffn": 0.0,
+      "mhcflurry_nM": 26995.4
+    },
+    {
+      "peptide": "GGNNSPAVY",
+      "deepffn": 0.0,
+      "mhcflurry_nM": 24535.9
+    }
+  ],
+  "a0201_p2p9_matrix": [
+    {
+      "p2": "L",
+      "p9": "V",
+      "n": 760,
+      "exp_pos_pct": 90.4,
+      "pred_pos_pct": 96.8,
+      "gap_pp": 6.4
+    },
+    {
+      "p2": "L",
+      "p9": "L",
+      "n": 595,
+      "exp_pos_pct": 85.5,
+      "pred_pos_pct": 89.4,
+      "gap_pp": 3.9
+    },
+    {
+      "p2": "L",
+      "p9": "I",
+      "n": 286,
+      "exp_pos_pct": 83.9,
+      "pred_pos_pct": 90.9,
+      "gap_pp": 7.0
+    },
+    {
+      "p2": "L",
+      "p9": "M",
+      "n": 50,
+      "exp_pos_pct": 84.0,
+      "pred_pos_pct": 80.0,
+      "gap_pp": -4.0
+    },
+    {
+      "p2": "L",
+      "p9": "A",
+      "n": 253,
+      "exp_pos_pct": 88.5,
+      "pred_pos_pct": 94.9,
+      "gap_pp": 6.3
+    },
+    {
+      "p2": "L",
+      "p9": "T",
+      "n": 103,
+      "exp_pos_pct": 64.1,
+      "pred_pos_pct": 66.0,
+      "gap_pp": 1.9
+    },
+    {
+      "p2": "L",
+      "p9": "F",
+      "n": 35,
+      "exp_pos_pct": 45.7,
+      "pred_pos_pct": 28.6,
+      "gap_pp": -17.1
+    },
+    {
+      "p2": "L",
+      "p9": "K",
+      "n": 31,
+      "exp_pos_pct": 22.6,
+      "pred_pos_pct": 3.2,
+      "gap_pp": -19.4
+    },
+    {
+      "p2": "L",
+      "p9": "Y",
+      "n": 46,
+      "exp_pos_pct": 6.5,
+      "pred_pos_pct": 10.9,
+      "gap_pp": 4.3
+    },
+    {
+      "p2": "L",
+      "p9": "C",
+      "n": 19,
+      "exp_pos_pct": 68.4,
+      "pred_pos_pct": 52.6,
+      "gap_pp": -15.8
+    },
+    {
+      "p2": "M",
+      "p9": "V",
+      "n": 130,
+      "exp_pos_pct": 93.8,
+      "pred_pos_pct": 97.7,
+      "gap_pp": 3.8
+    },
+    {
+      "p2": "M",
+      "p9": "L",
+      "n": 159,
+      "exp_pos_pct": 87.4,
+      "pred_pos_pct": 90.6,
+      "gap_pp": 3.1
+    },
+    {
+      "p2": "M",
+      "p9": "I",
+      "n": 63,
+      "exp_pos_pct": 88.9,
+      "pred_pos_pct": 90.5,
+      "gap_pp": 1.6
+    },
+    {
+      "p2": "M",
+      "p9": "M",
+      "n": 18,
+      "exp_pos_pct": 72.2,
+      "pred_pos_pct": 72.2,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "M",
+      "p9": "A",
+      "n": 50,
+      "exp_pos_pct": 92.0,
+      "pred_pos_pct": 96.0,
+      "gap_pp": 4.0
+    },
+    {
+      "p2": "M",
+      "p9": "T",
+      "n": 18,
+      "exp_pos_pct": 77.8,
+      "pred_pos_pct": 77.8,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "M",
+      "p9": "F",
+      "n": 22,
+      "exp_pos_pct": 36.4,
+      "pred_pos_pct": 40.9,
+      "gap_pp": 4.5
+    },
+    {
+      "p2": "M",
+      "p9": "K",
+      "n": 11,
+      "exp_pos_pct": 18.2,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -18.2
+    },
+    {
+      "p2": "M",
+      "p9": "Y",
+      "n": 16,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 25.0,
+      "gap_pp": 25.0
+    },
+    {
+      "p2": "I",
+      "p9": "V",
+      "n": 161,
+      "exp_pos_pct": 83.9,
+      "pred_pos_pct": 87.6,
+      "gap_pp": 3.7
+    },
+    {
+      "p2": "I",
+      "p9": "L",
+      "n": 161,
+      "exp_pos_pct": 65.2,
+      "pred_pos_pct": 68.3,
+      "gap_pp": 3.1
+    },
+    {
+      "p2": "I",
+      "p9": "I",
+      "n": 90,
+      "exp_pos_pct": 57.8,
+      "pred_pos_pct": 60.0,
+      "gap_pp": 2.2
+    },
+    {
+      "p2": "I",
+      "p9": "M",
+      "n": 23,
+      "exp_pos_pct": 34.8,
+      "pred_pos_pct": 26.1,
+      "gap_pp": -8.7
+    },
+    {
+      "p2": "I",
+      "p9": "A",
+      "n": 62,
+      "exp_pos_pct": 67.7,
+      "pred_pos_pct": 58.1,
+      "gap_pp": -9.7
+    },
+    {
+      "p2": "I",
+      "p9": "T",
+      "n": 54,
+      "exp_pos_pct": 20.4,
+      "pred_pos_pct": 9.3,
+      "gap_pp": -11.1
+    },
+    {
+      "p2": "I",
+      "p9": "F",
+      "n": 14,
+      "exp_pos_pct": 21.4,
+      "pred_pos_pct": 14.3,
+      "gap_pp": -7.1
+    },
+    {
+      "p2": "I",
+      "p9": "K",
+      "n": 14,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "I",
+      "p9": "Y",
+      "n": 35,
+      "exp_pos_pct": 5.7,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -5.7
+    },
+    {
+      "p2": "I",
+      "p9": "C",
+      "n": 5,
+      "exp_pos_pct": 20.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -20.0
+    },
+    {
+      "p2": "V",
+      "p9": "V",
+      "n": 159,
+      "exp_pos_pct": 73.0,
+      "pred_pos_pct": 78.0,
+      "gap_pp": 5.0
+    },
+    {
+      "p2": "V",
+      "p9": "L",
+      "n": 116,
+      "exp_pos_pct": 53.4,
+      "pred_pos_pct": 55.2,
+      "gap_pp": 1.7
+    },
+    {
+      "p2": "V",
+      "p9": "I",
+      "n": 75,
+      "exp_pos_pct": 46.7,
+      "pred_pos_pct": 50.7,
+      "gap_pp": 4.0
+    },
+    {
+      "p2": "V",
+      "p9": "M",
+      "n": 27,
+      "exp_pos_pct": 18.5,
+      "pred_pos_pct": 18.5,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "V",
+      "p9": "A",
+      "n": 49,
+      "exp_pos_pct": 51.0,
+      "pred_pos_pct": 69.4,
+      "gap_pp": 18.4
+    },
+    {
+      "p2": "V",
+      "p9": "T",
+      "n": 42,
+      "exp_pos_pct": 14.3,
+      "pred_pos_pct": 9.5,
+      "gap_pp": -4.8
+    },
+    {
+      "p2": "V",
+      "p9": "F",
+      "n": 25,
+      "exp_pos_pct": 12.0,
+      "pred_pos_pct": 12.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "V",
+      "p9": "K",
+      "n": 40,
+      "exp_pos_pct": 5.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -5.0
+    },
+    {
+      "p2": "V",
+      "p9": "Y",
+      "n": 51,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "Q",
+      "p9": "V",
+      "n": 61,
+      "exp_pos_pct": 78.7,
+      "pred_pos_pct": 83.6,
+      "gap_pp": 4.9
+    },
+    {
+      "p2": "Q",
+      "p9": "L",
+      "n": 68,
+      "exp_pos_pct": 66.2,
+      "pred_pos_pct": 80.9,
+      "gap_pp": 14.7
+    },
+    {
+      "p2": "Q",
+      "p9": "I",
+      "n": 31,
+      "exp_pos_pct": 61.3,
+      "pred_pos_pct": 71.0,
+      "gap_pp": 9.7
+    },
+    {
+      "p2": "Q",
+      "p9": "M",
+      "n": 14,
+      "exp_pos_pct": 35.7,
+      "pred_pos_pct": 42.9,
+      "gap_pp": 7.1
+    },
+    {
+      "p2": "Q",
+      "p9": "A",
+      "n": 20,
+      "exp_pos_pct": 50.0,
+      "pred_pos_pct": 50.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "Q",
+      "p9": "T",
+      "n": 13,
+      "exp_pos_pct": 15.4,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -15.4
+    },
+    {
+      "p2": "Q",
+      "p9": "F",
+      "n": 33,
+      "exp_pos_pct": 6.1,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -6.1
+    },
+    {
+      "p2": "Q",
+      "p9": "K",
+      "n": 12,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "Q",
+      "p9": "Y",
+      "n": 42,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 2.4,
+      "gap_pp": 2.4
+    },
+    {
+      "p2": "T",
+      "p9": "V",
+      "n": 117,
+      "exp_pos_pct": 65.0,
+      "pred_pos_pct": 70.1,
+      "gap_pp": 5.1
+    },
+    {
+      "p2": "T",
+      "p9": "L",
+      "n": 101,
+      "exp_pos_pct": 50.5,
+      "pred_pos_pct": 45.5,
+      "gap_pp": -5.0
+    },
+    {
+      "p2": "T",
+      "p9": "I",
+      "n": 66,
+      "exp_pos_pct": 34.8,
+      "pred_pos_pct": 33.3,
+      "gap_pp": -1.5
+    },
+    {
+      "p2": "T",
+      "p9": "M",
+      "n": 22,
+      "exp_pos_pct": 18.2,
+      "pred_pos_pct": 9.1,
+      "gap_pp": -9.1
+    },
+    {
+      "p2": "T",
+      "p9": "A",
+      "n": 26,
+      "exp_pos_pct": 42.3,
+      "pred_pos_pct": 26.9,
+      "gap_pp": -15.4
+    },
+    {
+      "p2": "T",
+      "p9": "T",
+      "n": 35,
+      "exp_pos_pct": 14.3,
+      "pred_pos_pct": 2.9,
+      "gap_pp": -11.4
+    },
+    {
+      "p2": "T",
+      "p9": "F",
+      "n": 29,
+      "exp_pos_pct": 3.4,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -3.4
+    },
+    {
+      "p2": "T",
+      "p9": "K",
+      "n": 36,
+      "exp_pos_pct": 2.8,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -2.8
+    },
+    {
+      "p2": "T",
+      "p9": "Y",
+      "n": 62,
+      "exp_pos_pct": 1.6,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -1.6
+    },
+    {
+      "p2": "A",
+      "p9": "V",
+      "n": 67,
+      "exp_pos_pct": 68.7,
+      "pred_pos_pct": 64.2,
+      "gap_pp": -4.5
+    },
+    {
+      "p2": "A",
+      "p9": "L",
+      "n": 74,
+      "exp_pos_pct": 27.0,
+      "pred_pos_pct": 24.3,
+      "gap_pp": -2.7
+    },
+    {
+      "p2": "A",
+      "p9": "I",
+      "n": 55,
+      "exp_pos_pct": 23.6,
+      "pred_pos_pct": 27.3,
+      "gap_pp": 3.6
+    },
+    {
+      "p2": "A",
+      "p9": "M",
+      "n": 25,
+      "exp_pos_pct": 8.0,
+      "pred_pos_pct": 8.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "A",
+      "p9": "A",
+      "n": 37,
+      "exp_pos_pct": 35.1,
+      "pred_pos_pct": 27.0,
+      "gap_pp": -8.1
+    },
+    {
+      "p2": "A",
+      "p9": "T",
+      "n": 25,
+      "exp_pos_pct": 4.0,
+      "pred_pos_pct": 4.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "A",
+      "p9": "F",
+      "n": 17,
+      "exp_pos_pct": 5.9,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -5.9
+    },
+    {
+      "p2": "A",
+      "p9": "K",
+      "n": 8,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "A",
+      "p9": "Y",
+      "n": 16,
+      "exp_pos_pct": 6.2,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -6.2
+    },
+    {
+      "p2": "F",
+      "p9": "V",
+      "n": 11,
+      "exp_pos_pct": 72.7,
+      "pred_pos_pct": 54.5,
+      "gap_pp": -18.2
+    },
+    {
+      "p2": "F",
+      "p9": "L",
+      "n": 16,
+      "exp_pos_pct": 31.2,
+      "pred_pos_pct": 18.8,
+      "gap_pp": -12.5
+    },
+    {
+      "p2": "F",
+      "p9": "I",
+      "n": 6,
+      "exp_pos_pct": 50.0,
+      "pred_pos_pct": 16.7,
+      "gap_pp": -33.3
+    },
+    {
+      "p2": "F",
+      "p9": "F",
+      "n": 19,
+      "exp_pos_pct": 15.8,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -15.8
+    },
+    {
+      "p2": "F",
+      "p9": "K",
+      "n": 12,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "F",
+      "p9": "Y",
+      "n": 9,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "Y",
+      "p9": "V",
+      "n": 9,
+      "exp_pos_pct": 22.2,
+      "pred_pos_pct": 11.1,
+      "gap_pp": -11.1
+    },
+    {
+      "p2": "Y",
+      "p9": "L",
+      "n": 17,
+      "exp_pos_pct": 5.9,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -5.9
+    },
+    {
+      "p2": "Y",
+      "p9": "I",
+      "n": 10,
+      "exp_pos_pct": 20.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -20.0
+    },
+    {
+      "p2": "Y",
+      "p9": "F",
+      "n": 29,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "Y",
+      "p9": "K",
+      "n": 15,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "Y",
+      "p9": "Y",
+      "n": 23,
+      "exp_pos_pct": 4.3,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -4.3
+    },
+    {
+      "p2": "S",
+      "p9": "V",
+      "n": 25,
+      "exp_pos_pct": 76.0,
+      "pred_pos_pct": 88.0,
+      "gap_pp": 12.0
+    },
+    {
+      "p2": "S",
+      "p9": "L",
+      "n": 32,
+      "exp_pos_pct": 9.4,
+      "pred_pos_pct": 12.5,
+      "gap_pp": 3.1
+    },
+    {
+      "p2": "S",
+      "p9": "I",
+      "n": 10,
+      "exp_pos_pct": 40.0,
+      "pred_pos_pct": 50.0,
+      "gap_pp": 10.0
+    },
+    {
+      "p2": "S",
+      "p9": "M",
+      "n": 6,
+      "exp_pos_pct": 16.7,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -16.7
+    },
+    {
+      "p2": "S",
+      "p9": "F",
+      "n": 21,
+      "exp_pos_pct": 9.5,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -9.5
+    },
+    {
+      "p2": "S",
+      "p9": "K",
+      "n": 29,
+      "exp_pos_pct": 0.0,
+      "pred_pos_pct": 0.0,
+      "gap_pp": 0.0
+    },
+    {
+      "p2": "S",
+      "p9": "Y",
+      "n": 51,
+      "exp_pos_pct": 3.9,
+      "pred_pos_pct": 0.0,
+      "gap_pp": -3.9
+    }
+  ],
+  "case_attributions": [
+    {
+      "role": "Known Pos (TP, canon)",
+      "peptide": "GILGFVFTL",
+      "note": "Exp POS (Flu M1)",
+      "score": 1.0,
+      "pos_contrib": [
+        0.011,
+        0.288,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.601
+      ]
+    },
+    {
+      "role": "Known Pos (TP, non-can)",
+      "peptide": "SLLMWITQC",
+      "note": "Exp POS (NY-ESO-1, P9=C)",
+      "score": 0.756,
+      "pos_contrib": [
+        0.249,
+        0.682,
+        0.315,
+        -0.186,
+        0.432,
+        0.603,
+        0.183,
+        0.28,
+        0.396
+      ]
+    },
+    {
+      "role": "Known Pos (FN, missed)",
+      "peptide": "TLGIVCPIC",
+      "note": "Exp POS (HPV16 E7, P9=C)",
+      "score": 0.0,
+      "pos_contrib": [
+        -0.019,
+        0.0,
+        -0.0,
+        -0.003,
+        -0.0,
+        -0.0,
+        0.0,
+        -0.002,
+        -0.206
+      ]
+    },
+    {
+      "role": "Known Neg (TN, correct)",
+      "peptide": "TCDGNTFTY",
+      "note": "Exp NEG (IEDB A*02:01)",
+      "score": 0.0,
+      "pos_contrib": [
+        -0.0,
+        -0.007,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -0.008
+      ]
+    },
+    {
+      "role": "Known Neg (FP, trap)",
+      "peptide": "MLREQLDQV",
+      "note": "Exp NEG (>5000 nM; canon anchor)",
+      "score": 1.0,
+      "pos_contrib": [
+        0.062,
+        0.642,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.692
+      ]
+    },
+    {
+      "role": "Pred Mutant (KRAS G12V)",
+      "peptide": "LVVVGAVGV",
+      "note": "Pred Gain (+0.55 vs WT LVVVGAGGV; P7 G->V)",
+      "score": 0.998,
+      "pos_contrib": [
+        0.248,
+        0.703,
+        0.209,
+        -0.001,
+        0.064,
+        0.018,
+        0.134,
+        0.11,
+        0.908
+      ]
+    },
+    {
+      "role": "WT Control (KRAS WT)",
+      "peptide": "LVVVGAGGV",
+      "note": "WT Borderline Neg (P7=G suboptimal)",
+      "score": 0.448,
+      "pos_contrib": [
+        0.091,
+        0.274,
+        0.111,
+        -0.242,
+        0.13,
+        -0.158,
+        -0.416,
+        0.102,
+        0.425
+      ]
+    }
+  ],
+  "five_allele_ms_rules": {
+    "HLA-A*02:01": {
+      "n_canon": 8073,
+      "n_nc_recovered": 1400,
+      "n_nc_missed": 1021,
+      "top_nc_recovered_p2p9": [
+        [
+          "L-A",
+          738
+        ],
+        [
+          "Q-V",
+          210
+        ],
+        [
+          "Q-L",
+          101
+        ],
+        [
+          "L-T",
+          75
+        ],
+        [
+          "I-A",
+          47
+        ]
+      ],
+      "top_nc_missed_p2p9": [
+        [
+          "P-L",
+          446
+        ],
+        [
+          "P-V",
+          43
+        ],
+        [
+          "P-F",
+          40
+        ],
+        [
+          "P-M",
+          33
+        ],
+        [
+          "G-V",
+          31
+        ]
+      ],
+      "dms_summary": {
+        "P1": {
+          "favored": [
+            [
+              "F",
+              0.062
+            ],
+            [
+              "Y",
+              0.055
+            ],
+            [
+              "M",
+              0.022
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.035
+            ],
+            [
+              "P",
+              -0.035
+            ]
+          ]
+        },
+        "P2": {
+          "favored": [
+            [
+              "L",
+              0.166
+            ],
+            [
+              "M",
+              0.163
+            ],
+            [
+              "I",
+              0.046
+            ]
+          ],
+          "penalized": [
+            [
+              "H",
+              -0.049
+            ],
+            [
+              "Y",
+              -0.049
+            ]
+          ]
+        },
+        "P3": {
+          "favored": [
+            [
+              "M",
+              0.032
+            ],
+            [
+              "W",
+              0.03
+            ],
+            [
+              "F",
+              0.029
+            ]
+          ],
+          "penalized": [
+            [
+              "R",
+              -0.033
+            ],
+            [
+              "K",
+              -0.029
+            ]
+          ]
+        },
+        "P4": {
+          "favored": [
+            [
+              "D",
+              0.033
+            ],
+            [
+              "E",
+              0.025
+            ],
+            [
+              "P",
+              0.01
+            ]
+          ],
+          "penalized": [
+            [
+              "M",
+              -0.014
+            ],
+            [
+              "L",
+              -0.012
+            ]
+          ]
+        },
+        "P5": {
+          "favored": [
+            [
+              "F",
+              0.01
+            ],
+            [
+              "W",
+              0.008
+            ],
+            [
+              "I",
+              0.008
+            ]
+          ],
+          "penalized": [
+            [
+              "R",
+              -0.012
+            ],
+            [
+              "K",
+              -0.01
+            ]
+          ]
+        },
+        "P6": {
+          "favored": [
+            [
+              "I",
+              0.019
+            ],
+            [
+              "L",
+              0.019
+            ],
+            [
+              "V",
+              0.015
+            ]
+          ],
+          "penalized": [
+            [
+              "R",
+              -0.016
+            ],
+            [
+              "K",
+              -0.013
+            ]
+          ]
+        },
+        "P7": {
+          "favored": [
+            [
+              "F",
+              0.024
+            ],
+            [
+              "Y",
+              0.021
+            ],
+            [
+              "W",
+              0.02
+            ]
+          ],
+          "penalized": [
+            [
+              "K",
+              -0.024
+            ],
+            [
+              "R",
+              -0.021
+            ]
+          ]
+        },
+        "P8": {
+          "favored": [
+            [
+              "Y",
+              0.018
+            ],
+            [
+              "F",
+              0.014
+            ],
+            [
+              "H",
+              0.011
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.015
+            ],
+            [
+              "C",
+              -0.012
+            ]
+          ]
+        },
+        "P9": {
+          "favored": [
+            [
+              "V",
+              0.229
+            ],
+            [
+              "L",
+              0.139
+            ],
+            [
+              "I",
+              0.131
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.049
+            ],
+            [
+              "H",
+              -0.049
+            ]
+          ]
+        }
+      }
+    },
+    "HLA-A*01:01": {
+      "n_canon": 1639,
+      "n_nc_recovered": 277,
+      "n_nc_missed": 442,
+      "top_nc_recovered_p2p9": [
+        [
+          "D-Y",
+          38
+        ],
+        [
+          "T-L",
+          34
+        ],
+        [
+          "L-Y",
+          28
+        ],
+        [
+          "T-V",
+          28
+        ],
+        [
+          "A-Y",
+          19
+        ]
+      ],
+      "top_nc_missed_p2p9": [
+        [
+          "P-L",
+          103
+        ],
+        [
+          "D-Y",
+          20
+        ],
+        [
+          "E-Y",
+          15
+        ],
+        [
+          "V-L",
+          14
+        ],
+        [
+          "P-V",
+          12
+        ]
+      ],
+      "dms_summary": {
+        "P1": {
+          "favored": [
+            [
+              "Y",
+              0.014
+            ],
+            [
+              "F",
+              0.012
+            ],
+            [
+              "C",
+              0.012
+            ]
+          ],
+          "penalized": [
+            [
+              "P",
+              -0.011
+            ],
+            [
+              "G",
+              -0.006
+            ]
+          ]
+        },
+        "P2": {
+          "favored": [
+            [
+              "T",
+              0.066
+            ],
+            [
+              "S",
+              0.059
+            ],
+            [
+              "V",
+              0.032
+            ]
+          ],
+          "penalized": [
+            [
+              "R",
+              -0.021
+            ],
+            [
+              "H",
+              -0.021
+            ]
+          ]
+        },
+        "P3": {
+          "favored": [
+            [
+              "D",
+              0.141
+            ],
+            [
+              "E",
+              0.031
+            ],
+            [
+              "N",
+              0.013
+            ]
+          ],
+          "penalized": [
+            [
+              "Y",
+              -0.012
+            ],
+            [
+              "L",
+              -0.012
+            ]
+          ]
+        },
+        "P4": {
+          "favored": [
+            [
+              "D",
+              0.015
+            ],
+            [
+              "E",
+              0.013
+            ],
+            [
+              "P",
+              0.013
+            ]
+          ],
+          "penalized": [
+            [
+              "R",
+              -0.003
+            ],
+            [
+              "L",
+              -0.002
+            ]
+          ]
+        },
+        "P5": {
+          "favored": [
+            [
+              "I",
+              0.006
+            ],
+            [
+              "V",
+              0.004
+            ],
+            [
+              "H",
+              0.003
+            ]
+          ],
+          "penalized": [
+            [
+              "R",
+              -0.01
+            ],
+            [
+              "K",
+              -0.009
+            ]
+          ]
+        },
+        "P6": {
+          "favored": [
+            [
+              "T",
+              0.009
+            ],
+            [
+              "P",
+              0.009
+            ],
+            [
+              "V",
+              0.007
+            ]
+          ],
+          "penalized": [
+            [
+              "R",
+              -0.008
+            ],
+            [
+              "K",
+              -0.003
+            ]
+          ]
+        },
+        "P7": {
+          "favored": [
+            [
+              "M",
+              0.008
+            ],
+            [
+              "L",
+              0.008
+            ],
+            [
+              "H",
+              0.005
+            ]
+          ],
+          "penalized": [
+            [
+              "K",
+              -0.009
+            ],
+            [
+              "P",
+              -0.007
+            ]
+          ]
+        },
+        "P8": {
+          "favored": [
+            [
+              "F",
+              0.013
+            ],
+            [
+              "L",
+              0.013
+            ],
+            [
+              "Y",
+              0.013
+            ]
+          ],
+          "penalized": [
+            [
+              "P",
+              -0.006
+            ],
+            [
+              "D",
+              -0.005
+            ]
+          ]
+        },
+        "P9": {
+          "favored": [
+            [
+              "Y",
+              0.414
+            ],
+            [
+              "F",
+              0.025
+            ],
+            [
+              "V",
+              0.01
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.021
+            ],
+            [
+              "G",
+              -0.021
+            ]
+          ]
+        }
+      }
+    },
+    "HLA-A*03:01": {
+      "n_canon": 2927,
+      "n_nc_recovered": 97,
+      "n_nc_missed": 227,
+      "top_nc_recovered_p2p9": [
+        [
+          "Q-K",
+          44
+        ],
+        [
+          "Q-R",
+          11
+        ],
+        [
+          "G-K",
+          11
+        ],
+        [
+          "F-K",
+          9
+        ],
+        [
+          "Q-H",
+          5
+        ]
+      ],
+      "top_nc_missed_p2p9": [
+        [
+          "L-L",
+          16
+        ],
+        [
+          "L-V",
+          14
+        ],
+        [
+          "A-L",
+          12
+        ],
+        [
+          "I-L",
+          9
+        ],
+        [
+          "P-K",
+          9
+        ]
+      ],
+      "dms_summary": {
+        "P1": {
+          "favored": [
+            [
+              "R",
+              0.046
+            ],
+            [
+              "K",
+              0.038
+            ],
+            [
+              "A",
+              0.023
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.024
+            ],
+            [
+              "P",
+              -0.024
+            ]
+          ]
+        },
+        "P2": {
+          "favored": [
+            [
+              "M",
+              0.067
+            ],
+            [
+              "L",
+              0.048
+            ],
+            [
+              "V",
+              0.034
+            ]
+          ],
+          "penalized": [
+            [
+              "P",
+              -0.027
+            ],
+            [
+              "H",
+              -0.026
+            ]
+          ]
+        },
+        "P3": {
+          "favored": [
+            [
+              "Y",
+              0.027
+            ],
+            [
+              "F",
+              0.023
+            ],
+            [
+              "W",
+              0.01
+            ]
+          ],
+          "penalized": [
+            [
+              "E",
+              -0.019
+            ],
+            [
+              "D",
+              -0.014
+            ]
+          ]
+        },
+        "P4": {
+          "favored": [
+            [
+              "P",
+              0.009
+            ],
+            [
+              "G",
+              0.005
+            ],
+            [
+              "E",
+              0.004
+            ]
+          ],
+          "penalized": [
+            [
+              "I",
+              -0.008
+            ],
+            [
+              "V",
+              -0.008
+            ]
+          ]
+        },
+        "P5": {
+          "favored": [
+            [
+              "P",
+              0.012
+            ],
+            [
+              "F",
+              0.006
+            ],
+            [
+              "W",
+              0.006
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.012
+            ],
+            [
+              "E",
+              -0.01
+            ]
+          ]
+        },
+        "P6": {
+          "favored": [
+            [
+              "F",
+              0.007
+            ],
+            [
+              "M",
+              0.006
+            ],
+            [
+              "L",
+              0.006
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.015
+            ],
+            [
+              "E",
+              -0.011
+            ]
+          ]
+        },
+        "P7": {
+          "favored": [
+            [
+              "L",
+              0.01
+            ],
+            [
+              "M",
+              0.008
+            ],
+            [
+              "I",
+              0.007
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.019
+            ],
+            [
+              "E",
+              -0.013
+            ]
+          ]
+        },
+        "P8": {
+          "favored": [
+            [
+              "P",
+              0.008
+            ],
+            [
+              "Y",
+              0.007
+            ],
+            [
+              "F",
+              0.004
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.016
+            ],
+            [
+              "V",
+              -0.007
+            ]
+          ]
+        },
+        "P9": {
+          "favored": [
+            [
+              "K",
+              0.432
+            ],
+            [
+              "R",
+              0.102
+            ],
+            [
+              "Y",
+              0.057
+            ]
+          ],
+          "penalized": [
+            [
+              "G",
+              -0.027
+            ],
+            [
+              "D",
+              -0.027
+            ]
+          ]
+        }
+      }
+    },
+    "HLA-B*07:02": {
+      "n_canon": 5732,
+      "n_nc_recovered": 959,
+      "n_nc_missed": 1682,
+      "top_nc_recovered_p2p9": [
+        [
+          "V-L",
+          221
+        ],
+        [
+          "P-A",
+          175
+        ],
+        [
+          "A-L",
+          163
+        ],
+        [
+          "P-T",
+          60
+        ],
+        [
+          "P-P",
+          50
+        ]
+      ],
+      "top_nc_missed_p2p9": [
+        [
+          "F-L",
+          186
+        ],
+        [
+          "F-F",
+          159
+        ],
+        [
+          "Y-L",
+          123
+        ],
+        [
+          "L-L",
+          89
+        ],
+        [
+          "Y-F",
+          82
+        ]
+      ],
+      "dms_summary": {
+        "P1": {
+          "favored": [
+            [
+              "R",
+              0.004
+            ],
+            [
+              "S",
+              0.004
+            ],
+            [
+              "M",
+              0.002
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.009
+            ],
+            [
+              "P",
+              -0.004
+            ]
+          ]
+        },
+        "P2": {
+          "favored": [
+            [
+              "P",
+              0.33
+            ],
+            [
+              "A",
+              0.01
+            ],
+            [
+              "V",
+              0.005
+            ]
+          ],
+          "penalized": [
+            [
+              "N",
+              -0.011
+            ],
+            [
+              "R",
+              -0.011
+            ]
+          ]
+        },
+        "P3": {
+          "favored": [
+            [
+              "R",
+              0.012
+            ],
+            [
+              "K",
+              0.009
+            ],
+            [
+              "H",
+              0.005
+            ]
+          ],
+          "penalized": [
+            [
+              "V",
+              -0.003
+            ],
+            [
+              "G",
+              -0.002
+            ]
+          ]
+        },
+        "P4": {
+          "favored": [
+            [
+              "P",
+              0.008
+            ],
+            [
+              "G",
+              0.003
+            ],
+            [
+              "K",
+              0.003
+            ]
+          ],
+          "penalized": [
+            [
+              "C",
+              -0.001
+            ],
+            [
+              "W",
+              -0.001
+            ]
+          ]
+        },
+        "P5": {
+          "favored": [
+            [
+              "R",
+              0.007
+            ],
+            [
+              "K",
+              0.006
+            ],
+            [
+              "H",
+              0.005
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.004
+            ],
+            [
+              "W",
+              -0.004
+            ]
+          ]
+        },
+        "P6": {
+          "favored": [
+            [
+              "P",
+              0.01
+            ],
+            [
+              "R",
+              0.006
+            ],
+            [
+              "K",
+              0.006
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.002
+            ],
+            [
+              "E",
+              -0.001
+            ]
+          ]
+        },
+        "P7": {
+          "favored": [
+            [
+              "T",
+              0.003
+            ],
+            [
+              "P",
+              0.001
+            ],
+            [
+              "S",
+              -0.001
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.004
+            ],
+            [
+              "Y",
+              -0.004
+            ]
+          ]
+        },
+        "P8": {
+          "favored": [
+            [
+              "A",
+              0.013
+            ],
+            [
+              "T",
+              0.009
+            ],
+            [
+              "S",
+              0.008
+            ]
+          ],
+          "penalized": [
+            [
+              "W",
+              -0.008
+            ],
+            [
+              "F",
+              -0.005
+            ]
+          ]
+        },
+        "P9": {
+          "favored": [
+            [
+              "L",
+              0.053
+            ],
+            [
+              "M",
+              0.036
+            ],
+            [
+              "F",
+              0.021
+            ]
+          ],
+          "penalized": [
+            [
+              "E",
+              -0.011
+            ],
+            [
+              "D",
+              -0.011
+            ]
+          ]
+        }
+      }
+    },
+    "HLA-B*44:03": {
+      "n_canon": 1107,
+      "n_nc_recovered": 3,
+      "n_nc_missed": 15,
+      "top_nc_recovered_p2p9": [
+        [
+          "E-Q",
+          1
+        ],
+        [
+          "E-H",
+          1
+        ],
+        [
+          "Q-W",
+          1
+        ]
+      ],
+      "top_nc_missed_p2p9": [
+        [
+          "A-L",
+          2
+        ],
+        [
+          "E-T",
+          1
+        ],
+        [
+          "E-Q",
+          1
+        ],
+        [
+          "E-A",
+          1
+        ],
+        [
+          "N-F",
+          1
+        ]
+      ],
+      "dms_summary": {
+        "P1": {
+          "favored": [
+            [
+              "H",
+              0.011
+            ],
+            [
+              "A",
+              0.007
+            ],
+            [
+              "S",
+              0.006
+            ]
+          ],
+          "penalized": [
+            [
+              "P",
+              -0.017
+            ],
+            [
+              "W",
+              -0.002
+            ]
+          ]
+        },
+        "P2": {
+          "favored": [
+            [
+              "E",
+              0.355
+            ],
+            [
+              "D",
+              0.056
+            ],
+            [
+              "Q",
+              0.023
+            ]
+          ],
+          "penalized": [
+            [
+              "C",
+              -0.023
+            ],
+            [
+              "M",
+              -0.023
+            ]
+          ]
+        },
+        "P3": {
+          "favored": [
+            [
+              "F",
+              0.013
+            ],
+            [
+              "Y",
+              0.011
+            ],
+            [
+              "I",
+              0.008
+            ]
+          ],
+          "penalized": [
+            [
+              "P",
+              -0.019
+            ],
+            [
+              "E",
+              -0.009
+            ]
+          ]
+        },
+        "P4": {
+          "favored": [
+            [
+              "P",
+              0.007
+            ],
+            [
+              "E",
+              0.005
+            ],
+            [
+              "D",
+              0.004
+            ]
+          ],
+          "penalized": [
+            [
+              "C",
+              -0.003
+            ],
+            [
+              "W",
+              -0.002
+            ]
+          ]
+        },
+        "P5": {
+          "favored": [
+            [
+              "V",
+              0.006
+            ],
+            [
+              "I",
+              0.005
+            ],
+            [
+              "L",
+              0.004
+            ]
+          ],
+          "penalized": [
+            [
+              "D",
+              -0.004
+            ],
+            [
+              "N",
+              -0.003
+            ]
+          ]
+        },
+        "P6": {
+          "favored": [
+            [
+              "V",
+              0.005
+            ],
+            [
+              "I",
+              0.004
+            ],
+            [
+              "F",
+              0.003
+            ]
+          ],
+          "penalized": [
+            [
+              "C",
+              -0.005
+            ],
+            [
+              "W",
+              -0.004
+            ]
+          ]
+        },
+        "P7": {
+          "favored": [
+            [
+              "Q",
+              0.007
+            ],
+            [
+              "H",
+              0.005
+            ],
+            [
+              "E",
+              0.005
+            ]
+          ],
+          "penalized": [
+            [
+              "G",
+              -0.005
+            ],
+            [
+              "C",
+              -0.004
+            ]
+          ]
+        },
+        "P8": {
+          "favored": [
+            [
+              "T",
+              0.01
+            ],
+            [
+              "K",
+              0.009
+            ],
+            [
+              "Q",
+              0.008
+            ]
+          ],
+          "penalized": [
+            [
+              "W",
+              -0.01
+            ],
+            [
+              "D",
+              -0.009
+            ]
+          ]
+        },
+        "P9": {
+          "favored": [
+            [
+              "W",
+              0.079
+            ],
+            [
+              "Y",
+              0.06
+            ],
+            [
+              "F",
+              0.043
+            ]
+          ],
+          "penalized": [
+            [
+              "S",
+              -0.023
+            ],
+            [
+              "N",
+              -0.023
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

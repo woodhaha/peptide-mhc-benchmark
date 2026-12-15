@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or benchmark in your research, please cite it as below."
-title: "The Non-Canonical Frontier of Peptide–MHC-I Binding: A Benchmark-Hygiene Audit with Five-Allele Generalization"
+title: "Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier"
+version: "2.0.0"
+doi: "10.5281/zenodo.23615308"
 type: software
 authors:
   - family-names: Zhuang
@@ -16,7 +18,7 @@ authors:
   - family-names: Zhou
     given-names: Zhuha
 year: 2026
-abstract: "Systematic benchmark of six deep-learning architectures for peptide-MHC-I binding prediction, quantifying cutpoint sensitivity (a ~4-fold calibration offset between two high-fidelity predictors that rank peptides near-identically) and the non-canonical binding frontier."
+abstract: "Controlled student-teacher benchmark and benchmark-hygiene audit for peptide-MHC-I binding prediction across five HLA class I alleles, quantifying ~10-point label circularity on zero-contamination temporal holdouts, a ~4-fold percentile-cutpoint calibration offset (Spearman rho = 0.956 vs 62.24% balanced hard-label agreement), and the non-canonical binding frontier on 25,601 verified mono-allelic mass-spectrometry ligands, accompanied by pure-NumPy models and the standalone peptide_audit.py CLI."
 keywords:
   - peptide-MHC
   - binding prediction

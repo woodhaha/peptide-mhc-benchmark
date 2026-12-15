@@ -1,0 +1,112 @@
+{
+  "pairs_top4": [
+    {
+      "pair": "CNN vs Deep FFN",
+      "seed42_mcnemar": {
+        "b": 15,
+        "c": 24,
+        "p": 0.1996,
+        "p_holm": 0.676
+      },
+      "paired_t_5seed": {
+        "t": -5.416,
+        "p": 0.0056
+      },
+      "mean_diff_pp": -1.7,
+      "diff_boot_ci95_pp": [
+        -3.24,
+        -0.19
+      ]
+    },
+    {
+      "pair": "CNN vs FFN (Nielsen)",
+      "seed42_mcnemar": {
+        "b": 32,
+        "c": 21,
+        "p": 0.169,
+        "p_holm": 0.676
+      },
+      "paired_t_5seed": {
+        "t": 2.749,
+        "p": 0.0515
+      },
+      "mean_diff_pp": 1.04,
+      "diff_boot_ci95_pp": [
+        -0.66,
+        2.77
+      ]
+    },
+    {
+      "pair": "CNN vs LSTM",
+      "seed42_mcnemar": {
+        "b": 22,
+        "c": 29,
+        "p": 0.4011,
+        "p_holm": 0.8022
+      },
+      "paired_t_5seed": {
+        "t": -0.262,
+        "p": 0.8064
+      },
+      "mean_diff_pp": -0.15,
+      "diff_boot_ci95_pp": [
+        -1.77,
+        1.54
+      ]
+    },
+    {
+      "pair": "Deep FFN vs FFN (Nielsen)",
+      "seed42_mcnemar": {
+        "b": 36,
+        "c": 16,
+        "p": 0.0078,
+        "p_holm": 0.0468
+      },
+      "paired_t_5seed": {
+        "t": 5.876,
+        "p": 0.0042
+      },
+      "mean_diff_pp": 2.74,
+      "diff_boot_ci95_pp": [
+        1.46,
+        4.12
+      ]
+    },
+    {
+      "pair": "Deep FFN vs LSTM",
+      "seed42_mcnemar": {
+        "b": 20,
+        "c": 18,
+        "p": 0.8714,
+        "p_holm": 0.8714
+      },
+      "paired_t_5seed": {
+        "t": 2.101,
+        "p": 0.1035
+      },
+      "mean_diff_pp": 1.54,
+      "diff_boot_ci95_pp": [
+        0.04,
+        3.16
+      ]
+    },
+    {
+      "pair": "FFN (Nielsen) vs LSTM",
+      "seed42_mcnemar": {
+        "b": 20,
+        "c": 38,
+        "p": 0.0247,
+        "p_holm": 0.1235
+      },
+      "paired_t_5seed": {
+        "t": -1.485,
+        "p": 0.2118
+      },
+      "mean_diff_pp": -1.19,
+      "diff_boot_ci95_pp": [
+        -3.01,
+        0.58
+      ]
+    }
+  ]
+}

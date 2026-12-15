@@ -1,0 +1,417 @@
+{
+  "HLA-A*02:01": {
+    "counts": {
+      "pool_pre2021": 29377,
+      "pool_post2022_all_minyr": 8061,
+      "pool_post2022_unseen": 5483,
+      "sampled_pre2021": 200,
+      "sampled_pre2021_in_corpus": 122,
+      "sampled_pre2021_ms": 160,
+      "sampled_pre2021_binding": 41,
+      "sampled_post2022_unseen": 200,
+      "sampled_post2022_in_corpus": 0,
+      "sampled_post2022_ms": 157,
+      "sampled_post2022_binding": 45
+    },
+    "0.95": {
+      "pre_n": 200,
+      "pre_hits": 146,
+      "pre_sens": 0.73,
+      "pre_ci95": [
+        0.6646,
+        0.7868
+      ],
+      "post_n": 200,
+      "post_hits": 125,
+      "post_sens": 0.625,
+      "post_ci95": [
+        0.5561,
+        0.6891
+      ],
+      "delta_pp": -10.5,
+      "fisher_p": 0.0322,
+      "ms_pre": [
+        123,
+        160
+      ],
+      "ms_post": [
+        91,
+        157
+      ],
+      "bind_pre": [
+        24,
+        41
+      ],
+      "bind_post": [
+        36,
+        45
+      ]
+    },
+    "0.50": {
+      "pre_n": 200,
+      "pre_hits": 150,
+      "pre_sens": 0.75,
+      "pre_ci95": [
+        0.6857,
+        0.8049
+      ],
+      "post_n": 200,
+      "post_hits": 130,
+      "post_sens": 0.65,
+      "post_ci95": [
+        0.5816,
+        0.7127
+      ],
+      "delta_pp": -10.0,
+      "fisher_p": 0.03793,
+      "ms_pre": [
+        124,
+        160
+      ],
+      "ms_post": [
+        95,
+        157
+      ],
+      "bind_pre": [
+        27,
+        41
+      ],
+      "bind_post": [
+        37,
+        45
+      ]
+    }
+  },
+  "HLA-A*01:01": {
+    "counts": {
+      "pool_pre2021": 5545,
+      "pool_post2022_all_minyr": 442,
+      "pool_post2022_unseen": 193,
+      "sampled_pre2021": 200,
+      "sampled_pre2021_in_corpus": 160,
+      "sampled_pre2021_ms": 174,
+      "sampled_pre2021_binding": 28,
+      "sampled_post2022_unseen": 193,
+      "sampled_post2022_in_corpus": 0,
+      "sampled_post2022_ms": 173,
+      "sampled_post2022_binding": 20
+    },
+    "0.95": {
+      "pre_n": 200,
+      "pre_hits": 121,
+      "pre_sens": 0.605,
+      "pre_ci95": [
+        0.5359,
+        0.6702
+      ],
+      "post_n": 193,
+      "post_hits": 97,
+      "post_sens": 0.5026,
+      "post_ci95": [
+        0.4327,
+        0.5724
+      ],
+      "delta_pp": -10.2,
+      "fisher_p": 0.04302,
+      "ms_pre": [
+        102,
+        174
+      ],
+      "ms_post": [
+        82,
+        173
+      ],
+      "bind_pre": [
+        21,
+        28
+      ],
+      "bind_post": [
+        15,
+        20
+      ]
+    },
+    "0.50": {
+      "pre_n": 200,
+      "pre_hits": 130,
+      "pre_sens": 0.65,
+      "pre_ci95": [
+        0.5816,
+        0.7127
+      ],
+      "post_n": 193,
+      "post_hits": 106,
+      "post_sens": 0.5492,
+      "post_ci95": [
+        0.4787,
+        0.6178
+      ],
+      "delta_pp": -10.1,
+      "fisher_p": 0.05023,
+      "ms_pre": [
+        110,
+        174
+      ],
+      "ms_post": [
+        91,
+        173
+      ],
+      "bind_pre": [
+        22,
+        28
+      ],
+      "bind_post": [
+        15,
+        20
+      ]
+    }
+  },
+  "HLA-A*03:01": {
+    "counts": {
+      "pool_pre2021": 6961,
+      "pool_post2022_all_minyr": 1253,
+      "pool_post2022_unseen": 680,
+      "sampled_pre2021": 200,
+      "sampled_pre2021_in_corpus": 157,
+      "sampled_pre2021_ms": 130,
+      "sampled_pre2021_binding": 71,
+      "sampled_post2022_unseen": 200,
+      "sampled_post2022_in_corpus": 0,
+      "sampled_post2022_ms": 170,
+      "sampled_post2022_binding": 34
+    },
+    "0.95": {
+      "pre_n": 200,
+      "pre_hits": 163,
+      "pre_sens": 0.815,
+      "pre_ci95": [
+        0.7554,
+        0.8627
+      ],
+      "post_n": 200,
+      "post_hits": 158,
+      "post_sens": 0.79,
+      "post_ci95": [
+        0.7284,
+        0.8407
+      ],
+      "delta_pp": -2.5,
+      "fisher_p": 0.6156,
+      "ms_pre": [
+        116,
+        130
+      ],
+      "ms_post": [
+        143,
+        170
+      ],
+      "bind_pre": [
+        48,
+        71
+      ],
+      "bind_post": [
+        18,
+        34
+      ]
+    },
+    "0.50": {
+      "pre_n": 200,
+      "pre_hits": 173,
+      "pre_sens": 0.865,
+      "pre_ci95": [
+        0.8107,
+        0.9055
+      ],
+      "post_n": 200,
+      "post_hits": 166,
+      "post_sens": 0.83,
+      "post_ci95": [
+        0.7718,
+        0.8757
+      ],
+      "delta_pp": -3.5,
+      "fisher_p": 0.40416,
+      "ms_pre": [
+        119,
+        130
+      ],
+      "ms_post": [
+        149,
+        170
+      ],
+      "bind_pre": [
+        55,
+        71
+      ],
+      "bind_post": [
+        20,
+        34
+      ]
+    }
+  },
+  "HLA-B*07:02": {
+    "counts": {
+      "pool_pre2021": 11303,
+      "pool_post2022_all_minyr": 1359,
+      "pool_post2022_unseen": 930,
+      "sampled_pre2021": 200,
+      "sampled_pre2021_in_corpus": 156,
+      "sampled_pre2021_ms": 171,
+      "sampled_pre2021_binding": 29,
+      "sampled_post2022_unseen": 200,
+      "sampled_post2022_in_corpus": 0,
+      "sampled_post2022_ms": 185,
+      "sampled_post2022_binding": 15
+    },
+    "0.95": {
+      "pre_n": 200,
+      "pre_hits": 144,
+      "pre_sens": 0.72,
+      "pre_ci95": [
+        0.6541,
+        0.7776
+      ],
+      "post_n": 200,
+      "post_hits": 163,
+      "post_sens": 0.815,
+      "post_ci95": [
+        0.7554,
+        0.8627
+      ],
+      "delta_pp": 9.5,
+      "fisher_p": 0.03279,
+      "ms_pre": [
+        129,
+        171
+      ],
+      "ms_post": [
+        153,
+        185
+      ],
+      "bind_pre": [
+        15,
+        29
+      ],
+      "bind_post": [
+        10,
+        15
+      ]
+    },
+    "0.50": {
+      "pre_n": 200,
+      "pre_hits": 156,
+      "pre_sens": 0.78,
+      "pre_ci95": [
+        0.7176,
+        0.8318
+      ],
+      "post_n": 200,
+      "post_hits": 173,
+      "post_sens": 0.865,
+      "post_ci95": [
+        0.8107,
+        0.9055
+      ],
+      "delta_pp": 8.5,
+      "fisher_p": 0.03577,
+      "ms_pre": [
+        137,
+        171
+      ],
+      "ms_post": [
+        163,
+        185
+      ],
+      "bind_pre": [
+        19,
+        29
+      ],
+      "bind_post": [
+        10,
+        15
+      ]
+    }
+  },
+  "HLA-B*44:03": {
+    "counts": {
+      "pool_pre2021": 4121,
+      "pool_post2022_all_minyr": 21,
+      "pool_post2022_unseen": 19,
+      "sampled_pre2021": 200,
+      "sampled_pre2021_in_corpus": 162,
+      "sampled_pre2021_ms": 187,
+      "sampled_pre2021_binding": 13,
+      "sampled_post2022_unseen": 19,
+      "sampled_post2022_in_corpus": 0,
+      "sampled_post2022_ms": 3,
+      "sampled_post2022_binding": 16
+    },
+    "0.95": {
+      "pre_n": 200,
+      "pre_hits": 191,
+      "pre_sens": 0.955,
+      "pre_ci95": [
+        0.9167,
+        0.9761
+      ],
+      "post_n": 19,
+      "post_hits": 6,
+      "post_sens": 0.3158,
+      "post_ci95": [
+        0.1536,
+        0.5399
+      ],
+      "delta_pp": -63.9,
+      "fisher_p": 0.0,
+      "ms_pre": [
+        184,
+        187
+      ],
+      "ms_post": [
+        2,
+        3
+      ],
+      "bind_pre": [
+        7,
+        13
+      ],
+      "bind_post": [
+        4,
+        16
+      ]
+    },
+    "0.50": {
+      "pre_n": 200,
+      "pre_hits": 192,
+      "pre_sens": 0.96,
+      "pre_ci95": [
+        0.9231,
+        0.9796
+      ],
+      "post_n": 19,
+      "post_hits": 6,
+      "post_sens": 0.3158,
+      "post_ci95": [
+        0.1536,
+        0.5399
+      ],
+      "delta_pp": -64.4,
+      "fisher_p": 0.0,
+      "ms_pre": [
+        184,
+        187
+      ],
+      "ms_post": [
+        2,
+        3
+      ],
+      "bind_pre": [
+        8,
+        13
+      ],
+      "bind_post": [
+        4,
+        16
+      ]
+    }
+  }
+}

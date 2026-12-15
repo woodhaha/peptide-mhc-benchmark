@@ -1,0 +1,50 @@
+{
+ "per_allele": {
+  "HLA-A*02:01": {
+   "n": 25,
+   "in_mhcflurry_training": 25,
+   "non_overlapping": []
+  },
+  "HLA-A*01:01": {
+   "n": 25,
+   "in_mhcflurry_training": 25,
+   "non_overlapping": []
+  },
+  "HLA-A*03:01": {
+   "n": 25,
+   "in_mhcflurry_training": 25,
+   "non_overlapping": []
+  },
+  "HLA-B*07:02": {
+   "n": 25,
+   "in_mhcflurry_training": 25,
+   "non_overlapping": []
+  },
+  "HLA-B*44:03": {
+   "n": 25,
+   "in_mhcflurry_training": 17,
+   "non_overlapping": [
+    "HADQLTPTW",
+    "SQNGIVLSW",
+    "AEHILLWMS",
+    "AEIAKLLPG",
+    "AEIDLQELQ",
+    "AEIDNVKKQ",
+    "AELDPVEYT",
+    "AELVFLYDK"
+   ]
+  }
+ },
+ "total_epitopes": 125,
+ "total_in_corpus": 117,
+ "non_overlapping": [
+  "HADQLTPTW",
+  "SQNGIVLSW",
+  "AEHILLWMS",
+  "AEIAKLLPG",
+  "AEIDLQELQ",
+  "AEIDNVKKQ",
+  "AELDPVEYT",
+  "AELVFLYDK"
+ ]
+}
