@@ -79,9 +79,9 @@ fig, axes = plt.subplots(1, 3, figsize=(146.6 / 25.4, 3.4), gridspec_kw={'wspace
 
 # Panel A: canonical
 ax = axes[0]
-ax.bar(x - w / 2, c_sens, w, yerr=c_sens_err, error_kw=dict(lw=0.6), color=BLUE, label="Sensitivity")
-ax.bar(x + w / 2, c_spec, w, yerr=c_spec_err, error_kw=dict(lw=0.6), color=GREY, label="Specificity")
-ax.axhline(0.90, color="#BBBBBB", ls="--", lw=0.7)
+ax.bar(x - w / 2, c_sens, w, yerr=c_sens_err, error_kw=dict(lw=0.7, ecolor="black", zorder=10), color=BLUE, zorder=2, label="Sensitivity")
+ax.bar(x + w / 2, c_spec, w, yerr=c_spec_err, error_kw=dict(lw=0.7, ecolor="black", zorder=10), color=GREY, zorder=2, label="Specificity")
+ax.axhline(0.90, color="#BBBBBB", ls="--", lw=0.7, zorder=1)
 ax.set_ylim(0, 1.06); ax.set_ylabel("Canonical (@0.95)\nsensitivity / specificity")
 ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=45, ha="right", fontsize=6.5)
 ax.legend(bbox_to_anchor=(0.5, -0.16), loc="upper center", ncol=2, fontsize=6.5)
@@ -89,9 +89,9 @@ ax.text(-0.18, 1.02, "A", transform=ax.transAxes, fontsize=9, fontweight="bold")
 
 # Panel B: non-canonical per-allele vs weighted pan (5-seed mean +/- SD)
 ax = axes[1]
-ax.bar(x - w / 2, pa, w, yerr=pa_err, error_kw=dict(lw=0.6), color=BLUE, label="Per-allele")
-ax.bar(x + w / 2, pn, w, yerr=pn_err, error_kw=dict(lw=0.6), color=ORANGE, label="Weighted pan")
-ax.axhline(0.90, color="#BBBBBB", ls="--", lw=0.7)
+ax.bar(x - w / 2, pa, w, yerr=pa_err, error_kw=dict(lw=0.7, ecolor="black", zorder=10), color=BLUE, zorder=2, label="Per-allele")
+ax.bar(x + w / 2, pn, w, yerr=pn_err, error_kw=dict(lw=0.7, ecolor="black", zorder=10), color=ORANGE, zorder=2, label="Weighted pan")
+ax.axhline(0.90, color="#BBBBBB", ls="--", lw=0.7, zorder=1)
 ax.set_ylim(0, 1.06); ax.set_ylabel("Non-canonical sensitivity\n(@0.95)")
 ax.set_xticks(x); ax.set_xticklabels(LABELS, rotation=45, ha="right", fontsize=6.5)
 ax.legend(bbox_to_anchor=(0.5, -0.16), loc="upper center", ncol=2, fontsize=6.5)
@@ -99,17 +99,17 @@ ax.text(-0.18, 1.02, "B", transform=ax.transAxes, fontsize=9, fontweight="bold")
 
 # Panel C: zero-contamination temporal holdout (n<30 hatched + annotated)
 ax = axes[2]
-ax.bar(x - w / 2, pre, w, yerr=pre_err, error_kw=dict(lw=0.6), color=GREY, label="Pre-2021")
+ax.bar(x - w / 2, pre, w, yerr=pre_err, error_kw=dict(lw=0.7, ecolor="black", zorder=10), color=GREY, zorder=2, label="Pre-2021")
 small_n = [n < 30 for n in post_n]
 for i in range(len(ALLELES)):
     if small_n[i]:
-        ax.bar(x[i] + w / 2, post[i], w, yerr=[[post_err[0, i]], [post_err[1, i]]], error_kw=dict(lw=0.6),
-               color=BLUE, hatch="///", edgecolor="white", linewidth=0.0)
+        ax.bar(x[i] + w / 2, post[i], w, yerr=[[post_err[0, i]], [post_err[1, i]]], error_kw=dict(lw=0.7, ecolor="black", zorder=10),
+               color=BLUE, hatch="///", edgecolor="white", linewidth=0.0, zorder=2)
         ax.text(x[i] + w / 2, post[i] + post_err[1, i] + 0.03, f"n={post_n[i]}",
-                ha="center", va="bottom", fontsize=6, fontweight="bold")
+                ha="center", va="bottom", fontsize=6, fontweight="bold", zorder=11)
     else:
-        ax.bar(x[i] + w / 2, post[i], w, yerr=[[post_err[0, i]], [post_err[1, i]]], error_kw=dict(lw=0.6),
-               color=BLUE, label="Post-2022" if i == 0 else None)
+        ax.bar(x[i] + w / 2, post[i], w, yerr=[[post_err[0, i]], [post_err[1, i]]], error_kw=dict(lw=0.7, ecolor="black", zorder=10),
+               color=BLUE, zorder=2, label="Post-2022" if i == 0 else None)
 handles, labels = ax.get_legend_handles_labels()
 if "Post-2022" not in labels:
     ax.bar([], [], color=BLUE, label="Post-2022")

@@ -67,20 +67,20 @@ pB <- ggplot(deep_f1, aes(x = Class, y = F1, fill = Class)) +
   theme_minimal(base_size = 9.5) +
   theme(plot.subtitle = element_text(size = 7.5, color = "grey35"))
 
-# ── Panel C: Label-source controls ──
+# ── Panel C: Label-source controls (all 3 with 5-seed mean +/- SD) ──
+pssm_ms <- fromJSON("02_Data/cleaned/pssm_multiseed_results.json")
 label_df <- tribble(~Label_Source, ~Accuracy, ~SD,
   "MHCflurry 2.2.1", df_row$Accuracy, df_row$SD,
-  "PSSM (biophysics)", 82.6, 0.0,
+  "PSSM (biophysics)", pssm_ms$models$`Deep FFN`$mean * 100, pssm_ms$models$`Deep FFN`$sd * 100,
   "Random (i.i.d.)", 34.5, 1.7
 ) %>% mutate(Label_Source = factor(Label_Source, levels = rev(c("MHCflurry 2.2.1", "PSSM (biophysics)", "Random (i.i.d.)"))))
 pC <- ggplot(label_df, aes(x = Accuracy, y = Label_Source, fill = Label_Source)) +
   geom_col(width = 0.5, alpha = 0.9) +
   geom_errorbarh(aes(xmin = Accuracy - SD, xmax = Accuracy + SD),
-                 height = 0.15, linewidth = 0.5, color = "gray25",
-                 data = ~ filter(.x, SD > 0)) +
+                 height = 0.15, linewidth = 0.5, color = "gray25") +
   geom_text(aes(x = Accuracy + SD, label = sprintf("%.1f%%", Accuracy)), hjust = -0.15, size = 3.2, fontface = "bold") +
   scale_fill_manual(values = c("MHCflurry 2.2.1" = npg_navy, "PSSM (biophysics)" = npg_red, "Random (i.i.d.)" = "grey60"), guide = "none") +
-  labs(subtitle = "PSSM on separate 15K pool", x = "Accuracy (%)", y = NULL) +
+  labs(subtitle = "5-seed mean \u00b1 SD (PSSM on 15K pool)", x = "Accuracy (%)", y = NULL) +
   scale_x_continuous(limits = c(0, 118), breaks = c(0, 25, 50, 75, 100)) +
   theme_minimal(base_size = 9.5) +
   theme(plot.subtitle = element_text(size = 7.5, color = "grey35"),

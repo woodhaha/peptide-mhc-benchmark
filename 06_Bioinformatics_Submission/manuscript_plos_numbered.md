@@ -44,7 +44,7 @@ Crucially, balanced-set accuracy overstates real-world discrimination: under the
 
 ### 2.2 Label-source controls
 
-Label provenance strongly bounded learnability (Table 3, Figure 1C). Deep FFN achieved 92.5 ± 1.0% on MHCflurry 2.2.1 labels, 82.6% on a deterministic crystallographic HLA-A\*02:01 PSSM (evaluated on a separate 15,000-peptide pool, single seed, where Random Forest reached 87.0% and CNN 85.2% — illustrating a label-by-architecture interaction rather than a strict head-to-head comparison), and chance accuracy on an independent and identically distributed (i.i.d.) random-label null (34.5 ± 1.7% vs 33.3% expected; all six architectures 32.4–35.1%, Figure S1A). Collapse to chance under i.i.d. random labels rules out evaluation leakage or degenerate-null artifacts in the training pipeline.
+Label provenance strongly bounded learnability (Table 3, Figure 1C). Across five training seeds, Deep FFN achieved 92.5 ± 1.0% on MHCflurry 2.2.1 labels, 82.6 ± 2.8% on a deterministic crystallographic HLA-A\*02:01 PSSM (evaluated on a separate 15,000-peptide pool, 1,152 balanced / 115 test, where CNN reached 84.7 ± 1.6% and Random Forest 84.2 ± 1.1% — illustrating a label-by-architecture interaction rather than a strict head-to-head comparison), and chance accuracy on an independent and identically distributed (i.i.d.) random-label null (34.5 ± 1.7% vs 33.3% expected; all six architectures 32.4–35.1%, Figure S1A). Collapse to chance under i.i.d. random labels rules out evaluation leakage or degenerate-null artifacts in the training pipeline.
 
 ### 2.3 Unified cross-validation encoding comparison
 
@@ -127,7 +127,7 @@ In controlled peptide–MHC-I student–teacher distillation, architecture choic
 
 ### 4.1 Core training data, label controls, and splits
 
-A pool of 100,000 random 9-mers was sampled uniformly from the 20 standard amino acids (Table 1) and labeled with MHCflurry 2.2.1 (`Class1AffinityPredictor` `prediction_percentile`, June 2020 weights verified from download metadata) against HLA-A\*02:01 as SB (rank < 0.5%), WB (0.5% ≤ rank < 2.0%), or NB (rank ≥ 2.0%) [5]. Downsampling to equal class counts yielded 5,190 peptides (1,730/class), partitioned by simple random 90/10 splitting (seed 42) into training (n = 4,671: 1,572 NB, 1,549 WB, 1,550 SB) and held-out test (n = 519: 158 NB, 181 WB, 180 SB; 69.6% binders) sets. Label-source controls comprised (i) a deterministic crystallographic HLA-A\*02:01 PSSM evaluated on a separate 15,000-peptide pool (single seed) and (ii) i.i.d. random labels sampled uniformly from `{0, 1, 2}` on both training and test splits across the same five seeds (`0, 1, 42, 123, 2024`).
+A pool of 100,000 random 9-mers was sampled uniformly from the 20 standard amino acids (Table 1) and labeled with MHCflurry 2.2.1 (`Class1AffinityPredictor` `prediction_percentile`, June 2020 weights verified from download metadata) against HLA-A\*02:01 as SB (rank < 0.5%), WB (0.5% ≤ rank < 2.0%), or NB (rank ≥ 2.0%) [5]. Downsampling to equal class counts yielded 5,190 peptides (1,730/class), partitioned by simple random 90/10 splitting (seed 42) into training (n = 4,671: 1,572 NB, 1,549 WB, 1,550 SB) and held-out test (n = 519: 158 NB, 181 WB, 180 SB; 69.6% binders) sets. Label-source controls comprised (i) a deterministic crystallographic HLA-A\*02:01 PSSM evaluated on a separate 15,000-peptide pool (balanced n = 1,152; 1,037 train / 115 test) across the same five seeds (`0, 1, 42, 123, 2024`) and (ii) i.i.d. random labels sampled uniformly from `{0, 1, 2}` on both training and test splits across the same five seeds.
 
 ### 4.2 Peptide encodings and unified cross-validation
 
@@ -242,7 +242,7 @@ AI-assisted tools (Claude Code / Anthropic and Antigravity / Google DeepMind) we
 
 ## Figure legends
 
-**Figure 1.** Controlled student–teacher benchmark on HLA-A\*02:01. (A) Test accuracy across six classifier architectures on the 519-peptide MHCflurry-labeled test set (five-seed mean ± SD; † labeler evaluated on its own labels). (B) Five-seed per-class F1 for Deep FFN (mean ± SD; weak binders form the performance bottleneck). (C) Label-source controls: MHCflurry 2.2.1 (92.5 ± 1.0%), PSSM on a separate 15,000-peptide pool (82.6%), and i.i.d. random labels at chance (34.5 ± 1.7%). (D) Unified five-fold stratified CV accuracy across all six peptide-encoding strategies (mean ± SD; compact BLOSUM62 outperforms all ESM-2 checkpoints).
+**Figure 1.** Controlled student–teacher benchmark on HLA-A\*02:01. (A) Test accuracy across six classifier architectures on the 519-peptide MHCflurry-labeled test set (five-seed mean ± SD; † labeler evaluated on its own labels). (B) Five-seed per-class F1 for Deep FFN (mean ± SD; weak binders form the performance bottleneck). (C) Label-source controls (five-seed mean ± SD): MHCflurry 2.2.1 (92.5 ± 1.0%), PSSM on a separate 15,000-peptide pool (82.6 ± 2.8%), and i.i.d. random labels at chance (34.5 ± 1.7%). (D) Unified five-fold stratified CV accuracy across all six peptide-encoding strategies (mean ± SD; compact BLOSUM62 outperforms all ESM-2 checkpoints).
 
 Alt text: Four bar charts labelled A to D showing (A) five-seed test accuracy with error bars for six classifiers plus the MHCflurry 2.2.1 ceiling, (B) five-seed per-class F1 scores for Deep FFN across strong, weak, and non-binders, (C) accuracy under three label sources, and (D) unified five-fold cross-validation accuracy with error bars across six peptide-encoding strategies.
 
@@ -321,12 +321,12 @@ Alt text: Grouped bar chart with Wilson error bars across five HLA class I allel
 
 <sup>†</sup> Accuracy measures agreement with MHCflurry 2.2.1 test labels (158 NB, 181 WB, 180 SB). MHCflurry scores 100% as the labeler ceiling; NetMHCpan-4.1 web and standalone 4.1b disagreement quantifies cutpoint calibration and calibration-provenance sensitivity (§2.6).
 
-**Table 3.** Deep FFN performance across label-source controls (mean ± SD across five seeds where applicable).
+**Table 3.** Deep FFN performance across label-source controls (five-seed mean ± SD, `ddof=1`).
 
 | Label source | Accuracy (%) | Notes |
 |--------------|:------------:|-------|
 | MHCflurry 2.2.1 labels | 92.5 ± 1.0 | 5,190 peptides (4,671 train / 519 test), 5 seeds |
-| Crystallographic PSSM | 82.6 | Separate 15,000-peptide pool, single seed (RF 87.0%, CNN 85.2%) |
+| Crystallographic PSSM | 82.6 ± 2.8 | Separate 15,000-peptide pool (1,152 balanced / 115 test), 5 seeds (CNN 84.7 ± 1.6%, RF 84.2 ± 1.1%) |
 | Random (i.i.d. uniform) | 34.5 ± 1.7 | Chance-level null (expected 33.3%), 5 seeds |
 
 **Table 4.** Unified five-fold stratified cross-validation accuracy across peptide-encoding strategies (n = 5,190; sample SD `ddof=1`).
