@@ -53,6 +53,6 @@ with tempfile.TemporaryDirectory() as td:
     src.write_text(md, encoding="utf-8")
     subprocess.run(["pandoc", str(src), "-o", str(OUT), "--pdf-engine=xelatex",
                     "-V", "geometry:margin=1.5cm", "-V", "fontsize=10pt",
-                    "-V", "mainfont=Cambria", "-V", "monofont=Consolas", "--resource-path", str(ROOT)], check=True)
+                    "-V", "mainfont=Cambria", "-V", "monofont=DejaVu Sans Mono", "--resource-path", str(ROOT)], check=True)
 
 print(f"wrote {OUT} with {len(pages)} figures")

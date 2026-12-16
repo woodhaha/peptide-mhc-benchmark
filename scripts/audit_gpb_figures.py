@@ -102,7 +102,7 @@ def audit(pdf_path: pathlib.Path):
             warns.append(f"embedded raster {r['px']} at {ppi:.0f} ppi "
                          f"({r['w_mm']}x{r['h_mm']} mm) -> {ppi*scale:.0f} ppi printed; "
                          f"GPB wants {RPI_LINEART} for line art")
-    SINGLE_PANEL_FILES = set()
+    SINGLE_PANEL_FILES = {"FigureS3_calibration.pdf"}
     if lowers:
         fails.append(f"panel letters lowercase {lowers}; GPB requires uppercase A/B/C/D")
     if not uppers and not lowers and pdf_path.name not in SINGLE_PANEL_FILES:
