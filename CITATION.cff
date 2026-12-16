@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or benchmark in your research, please cite it as below."
 title: "Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier"
-version: "2.0.0"
+version: "2.1.0"
 doi: "10.5281/zenodo.23615308"
 type: software
 authors:

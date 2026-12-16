@@ -9,7 +9,7 @@
 
 Systematic computational benchmark of six model architectures (5-seed paired evaluation), six peptide encodings (unified 5-fold cross-validation), label-source controls, external experimental validation, and five-allele generalization (*HLA-A\*02:01*, *A\*01:01*, *A\*03:01*, *B\*07:02*, and *B\*44:03*) including 25,601 verified mono-allelic mass-spectrometry-eluted ligands and a zero-contamination post-2022 temporal holdout.
 
-**Manuscript**: *Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier* (submitted to *Genomics, Proteomics & Bioinformatics*; 6 main figures + Figures S1–S4, Tables 1–3 + Tables S1–S8, 44 numbered AMA references). Frozen v2.0.0 archive on Zenodo: [10.5281/zenodo.23615308](https://doi.org/10.5281/zenodo.23615308) (version DOI [10.5281/zenodo.25264497](https://doi.org/10.5281/zenodo.25264497)).
+**Manuscript**: *Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier* (submitted to *Genomics, Proteomics & Bioinformatics*; 6 main figures + Figures S1–S4, Tables 1–3 + Tables S1–S7, 44 numbered AMA references). Frozen v2.1.0 archive on Zenodo: [10.5281/zenodo.23615308](https://doi.org/10.5281/zenodo.23615308) (version DOI [10.5281/zenodo.25272537](https://doi.org/10.5281/zenodo.25272537)).
 
 ---
 
@@ -40,7 +40,7 @@ The top three neural architectures span 1.7 percentage points (Holm-adjusted pai
 | 42 curated IEDB *HLA-A\*02:01* epitopes | Deep FFN sensitivity **97.6% (41/42)**, ROC AUC **0.974** (homopolymer spec 75.0%, IEDB negative spec 90.0%); NetMHCpan-4.1b BA 85.7% (*p* = 0.063), EL 90.5% (*p* = 0.250) |
 | Unified 5-fold encoding CV (BLOSUM62 vs. ESM-2) | BLOSUM62 **93.1% ± 0.6%** vs. ESM-2 t12 **91.0% ± 0.6%** (*p* = 0.002), t33 (650M) **90.5% ± 0.7%** (*p* = 0.001), t6 **81.6% ± 0.7%**, t6 mean pool **62.5% ± 0.8%** |
 | Matched canonical vs. non-canonical (unified motif; *n* = 4,027 / 2,197) | Canonical aligned to 0.95 → non-canonical: Deep FFN **0.268**, MHCflurry 2.2.1 **0.384**, BigMHC **0.530**, MUNIS **0.585** |
-| Verified mono-allelic MS-eluted 9-mers (*n* = 25,601, 5 alleles) | Canonical **97.7–100.0%** vs. non-canonical: Deep FFN **16.7–57.8%**, MHCflurry 2.2.1 **44.4–85.6%**, MHCflurry 2.5.37 **44.4–89.8%**, NetMHCpan-4.1b EL **38.6–58.5%** (BA **29.3–43.7%**), NetMHCpan-4.2f EL **37.7–58.0%** (BA **32.1–47.1%**) |
+| Verified mono-allelic MS-eluted 9-mers (*n* = 25,601, 5 alleles) | Canonical **97.7–100.0%** vs. non-canonical: Deep FFN **16.7–57.8%**, MHCflurry 2.2.1 **44.4–85.6%**, MHCflurry 2.5.37 **44.4–89.8%**, NetMHCpan-4.1b EL **38.6–58.5%** (BA **29.3–43.7%**), NetMHCpan-4.2f EL **37.7–58.0%** (BA **32.1–47.1%**), MUNIS **64.0–90.9%** (nominal; **52.3–74.1%** at canonical-95 alignment), BigMHC_EL **16.7–54.9%** (canonical-95 aligned) |
 | Zero-contamination post-2022 temporal holdout (0/812 in-corpus) | *A\*02:01* 0.730 → 0.625 (*p* = 0.032); *A\*01:01* 0.605 → 0.503 (*p* = 0.043); *A\*03:01* 0.815 → 0.790 (*p* = 0.616); *B\*07:02* 0.720 → 0.815 (*p* = 0.033); *B\*44:03* 0.955 → 0.316 (*n* = 19, *p* < 0.001) |
 | Cancer hotspot mutation scan (16 mutations, 69 windows) | **7 epitope-altering events** (*\|ΔS\|* ≥ 0.20), led by *KRAS* G12V (`YKLVVVGAV`, +0.50) and *TP53* R248W (`MNWRPILTI`, +0.43) |
 
@@ -104,12 +104,11 @@ python export_weights.py
 # 4. Build verified mono-allelic MS, zero-contamination temporal, and unified non-canonical sets from IEDB bulk export
 python scripts/build_clean_iedb_benchmarks.py --zip <path/to/mhc_ligand_full_single_file.zip>
 
-# 5. Evaluate all multi-allele, temporal, MS, 6,524-affinity, matched-alignment, and TCGA benchmarks
+# 5. Evaluate all multi-allele, temporal, MS, 6,524-affinity, and matched-alignment benchmarks
 python scripts/evaluate_all_clean_benchmarks.py --models --mhc221 --mhc2537
 python scripts/run_netmhcpan_monoallelic_ms.py
 python scripts/recompute_6524_benchmark.py --mhcflurry-only --models
 python scripts/recompute_s2a_matched.py
-python scripts/recompute_tcga_immune.py
 
 # 6. Regenerate all 6 main + 4 supplementary figures and run GPB figure QA
 Rscript scripts/merge_figures.R
@@ -135,7 +134,7 @@ python scripts/audit_gpb_figures.py --column 146.6
 ├── pmhcbenchmark/                  # Pure-NumPy inference package for the five HLA class I alleles
 ├── scripts/                        # End-to-end benchmark, evaluation, plotting, and GPB figure QA scripts
 ├── src/                            # Multi-allele training, weight export, and Figure 2 generation scripts
-├── supplementary/                  # Supplementary Tables S1–S8, motif rules report, and supplementary_data.zip
+├── supplementary/                  # Supplementary Tables S1–S7, motif rules report, and supplementary_data.zip
 ├── peptide_audit.py                # Standalone benchmark-hygiene CLI
 ├── audit_config.json               # Manuscript consistency tripwire configuration
 ├── CITATION.cff                    # Machine-readable citation metadata (Zenodo DOI 10.5281/zenodo.23615308)
