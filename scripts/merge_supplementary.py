@@ -113,7 +113,7 @@ def plot_s2(ax):
                         max(0.0, s2["predictors"][p]["anchor_violating_ci95"][1] - s2["predictors"][p]["anchor_violating_sens"])] for p in predictors]).T
     x = np.arange(len(predictors)); w = 0.34; g = 0.025
     ax.bar(x - w/2 - g, canon, w, facecolor=BLUE, alpha=0.38, edgecolor=BLUE, hatch="///", lw=0.7,
-           label="Canonical (fixed 0.95, A)")
+           label="Canonical (fixed 0.95)")
     ax.bar(x + w/2 + g, noncan, w, yerr=nc_err, capsize=2.2, error_kw=dict(lw=0.65, zorder=10),
            color=ORANGE, label="Non-canonical")
     ax.axhline(0.95, color="#999999", ls="--", lw=0.75)
@@ -125,6 +125,7 @@ def plot_s2(ax):
     for i in range(4):
         ax.annotate(f"{noncan[i]:.2f}", (x[i] + w/2 + g + 0.03, noncan[i] + nc_err[1, i]),
                     textcoords="offset points", xytext=(0, 3), ha="center", fontsize=7.4)
+    ax.legend(loc="upper left", ncol=2, fontsize=7.4, frameon=False)
 
 # ================= S2B: 25,601 verified mono-allelic MS ligands across 5 alleles =================
 def plot_ms_eluted(ax):
@@ -146,12 +147,13 @@ def plot_ms_eluted(ax):
     ax.text(4.06, 88.2, "90% ref", fontsize=7.4, color="#555555", ha="left", va="top")
     ax.set_xticks(x)
     ax.set_xticklabels([f"{lb}\nn={n:,}\n(nc={nc:,})" for lb, n, nc in zip(labels, ns, n_nc)], fontsize=7.4)
-    ax.set_ylim(0, 114); ax.set_yticks([0, 20, 40, 60, 80, 100])
+    ax.set_ylim(0, 132); ax.set_yticks([0, 20, 40, 60, 80, 100])
     ax.tick_params(axis="y", labelsize=7.4)
     ax.set_ylabel("Mono-allelic MS ligands\nrecognized (%)", fontsize=7.8)
     for i in range(len(labels)):
         ax.text(x[i] - w/2 - g, canon[i] + c_err[1, i] + 2.0, f"{canon[i]:.1f}", ha="center", fontsize=7.4)
         ax.text(x[i] + w/2 + g + 0.03, noncanon[i] + nc_err[1, i] + 2.0, f"{noncanon[i]:.1f}", ha="center", fontsize=7.4)
+    ax.legend(loc="upper center", ncol=2, fontsize=7.4, frameon=False)
 
 # ================= S3A: rank-rank offset =================
 def plot_s4(ax):
@@ -203,7 +205,7 @@ def plot_s6(ax):
     ax.set_xlabel("False positive rate", fontsize=7.8); ax.set_ylabel("True positive rate", fontsize=7.8)
     ax.set_xlim(0,1); ax.set_ylim(0,1.02)
     ax.tick_params(labelsize=7.4)
-    ax.legend(loc="upper center", ncol=2, fontsize=7.2, frameon=False)
+    ax.legend(loc="upper center", ncol=2, fontsize=7.4, frameon=False)
 
 # ================= combine =================
 # Fig S1: 3 panels — independent top/bottom left margins so Panel A sits flush-left
@@ -297,9 +299,9 @@ def plot_s2d_contaminants(ax):
 
     y = np.arange(len(methods))
     h = 0.36
-    c_p2p, c_fy = "#5E3C99", "#D95F02"
-    ax.barh(y + h/2, p2p, h, color=c_p2p, alpha=0.88, label="A*02:01 P2=P (n=651)")
-    ax.barh(y - h/2, fy, h, color=c_fy, alpha=0.88, label="B*07:02 C1R P2 in {F,Y} (n=864)")
+    c_p2p, c_fy = "#5E3C99", "#1B9E77"
+    ax.barh(y + h/2, p2p, h, color=c_p2p, alpha=0.88, label="P2=P")
+    ax.barh(y - h/2, fy, h, color=c_fy, alpha=0.88, label="P2 in {F,Y}")
     for i in range(len(methods)):
         ax.text(p2p[i] + 1.5, y[i] + h/2, f"{p2p[i]+1e-9:.1f}%", va="center", ha="left", fontsize=7.4, color="#222222")
         ax.text(fy[i] + 1.5, y[i] - h/2, f"{fy[i]+1e-9:.1f}%", va="center", ha="left", fontsize=7.4, color="#222222")
@@ -309,6 +311,7 @@ def plot_s2d_contaminants(ax):
     ax.set_xticks([0, 25, 50, 75, 100])
     ax.tick_params(axis="x", labelsize=7.4)
     ax.set_xlabel("Endogenous background called positive (%)", fontsize=7.3)
+    ax.legend(loc="lower right", fontsize=7.4, frameon=True, facecolor="white", edgecolor="#DDDDDD", framealpha=0.92)
 
 
 # Fig S2: 2x2 non-canonical deficit across predictors (A), 25,601 mono-allelic MS (B),
@@ -327,18 +330,6 @@ cb2c.set_label("NC recall (%)", fontsize=7.4, labelpad=3)
 cb2c.ax.tick_params(labelsize=7.4)
 ax2d = fig2.add_axes([0.705, 0.075, 0.280, 0.365])
 plot_s2d_contaminants(ax2d)
-from matplotlib.patches import Patch
-fig2.legend(
-    handles=[
-        Patch(facecolor=BLUE, alpha=0.38, edgecolor=BLUE, hatch="///", lw=0.7, label="Canonical (fixed 0.95, A)"),
-        Patch(color=BLUE, label="Canonical (empirical, B)"),
-        Patch(color=ORANGE, label="Non-canonical (A, B)"),
-        Patch(color="#5E3C99", label="A*02:01 P2=P (n=651)"),
-        Patch(color="#D95F02", label="B*07:02 C1R P2 in {F,Y} (n=864)"),
-    ],
-    loc="upper center", bbox_to_anchor=(0.53, 0.985), ncol=3, fontsize=7.4, frameon=False,
-    columnspacing=1.1, handlelength=1.4,
-)
 fig2.text(0.012, 0.905, "A", fontweight="bold", fontsize=12, va="bottom", ha="left")
 fig2.text(0.435, 0.905, "B", fontweight="bold", fontsize=12, va="bottom", ha="left")
 fig2.text(0.012, 0.455, "C", fontweight="bold", fontsize=12, va="bottom", ha="left")
@@ -360,7 +351,7 @@ def plot_s3b(ax):
     ax.set_ylim(0, 122); ax.set_yticks([0, 20, 40, 60, 80, 100])
     ax.set_ylabel("vs MHCflurry 2.2.1 (%)", fontsize=7.8)
     ax.tick_params(axis="y", labelsize=7.4)
-    ax.legend(loc="upper center", ncol=2, fontsize=7.2, frameon=False)
+    ax.legend(loc="upper center", ncol=2, fontsize=7.4, frameon=False)
     for i in range(len(conds)):
         ax.text(x[i]-w/2, rho[i]+1.5, f"{rho[i]:.1f}", ha="center", fontsize=7.4)
         ax.text(x[i]+w/2, agree[i]+1.5, f"{agree[i]:.1f}", ha="center", fontsize=7.4)
@@ -381,7 +372,7 @@ def plot_s3c(ax):
     ax.set_ylim(0, 122); ax.set_yticks([0, 20, 40, 60, 80, 100])
     ax.set_ylabel("3-class agreement (%)", fontsize=7.8)
     ax.tick_params(axis="y", labelsize=7.4)
-    ax.legend(loc="upper center", ncol=2, fontsize=7.2, frameon=False)
+    ax.legend(loc="upper center", ncol=2, fontsize=7.4, frameon=False)
     for i in range(len(conds)):
         ax.text(x[i]-w/2, default[i]+1.5, f"{default[i]:.0f}", ha="center", fontsize=7.4)
         ax.text(x[i]+w/2, aligned[i]+1.5, f"{aligned[i]:.0f}", ha="center", fontsize=7.4)
@@ -398,7 +389,7 @@ def plot_s3d(ax):
     ax.set_ylim(0.85, 1.05); ax.set_yticks([0.86, 0.90, 0.94, 0.98, 1.02])
     ax.set_ylabel("ROC AUC (6,524 affinities)", fontsize=7.8)
     ax.tick_params(axis="y", labelsize=7.4)
-    ax.legend(loc="upper center", ncol=2, fontsize=7.2, frameon=False)
+    ax.legend(loc="upper center", ncol=2, fontsize=7.4, frameon=False)
     for i in range(2):
         ax.text(x[i]-w/2, ba[i]+0.004, f"{ba[i]:.3f}", ha="center", fontsize=7.4)
         ax.text(x[i]+w/2, el[i]+0.004, f"{el[i]:.3f}", ha="center", fontsize=7.4)
