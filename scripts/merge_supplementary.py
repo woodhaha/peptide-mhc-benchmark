@@ -100,7 +100,7 @@ def plot_s1_recovery(ax):
     ax.set_ylim(-0.6, len(peps) + 0.3)
     from matplotlib.patches import Patch
     ax.legend(handles=[Patch(color=BLUE, label="Recovered (8/9)"), Patch(color=ORANGE, label="Missed (1/9)")],
-              loc="upper right", bbox_to_anchor=(1.0, 1.13), ncol=2, fontsize=7.0)
+              loc="upper right", bbox_to_anchor=(1.0, 1.13), ncol=2, fontsize=7.4)
 
 # ================= S2A: non-canonical gap (matched unified-motif intersection: 4,027 canon / 2,197 NC) =================
 def plot_s2(ax):
@@ -203,7 +203,7 @@ def plot_s6(ax):
     ax.set_xlabel("False positive rate", fontsize=7.8); ax.set_ylabel("True positive rate", fontsize=7.8)
     ax.set_xlim(0,1); ax.set_ylim(0,1.02)
     ax.tick_params(labelsize=7.4)
-    ax.legend(loc="lower right", fontsize=7.4)
+    ax.legend(loc="upper center", ncol=2, fontsize=7.2, frameon=False)
 
 # ================= combine =================
 # Fig S1: 3 panels — independent top/bottom left margins so Panel A sits flush-left
@@ -345,9 +345,75 @@ fig2.text(0.012, 0.455, "C", fontweight="bold", fontsize=12, va="bottom", ha="le
 fig2.text(0.620, 0.455, "D", fontweight="bold", fontsize=12, va="bottom", ha="left")
 save(fig2, "FigureS2_noncanonical_ms_gaps")
 
-# Fig S3: A*02:01 rank-rank calibration offset
-fig3, ax3a = plt.subplots(1, 1, figsize=(150/25.4, 84/25.4))
-plot_s4(ax3a)
+# ================= S3B: rank correlation vs hard-label agreement =================
+def plot_s3b(ax):
+    cmp = json.load(open("02_Data/cleaned/netmhcpan42_comparison.json", encoding="utf-8"))["519"]
+    conds = [("4.1b\nBA", cmp["nmp41"]["BA_Rank"]), ("4.1b\nEL", cmp["nmp41"]["EL_Rank"]),
+             ("4.2f\nBA", cmp["nmp42"]["BA_Rank"]), ("4.2f\nEL", cmp["nmp42"]["EL_Rank"])]
+    labels = [c[0] for c in conds]
+    rho = [c[1]["spearman_vs_mhcflurry221"] * 100 for c in conds]
+    agree = [c[1]["3class_agreement_pct"] for c in conds]
+    x = np.arange(len(conds)); w = 0.36
+    ax.bar(x - w/2, rho, w, color=BLUE, label="Spearman \u03c1 (rank)")
+    ax.bar(x + w/2, agree, w, color=ORANGE, label="3-class agreement")
+    ax.set_xticks(x); ax.set_xticklabels(labels, fontsize=7.4)
+    ax.set_ylim(0, 122); ax.set_yticks([0, 20, 40, 60, 80, 100])
+    ax.set_ylabel("vs MHCflurry 2.2.1 (%)", fontsize=7.8)
+    ax.tick_params(axis="y", labelsize=7.4)
+    ax.legend(loc="upper center", ncol=2, fontsize=7.2, frameon=False)
+    for i in range(len(conds)):
+        ax.text(x[i]-w/2, rho[i]+1.5, f"{rho[i]:.1f}", ha="center", fontsize=7.4)
+        ax.text(x[i]+w/2, agree[i]+1.5, f"{agree[i]:.1f}", ha="center", fontsize=7.4)
+
+# ================= S3C: cutpoint alignment restores agreement =================
+def plot_s3c(ax):
+    cmp = json.load(open("02_Data/cleaned/netmhcpan42_comparison.json", encoding="utf-8"))["519"]
+    conds = [("4.1b\nBA", cmp["nmp41"]["BA_Rank"]), ("4.1b\nEL", cmp["nmp41"]["EL_Rank"]),
+             ("4.2f\nBA", cmp["nmp42"]["BA_Rank"]), ("4.2f\nEL", cmp["nmp42"]["EL_Rank"])]
+    labels = [c[0] for c in conds]
+    default = [c[1]["3class_agreement_pct"] for c in conds]
+    aligned = [c[1]["best_aligned_agreement_pct"] for c in conds]
+    thr = [c[1]["best_aligned_threshold_pct"] for c in conds]
+    x = np.arange(len(conds)); w = 0.36
+    ax.bar(x - w/2, default, w, color=GREY, label="Default (fixed <2%)")
+    ax.bar(x + w/2, aligned, w, color="#1B7837", label="Cutpoint-aligned")
+    ax.set_xticks(x); ax.set_xticklabels([f"{l}\n@{t:.1f}%" for l, t in zip(labels, thr)], fontsize=7.2)
+    ax.set_ylim(0, 122); ax.set_yticks([0, 20, 40, 60, 80, 100])
+    ax.set_ylabel("3-class agreement (%)", fontsize=7.8)
+    ax.tick_params(axis="y", labelsize=7.4)
+    ax.legend(loc="upper center", ncol=2, fontsize=7.2, frameon=False)
+    for i in range(len(conds)):
+        ax.text(x[i]-w/2, default[i]+1.5, f"{default[i]:.0f}", ha="center", fontsize=7.4)
+        ax.text(x[i]+w/2, aligned[i]+1.5, f"{aligned[i]:.0f}", ha="center", fontsize=7.4)
+
+# ================= S3D: BA vs EL objective divergence (6,524 affinities) =================
+def plot_s3d(ax):
+    cmp = json.load(open("02_Data/cleaned/netmhcpan42_comparison.json", encoding="utf-8"))["6524"]
+    x = np.arange(2); w = 0.36
+    ba = [cmp["nmp41"]["AUC_BA"], cmp["nmp42"]["AUC_BA"]]
+    el = [cmp["nmp41"]["AUC_EL"], cmp["nmp42"]["AUC_EL"]]
+    ax.bar(x - w/2, ba, w, color=BLUE, label="BA_Rank")
+    ax.bar(x + w/2, el, w, color=ORANGE, label="EL_Rank")
+    ax.set_xticks(x); ax.set_xticklabels(["NetMHCpan\n4.1b", "NetMHCpan\n4.2f"], fontsize=7.4)
+    ax.set_ylim(0.85, 1.05); ax.set_yticks([0.86, 0.90, 0.94, 0.98, 1.02])
+    ax.set_ylabel("ROC AUC (6,524 affinities)", fontsize=7.8)
+    ax.tick_params(axis="y", labelsize=7.4)
+    ax.legend(loc="upper center", ncol=2, fontsize=7.2, frameon=False)
+    for i in range(2):
+        ax.text(x[i]-w/2, ba[i]+0.004, f"{ba[i]:.3f}", ha="center", fontsize=7.4)
+        ax.text(x[i]+w/2, el[i]+0.004, f"{el[i]:.3f}", ha="center", fontsize=7.4)
+
+# Fig S3: 2x2 cutpoint sensitivity, objective divergence, and calibration provenance
+fig3 = plt.figure(figsize=(172/25.4, 150/25.4))
+gs3 = fig3.add_gridspec(2, 2, left=0.09, right=0.98, top=0.90, bottom=0.09, hspace=0.42, wspace=0.32)
+ax3a = fig3.add_subplot(gs3[0, 0]); plot_s4(ax3a)
+ax3b = fig3.add_subplot(gs3[0, 1]); plot_s3b(ax3b)
+ax3c = fig3.add_subplot(gs3[1, 0]); plot_s3c(ax3c)
+ax3d = fig3.add_subplot(gs3[1, 1]); plot_s3d(ax3d)
+fig3.text(0.02, 0.945, "A", fontweight="bold", fontsize=12, va="bottom", ha="left")
+fig3.text(0.52, 0.945, "B", fontweight="bold", fontsize=12, va="bottom", ha="left")
+fig3.text(0.02, 0.475, "C", fontweight="bold", fontsize=12, va="bottom", ha="left")
+fig3.text(0.52, 0.475, "D", fontweight="bold", fontsize=12, va="bottom", ha="left")
 save(fig3, "FigureS3_calibration")
 
 print("done")
