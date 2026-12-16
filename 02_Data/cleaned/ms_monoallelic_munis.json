@@ -1,0 +1,136 @@
+{
+  "predictor": "MUNIS (5-model no-flanks ensemble)",
+  "n_total": 25601,
+  "alleles": {
+    "HLA-A*02:01": {
+      "n_total": 10494,
+      "n_canon": 8073,
+      "n_noncanon": 2421,
+      "canon_ge05_pct": 99.27,
+      "canon_ge05_ci95": [
+        99.06,
+        99.43
+      ],
+      "nc_ge05_pct": 90.87,
+      "nc_ge05_ci95": [
+        89.66,
+        91.95
+      ],
+      "aligned_95_thr": 0.86064,
+      "nc_at_canon95_pct": 67.66,
+      "nc_at_canon95_ci95": [
+        65.77,
+        69.49
+      ],
+      "nc_median_score": 0.9429,
+      "contaminant_P2_P": {
+        "n": 651,
+        "ge05_pct": 90.48,
+        "at_canon95_pct": 50.08
+      },
+      "genuine_nc_excl_P2_P": {
+        "n": 1770,
+        "ge05_pct": 91.02,
+        "at_canon95_pct": 74.12
+      }
+    },
+    "HLA-A*01:01": {
+      "n_total": 2358,
+      "n_canon": 1639,
+      "n_noncanon": 719,
+      "canon_ge05_pct": 99.33,
+      "canon_ge05_ci95": [
+        98.8,
+        99.62
+      ],
+      "nc_ge05_pct": 63.98,
+      "nc_ge05_ci95": [
+        60.4,
+        67.4
+      ],
+      "aligned_95_thr": 0.88574,
+      "nc_at_canon95_pct": 37.55,
+      "nc_at_canon95_ci95": [
+        34.09,
+        41.15
+      ],
+      "nc_median_score": 0.7612
+    },
+    "HLA-A*03:01": {
+      "n_total": 3251,
+      "n_canon": 2927,
+      "n_noncanon": 324,
+      "canon_ge05_pct": 99.15,
+      "canon_ge05_ci95": [
+        98.74,
+        99.42
+      ],
+      "nc_ge05_pct": 67.59,
+      "nc_ge05_ci95": [
+        62.32,
+        72.46
+      ],
+      "aligned_95_thr": 0.79863,
+      "nc_at_canon95_pct": 47.22,
+      "nc_at_canon95_ci95": [
+        41.85,
+        52.66
+      ],
+      "nc_median_score": 0.7734
+    },
+    "HLA-B*07:02": {
+      "n_total": 8373,
+      "n_canon": 5732,
+      "n_noncanon": 2641,
+      "canon_ge05_pct": 99.84,
+      "canon_ge05_ci95": [
+        99.7,
+        99.92
+      ],
+      "nc_ge05_pct": 88.72,
+      "nc_ge05_ci95": [
+        87.45,
+        89.87
+      ],
+      "aligned_95_thr": 0.92507,
+      "nc_at_canon95_pct": 60.62,
+      "nc_at_canon95_ci95": [
+        58.74,
+        62.47
+      ],
+      "nc_median_score": 0.9595,
+      "contaminant_P2_FY": {
+        "n": 864,
+        "ge05_pct": 93.98,
+        "at_canon95_pct": 77.66
+      },
+      "genuine_nc_excl_P2_FY": {
+        "n": 1777,
+        "ge05_pct": 86.16,
+        "at_canon95_pct": 52.34
+      }
+    },
+    "HLA-B*44:03": {
+      "n_total": 1125,
+      "n_canon": 1107,
+      "n_noncanon": 18,
+      "canon_ge05_pct": 100.0,
+      "canon_ge05_ci95": [
+        99.65,
+        100.0
+      ],
+      "nc_ge05_pct": 66.67,
+      "nc_ge05_ci95": [
+        43.75,
+        83.72
+      ],
+      "aligned_95_thr": 0.96338,
+      "nc_at_canon95_pct": 5.56,
+      "nc_at_canon95_ci95": [
+        0.99,
+        25.76
+      ],
+      "nc_median_score": 0.7571
+    }
+  }
+}
