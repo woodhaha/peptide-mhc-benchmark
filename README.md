@@ -2,13 +2,14 @@
 
 > **Benchmark hygiene, cutpoint sensitivity, and the non-canonical binding frontier across five human HLA class I alleles.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23615308.svg)](https://doi.org/10.5281/zenodo.23615308)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![R 4.6.0+](https://img.shields.io/badge/R-4.6.0%2B-blue)
 
 Systematic computational benchmark of six model architectures (5-seed paired evaluation), six peptide encodings (unified 5-fold cross-validation), label-source controls, external experimental validation, and five-allele generalization (*HLA-A\*02:01*, *A\*01:01*, *A\*03:01*, *B\*07:02*, and *B\*44:03*) including 25,601 verified mono-allelic mass-spectrometry-eluted ligands and a zero-contamination post-2022 temporal holdout.
 
-**Manuscript**: `06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md` (author-year source) → `06_Bioinformatics_Submission/manuscript_plos_numbered.md` (44 numbered AMA references, 6 main figures + Figures S1–S6, Tables 1–8 + Tables S1–S3) — targeting *Genomics, Proteomics & Bioinformatics* (GPB).
+**Manuscript**: *Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier* (submitted to *Genomics, Proteomics & Bioinformatics*; 6 main figures + Figures S1–S4, Tables 1–3 + Tables S1–S8, 44 numbered AMA references). Frozen v2.0.0 archive on Zenodo: [10.5281/zenodo.23615308](https://doi.org/10.5281/zenodo.23615308) (version DOI [10.5281/zenodo.25264497](https://doi.org/10.5281/zenodo.25264497)).
 
 ---
 
@@ -47,7 +48,7 @@ The top three neural architectures span 1.7 percentage points (Holm-adjusted pai
 
 ## Standalone Benchmark-Hygiene CLI (`peptide_audit.py`)
 
-`peptide_audit.py` is a zero-private-path command-line tool implementing the four benchmark-hygiene checks recommended in Box 1 of the manuscript:
+`peptide_audit.py` is a zero-private-path command-line tool implementing the four benchmark-hygiene checks recommended in the manuscript:
 
 ```bash
 # 1. Cutpoint sensitivity diagnostic (rank correlation, cutpoint alignment & natural-prior agreement)
@@ -89,10 +90,10 @@ Each per-allele model was trained on MHCflurry 2.2.1-labeled balanced 9-mer corp
 Key reproducible scripts (Python 3.10+ / PyTorch / Keras 3 + R 4.6 for composite ggplot2 figures):
 
 ```bash
-# 1. Core 5-seed architecture benchmark & paired Holm-McNemar statistics (Table 2, Table S1)
+# 1. Core 5-seed architecture benchmark & paired Holm-McNemar statistics (Table S1)
 python scripts/multiseed_table2_s1.py
 
-# 2. Unified 5-fold CV across BLOSUM62 and ESM-2 encodings (Table 4)
+# 2. Unified 5-fold CV across BLOSUM62 and ESM-2 encodings (Table S3)
 python scripts/cv_encodings_unified.py
 
 # 3. Five-allele leak-free per-allele & inverse-frequency-weighted pan-allele training
@@ -126,18 +127,18 @@ python scripts/audit_gpb_figures.py --column 146.6
 ## Repository Structure
 
 ```
-├── 02_Data/
-│   ├── raw/                        # Original read-only HLA-A*02:01 benchmark corpora
-│   └── cleaned/                    # Verified benchmark datasets, scores, and summary JSONs/CSVs
-├── 06_Bioinformatics_Submission/   # Authoritative manuscript source, numbered build, and master figure PDFs
-├── 06_Logs/                        # Audit logs, pan/temporal adjudication JSONs, ROC score tables
-├── gpb_submission/                 # Submission-ready GPB DOCX/PDF, EPS figures, supplementary PDF/ZIP
+├── 02_Data/                        # Original read-only HLA-A*02:01 corpora & cleaned benchmark datasets
+├── 03_Analysis/                    # Single-allele symmetric-BLOSUM62 checkpoints & analysis tables
+├── 06_Logs/                        # Audit logs, pan/temporal adjudication JSONs, and ROC score tables
+├── figures/                        # Finalized Figures 1–6 and Supplementary Figures S1–S4 (PNG previews)
 ├── models/                         # Retrained per-allele and 5-seed weighted pan-allele .keras checkpoints
 ├── pmhcbenchmark/                  # Pure-NumPy inference package for the five HLA class I alleles
-├── scripts/                        # End-to-end benchmark, evaluation, plotting, and QA scripts
-├── src/                            # Multi-allele training, weight export, and Fig 2 generation scripts
+├── scripts/                        # End-to-end benchmark, evaluation, plotting, and GPB figure QA scripts
+├── src/                            # Multi-allele training, weight export, and Figure 2 generation scripts
+├── supplementary/                  # Supplementary Tables S1–S8, motif rules report, and supplementary_data.zip
 ├── peptide_audit.py                # Standalone benchmark-hygiene CLI
 ├── audit_config.json               # Manuscript consistency tripwire configuration
+├── CITATION.cff                    # Machine-readable citation metadata (Zenodo DOI 10.5281/zenodo.23615308)
 └── LICENSE                         # MIT License
 ```
 
