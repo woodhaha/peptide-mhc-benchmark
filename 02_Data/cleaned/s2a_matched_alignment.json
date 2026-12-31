@@ -1,5 +1,6 @@
 {
   "motif_definition": "unified_symmetric_5allele",
+  "alignment_mode": "per_allele_95pct_canonical",
   "n_total_matched": 6224,
   "n_canonical_matched": 4027,
   "n_anchor_violating_matched": 2197,
@@ -27,44 +28,298 @@
   },
   "predictors": {
     "Deep FFN": {
-      "aligned_threshold": 0.99608,
-      "canonical_sens_achieved": 0.9498,
-      "anchor_violating_sens": 0.2676,
-      "anchor_violating_hits": 588,
+      "alignment": "per_allele",
+      "canonical_sens_achieved": 0.9493,
+      "anchor_violating_sens": 0.269,
+      "anchor_violating_macro_sens": 0.208,
+      "anchor_violating_hits": 591,
       "anchor_violating_ci95": [
-        0.2495,
-        0.2865
-      ]
+        0.2509,
+        0.2879
+      ],
+      "per_allele": {
+        "HLA-A*01:01": {
+          "aligned_threshold": 0.94254,
+          "canonical_sens_achieved": 0.9492,
+          "anchor_violating_sens": 0.2742,
+          "anchor_violating_hits": 119,
+          "anchor_violating_n": 434,
+          "anchor_violating_ci95": [
+            0.2343,
+            0.318
+          ]
+        },
+        "HLA-A*02:01": {
+          "aligned_threshold": 0.97508,
+          "canonical_sens_achieved": 0.9499,
+          "anchor_violating_sens": 0.4576,
+          "anchor_violating_hits": 389,
+          "anchor_violating_n": 850,
+          "anchor_violating_ci95": [
+            0.4244,
+            0.4913
+          ]
+        },
+        "HLA-A*03:01": {
+          "aligned_threshold": 0.99284,
+          "canonical_sens_achieved": 0.9494,
+          "anchor_violating_sens": 0.2667,
+          "anchor_violating_hits": 56,
+          "anchor_violating_n": 210,
+          "anchor_violating_ci95": [
+            0.2114,
+            0.3303
+          ]
+        },
+        "HLA-B*07:02": {
+          "aligned_threshold": 0.99996,
+          "canonical_sens_achieved": 0.9492,
+          "anchor_violating_sens": 0.0416,
+          "anchor_violating_hits": 27,
+          "anchor_violating_n": 649,
+          "anchor_violating_ci95": [
+            0.0287,
+            0.0599
+          ]
+        },
+        "HLA-B*44:03": {
+          "aligned_threshold": 0.9991,
+          "canonical_sens_achieved": 0.9489,
+          "anchor_violating_sens": 0.0,
+          "anchor_violating_hits": 0,
+          "anchor_violating_n": 54,
+          "anchor_violating_ci95": [
+            0.0,
+            0.0664
+          ]
+        }
+      }
+    },
+    "MHCflurry 2.2.1": {
+      "alignment": "per_allele",
+      "canonical_sens_achieved": 0.9493,
+      "anchor_violating_sens": 0.3427,
+      "anchor_violating_macro_sens": 0.2782,
+      "anchor_violating_hits": 753,
+      "anchor_violating_ci95": [
+        0.3232,
+        0.3628
+      ],
+      "per_allele": {
+        "HLA-A*01:01": {
+          "aligned_threshold": 198.1,
+          "canonical_sens_achieved": 0.9492,
+          "anchor_violating_sens": 0.1959,
+          "anchor_violating_hits": 85,
+          "anchor_violating_n": 434,
+          "anchor_violating_ci95": [
+            0.1613,
+            0.2358
+          ]
+        },
+        "HLA-A*02:01": {
+          "aligned_threshold": 225.72,
+          "canonical_sens_achieved": 0.9499,
+          "anchor_violating_sens": 0.4659,
+          "anchor_violating_hits": 396,
+          "anchor_violating_n": 850,
+          "anchor_violating_ci95": [
+            0.4326,
+            0.4995
+          ]
+        },
+        "HLA-A*03:01": {
+          "aligned_threshold": 143.895,
+          "canonical_sens_achieved": 0.9494,
+          "anchor_violating_sens": 0.3333,
+          "anchor_violating_hits": 70,
+          "anchor_violating_n": 210,
+          "anchor_violating_ci95": [
+            0.2731,
+            0.3996
+          ]
+        },
+        "HLA-B*07:02": {
+          "aligned_threshold": 66.04,
+          "canonical_sens_achieved": 0.9492,
+          "anchor_violating_sens": 0.3035,
+          "anchor_violating_hits": 197,
+          "anchor_violating_n": 649,
+          "anchor_violating_ci95": [
+            0.2694,
+            0.34
+          ]
+        },
+        "HLA-B*44:03": {
+          "aligned_threshold": 96.895,
+          "canonical_sens_achieved": 0.9489,
+          "anchor_violating_sens": 0.0926,
+          "anchor_violating_hits": 5,
+          "anchor_violating_n": 54,
+          "anchor_violating_ci95": [
+            0.0402,
+            0.1991
+          ]
+        }
+      }
+    },
+    "MUNIS": {
+      "alignment": "per_allele",
+      "canonical_sens_achieved": 0.9493,
+      "anchor_violating_sens": 0.5603,
+      "anchor_violating_macro_sens": 0.4831,
+      "anchor_violating_hits": 1231,
+      "anchor_violating_ci95": [
+        0.5395,
+        0.5809
+      ],
+      "per_allele": {
+        "HLA-A*01:01": {
+          "aligned_threshold": 0.88708,
+          "canonical_sens_achieved": 0.9492,
+          "anchor_violating_sens": 0.5853,
+          "anchor_violating_hits": 254,
+          "anchor_violating_n": 434,
+          "anchor_violating_ci95": [
+            0.5384,
+            0.6307
+          ]
+        },
+        "HLA-A*02:01": {
+          "aligned_threshold": 0.78521,
+          "canonical_sens_achieved": 0.9499,
+          "anchor_violating_sens": 0.6024,
+          "anchor_violating_hits": 512,
+          "anchor_violating_n": 850,
+          "anchor_violating_ci95": [
+            0.5691,
+            0.6347
+          ]
+        },
+        "HLA-A*03:01": {
+          "aligned_threshold": 0.80012,
+          "canonical_sens_achieved": 0.9494,
+          "anchor_violating_sens": 0.5048,
+          "anchor_violating_hits": 106,
+          "anchor_violating_n": 210,
+          "anchor_violating_ci95": [
+            0.4377,
+            0.5717
+          ]
+        },
+        "HLA-B*07:02": {
+          "aligned_threshold": 0.94395,
+          "canonical_sens_achieved": 0.9492,
+          "anchor_violating_sens": 0.5378,
+          "anchor_violating_hits": 349,
+          "anchor_violating_n": 649,
+          "anchor_violating_ci95": [
+            0.4993,
+            0.5758
+          ]
+        },
+        "HLA-B*44:03": {
+          "aligned_threshold": 0.89895,
+          "canonical_sens_achieved": 0.9489,
+          "anchor_violating_sens": 0.1852,
+          "anchor_violating_hits": 10,
+          "anchor_violating_n": 54,
+          "anchor_violating_ci95": [
+            0.1038,
+            0.3084
+          ]
+        }
+      }
+    },
+    "BigMHC": {
+      "alignment": "per_allele",
+      "canonical_sens_achieved": 0.9493,
+      "anchor_violating_sens": 0.4647,
+      "anchor_violating_macro_sens": 0.431,
+      "anchor_violating_hits": 1021,
+      "anchor_violating_ci95": [
+        0.4439,
+        0.4856
+      ],
+      "per_allele": {
+        "HLA-A*01:01": {
+          "aligned_threshold": 0.55918,
+          "canonical_sens_achieved": 0.9492,
+          "anchor_violating_sens": 0.3618,
+          "anchor_violating_hits": 157,
+          "anchor_violating_n": 434,
+          "anchor_violating_ci95": [
+            0.3179,
+            0.408
+          ]
+        },
+        "HLA-A*02:01": {
+          "aligned_threshold": 0.12188,
+          "canonical_sens_achieved": 0.9499,
+          "anchor_violating_sens": 0.5188,
+          "anchor_violating_hits": 441,
+          "anchor_violating_n": 850,
+          "anchor_violating_ci95": [
+            0.4852,
+            0.5523
+          ]
+        },
+        "HLA-A*03:01": {
+          "aligned_threshold": 0.24079,
+          "canonical_sens_achieved": 0.9494,
+          "anchor_violating_sens": 0.519,
+          "anchor_violating_hits": 109,
+          "anchor_violating_n": 210,
+          "anchor_violating_ci95": [
+            0.4517,
+            0.5857
+          ]
+        },
+        "HLA-B*07:02": {
+          "aligned_threshold": 0.60712,
+          "canonical_sens_achieved": 0.9492,
+          "anchor_violating_sens": 0.4592,
+          "anchor_violating_hits": 298,
+          "anchor_violating_n": 649,
+          "anchor_violating_ci95": [
+            0.4212,
+            0.4976
+          ]
+        },
+        "HLA-B*44:03": {
+          "aligned_threshold": 0.50724,
+          "canonical_sens_achieved": 0.9489,
+          "anchor_violating_sens": 0.2963,
+          "anchor_violating_hits": 16,
+          "anchor_violating_n": 54,
+          "anchor_violating_ci95": [
+            0.1914,
+            0.4283
+          ]
+        }
+      }
+    }
+  },
+  "predictors_pooled_reference": {
+    "Deep FFN": {
+      "aligned_threshold": 0.99608,
+      "anchor_violating_sens": 0.2676,
+      "anchor_violating_hits": 588
     },
     "MHCflurry 2.2.1": {
       "aligned_threshold": 133.8,
-      "canonical_sens_achieved": 0.9501,
       "anchor_violating_sens": 0.3837,
-      "anchor_violating_hits": 843,
-      "anchor_violating_ci95": [
-        0.3636,
-        0.4042
-      ]
+      "anchor_violating_hits": 843
     },
     "MUNIS": {
       "aligned_threshold": 0.85078,
-      "canonical_sens_achieved": 0.9498,
       "anchor_violating_sens": 0.5853,
-      "anchor_violating_hits": 1286,
-      "anchor_violating_ci95": [
-        0.5646,
-        0.6058
-      ]
+      "anchor_violating_hits": 1286
     },
     "BigMHC": {
       "aligned_threshold": 0.29952,
-      "canonical_sens_achieved": 0.9498,
       "anchor_violating_sens": 0.5303,
-      "anchor_violating_hits": 1165,
-      "anchor_violating_ci95": [
-        0.5094,
-        0.5511
-      ]
+      "anchor_violating_hits": 1165
     }
   }
 }

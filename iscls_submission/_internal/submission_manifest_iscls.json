@@ -1,0 +1,112 @@
+{
+  "journal": "Interdisciplinary Sciences: Computational Life Sciences (Springer 12539)",
+  "portal": "https://www.editorialmanager.com/insc/",
+  "publishing_model": "Hybrid (Traditional Subscription, $0 APC)",
+  "built_at": "December 31, 2026",
+  "canonical_source": {
+    "path": "F:\\Researching\\Peptide epitope\\06_Bioinformatics_Submission\\manuscript_plos_numbered.md",
+    "sha256": "bdf6c44c98ec518252179af64a386259cc0953ddb86435e45137f935da651803"
+  },
+  "deliverables": {
+    "cover_letter_iscls.docx": {
+      "bytes": 14030,
+      "sha256": "b406e3c27b7db36806add2db44f9db0a48e680210ca10864640eddd75362cf88"
+    },
+    "cover_letter_iscls.pdf": {
+      "bytes": 81401,
+      "sha256": "d8c7a3f56a4bd3f9554a9c991fa6411fa0503a812f8e852f5e7b58fa724e44cb"
+    },
+    "ESM_1_Supplementary_Figures.pdf": {
+      "bytes": 592268,
+      "sha256": "c6baff8cce1d1605e6d266652333b0b9ce26fa75f8b4198f2a448dbf33eb1bbb"
+    },
+    "ESM_2_Supplementary_Tables.docx": {
+      "bytes": 18853,
+      "sha256": "78dff54dfe6320c1067a19da79c9d9082c0b980681b8d8a0b91217ef6a4f0164"
+    },
+    "ESM_2_Supplementary_Tables.pdf": {
+      "bytes": 95132,
+      "sha256": "585bfbed3d0f35fdba86a2bc8c5dd6d1f599928a3cbbbfc2e42af3d34ebfeee1"
+    },
+    "ESM_3_Supplementary_Data.zip": {
+      "bytes": 1100132,
+      "sha256": "50e0910ede949af9670c1d1820f6810fb1ffe8652794cd5cd7e72ac18d8a4a35"
+    },
+    "figures/Fig1.eps": {
+      "bytes": 806881,
+      "sha256": "4200605a6f3d080b8a37509ff085a6b7a3ee31cfbda9ab0ba08cb3e6055af459"
+    },
+    "figures/Fig1.pdf": {
+      "bytes": 39515,
+      "sha256": "fc72c9f2d35352308dc4d20b7475e7c6f45dccc19131efa852752be0fa7f78a3"
+    },
+    "figures/Fig2.eps": {
+      "bytes": 540050,
+      "sha256": "c19688a0c42f356f7ca79858c6365ab698a9720acdd4bf681b193bf2ac287e1c"
+    },
+    "figures/Fig2.pdf": {
+      "bytes": 46008,
+      "sha256": "e17c0e44a51cb55171d748574a9c5a4970108402fed7b2ea48a7e50e74bd7a2b"
+    },
+    "figures/Fig3.eps": {
+      "bytes": 719282,
+      "sha256": "dfd2e1f770ced8ebceff0b6289ff73450389f31f24ff3d7756e2dcd9eaf33ed5"
+    },
+    "figures/Fig3.pdf": {
+      "bytes": 68679,
+      "sha256": "065c0ad96075de8f7f73fb2b9adf2546c3e1f138869c6d71aa7244f542f08d4e"
+    },
+    "figures/Fig4.eps": {
+      "bytes": 1270887,
+      "sha256": "70236bf48c9730aa30d234175405083cef455307c1d900f867c16955f70ea284"
+    },
+    "figures/Fig4.pdf": {
+      "bytes": 54969,
+      "sha256": "2400a8586afff56bab79fada1b12d99077a9f0c86829ba8259bf218e9c447407"
+    },
+    "figures/Fig5.eps": {
+      "bytes": 2334084,
+      "sha256": "7c9c32dc707f0da41651effdfac885d1efca1e7d83aa174856ec4b5932f824f4"
+    },
+    "figures/Fig5.pdf": {
+      "bytes": 237122,
+      "sha256": "3ce47dbd0f7dce1fb7bbd37e69a2dea35320994b71f78be0e3e8e0b2523c7d5b"
+    },
+    "figures/Fig6.eps": {
+      "bytes": 662530,
+      "sha256": "cef2d595d237a124b854060fbb5c551f84fc552e1cb51dbb0a9aff0c9f573719"
+    },
+    "figures/Fig6.pdf": {
+      "bytes": 27203,
+      "sha256": "b4966e2bbb8ee3507a1c237aec577a7bf9f4810b4f8a9434ab42197c55721ea4"
+    },
+    "Graphical_Abstract.tiff": {
+      "bytes": 476097,
+      "sha256": "e1344299b7473c27495c5bf7f8b2f659494bf553c71a35600c365e7ea576a522"
+    },
+    "manuscript_iscls.docx": {
+      "bytes": 54127,
+      "sha256": "4eb0e1b511d5c1665f9d97c9a9daf07e29ec57791c6b63aef838f34549b72f82"
+    },
+    "manuscript_iscls.pdf": {
+      "bytes": 183317,
+      "sha256": "2d5bfb264324a4be41ec81db64f277cdb1107ddd5e6de01e556b615952f27b95"
+    },
+    "manuscript_iscls_blinded.docx": {
+      "bytes": 52931,
+      "sha256": "e359b9cf8399247c095f5b5c7a04a2591c06286813c69d2fe6bb0f5d12e116f2"
+    },
+    "manuscript_iscls_blinded.pdf": {
+      "bytes": 178892,
+      "sha256": "1e982e8b973929142c468390ddc3e55f05d0548e9f5bd8990d813929c9028353"
+    },
+    "title_page_iscls.docx": {
+      "bytes": 13335,
+      "sha256": "0ad47132b7c0c180425ff1dc60bb47f06c4f07fbcfc8d96fe5a30e16f2cb094a"
+    },
+    "title_page_iscls.pdf": {
+      "bytes": 69771,
+      "sha256": "af3d54396ee7d475628234cffaba484fffd350f6cb7f82239281f41388fbdae5"
+    }
+  }
+}

@@ -1,11 +1,12 @@
 {
   "root": ".",
   "references": {
-    "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md": "authoryear",
-    "06_Bioinformatics_Submission/manuscript_plos_numbered.md": "numbered"
+    "06_Bioinformatics_Submission/manuscript_plos_numbered.md": "numbered",
+    "iscls_submission/_internal/manuscript_iscls.md": "numbered"
   },
   "figure_dirs": [
-    "06_Bioinformatics_Submission/figures"
+    "06_Bioinformatics_Submission/figures",
+    "iscls_submission/figures"
   ],
   "tripwires": {
     "must_contain": {
@@ -95,8 +96,28 @@
         "README.md"
       ],
       "zhouzhuha@wmu.edu.cn": [
-        "gpb_submission/_internal/cover_letter_gpb.md",
+        "iscls_submission/_internal/cover_letter_iscls.md",
+        "iscls_submission/_internal/title_page_iscls.md",
         "README.md"
+      ],
+      "Online Resource 1": [
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "iscls_submission/_internal/manuscript_iscls.md"
+      ],
+      "Nadeau": [
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "iscls_submission/_internal/manuscript_iscls.md",
+        "iscls_submission/_internal/supplementary_tables_iscls.md"
+      ],
+      "HMTEVVRHC": [
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "iscls_submission/_internal/manuscript_iscls.md",
+        "iscls_submission/_internal/supplementary_tables_iscls.md"
+      ],
+      "release 2.3.0": [
+        "06_Bioinformatics_Submission/manuscript_plos_numbered.md",
+        "iscls_submission/_internal/manuscript_iscls.md",
+        "iscls_submission/_internal/supplementary_tables_iscls.md"
       ],
       "BigMHC": [
         "06_Bioinformatics_Submission/manuscript_bioinformatics_v2.md",

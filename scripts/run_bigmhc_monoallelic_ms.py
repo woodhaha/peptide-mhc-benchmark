@@ -10,12 +10,7 @@ os.environ["TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD"] = "1"
 torch.backends.cudnn.enabled = False  # Avoid Windows cuDNN symbol mismatch on PyTorch 2.10; pure CUDA LSTM kernels
 
 ROOT = Path(__file__).resolve().parent.parent
-BIGMHC_DIR = Path(
-    os.environ.get(
-        "BIGMHC_DIR",
-        r"C:\Users\woodh\.gemini\antigravity-cli\brain\1b075ac8-7bc7-4636-982f-1f5fb1d440ba\scratch\bigmhc_minimal",
-    )
-)
+BIGMHC_DIR = Path(os.environ.get("BIGMHC_DIR", str(ROOT / "external" / "bigmhc")))
 sys.path.insert(0, str(BIGMHC_DIR / "src"))
 
 from bigmhc import BigMHC

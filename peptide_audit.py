@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Standalone peptide-MHC benchmark-hygiene CLI & manuscript consistency auditor.
 
-Implements the four empirical benchmark-hygiene checks from Box 1 — zero external
+Implements the four empirical benchmark-hygiene checks from Table 3 — zero external
 private dependencies — plus a self-contained config-driven manuscript consistency
 checker (`check`, default when run with no subcommand).
 
 Subcommands:
-  cutpoint       Audit cross-predictor rank correlation, balanced/natural-prior
-                 hard-label agreement, Cohen's kappa, and cutpoint alignment.
+  cutpoint       Audit cross-predictor rank correlation, balanced/prior-reweighted
+                 hard-label agreement, Cohen's kappa, prior-reweighted PPV, and
+                 cutpoint alignment (supports lower-is-better ranks or --higher-is-better).
   null           Test whether a random-label control falls within binomial 95% CI
                  of chance (1/K), flagging degenerate-null artifacts.
   snapshot       Record SHA-256 checksums and runtime package versions for data
@@ -20,6 +21,7 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import importlib.metadata
 import json
 import platform
 import re
@@ -31,59 +33,90 @@ from scipy.stats import binomtest, spearmanr
 
 
 # ---------------------------------------------------------------------------
-# Box 1 empirical benchmark-hygiene checks
+# Table 3 empirical benchmark-hygiene checks
 # ---------------------------------------------------------------------------
 def cmd_cutpoint(args: argparse.Namespace) -> int:
     rows = list(csv.DictReader(Path(args.csv).open(encoding="utf-8-sig")))
     a = np.array([float(r[args.col_a]) for r in rows], dtype=float)
     b = np.array([float(r[args.col_b]) for r in rows], dtype=float)
     rho, pval = spearmanr(a, b)
+    higher = bool(args.higher_is_better)
 
-    # Lower percentile rank = stronger binder (standard NetMHCpan/MHCflurry convention)
     def classify_3(x):
+        if higher:
+            return np.where(x >= args.sb_cut, 2, np.where(x >= args.wb_cut, 1, 0))
         return np.where(x < args.sb_cut, 2, np.where(x < args.wb_cut, 1, 0))
 
     c_a, c_b = classify_3(a), classify_3(b)
     agree_3 = float((c_a == c_b).mean())
-    # Cohen's kappa
     n = len(a)
     pe = sum(((c_a == k).sum() / n) * ((c_b == k).sum() / n) for k in (0, 1, 2))
     kappa = (agree_3 - pe) / (1.0 - pe) if pe < 1.0 else 1.0
 
-    # Binary agreement at wb_cut
-    bin_a = (a < args.wb_cut).astype(int)
-    bin_b = (b < args.wb_cut).astype(int)
+    bin_a = (a >= args.wb_cut).astype(int) if higher else (a < args.wb_cut).astype(int)
+    bin_b = (b >= args.wb_cut).astype(int) if higher else (b < args.wb_cut).astype(int)
     agree_bin = float((bin_a == bin_b).mean())
 
     # Sweep predictor B's threshold to find best alignment to predictor A's wb_cut
-    grid = np.concatenate([np.linspace(0.5, 25.0, 246), np.linspace(26.0, 50.0, 25)])
+    if higher:
+        grid = np.linspace(float(np.min(b)), float(np.max(b)), 201)
+    else:
+        grid = np.concatenate([np.linspace(0.5, 25.0, 246), np.linspace(26.0, 50.0, 25)])
     best_thr, best_agree = args.wb_cut, agree_bin
     for thr in grid:
-        ag = float((bin_a == (b < thr).astype(int)).mean())
+        pred_b = (b >= thr).astype(int) if higher else (b < thr).astype(int)
+        ag = float((bin_a == pred_b).mean())
         if ag > best_agree:
             best_agree, best_thr = ag, float(thr)
 
-    # Natural-prior reweighted 3-class agreement (default HLA-A*02:01 random 9-mer prior)
-    priors = [args.prior_nb, args.prior_wb, args.prior_sb]
-    nat_agree = 0.0
-    for k, pr in enumerate(priors):
-        m = c_a == k
-        if m.any():
-            nat_agree += pr * float((c_b[m] == k).mean())
+    # Prior-reweighted 3-class agreement, Cohen's kappa, binary binder PPV & bootstrap 95% CI
+    priors = np.array([args.prior_nb, args.prior_wb, args.prior_sb], dtype=float)
+    priors = priors / priors.sum()
+
+    def prior_metrics(ca, cb):
+        joint = np.zeros((3, 3), dtype=float)
+        for k in (0, 1, 2):
+            m = ca == k
+            if m.any():
+                for j in (0, 1, 2):
+                    joint[k, j] = priors[k] * float((cb[m] == j).mean())
+        nat_ag = float(np.trace(joint))
+        row_m = joint.sum(axis=1)
+        col_m = joint.sum(axis=0)
+        pe_nat = float(np.dot(row_m, col_m))
+        nat_k = (nat_ag - pe_nat) / (1.0 - pe_nat) if pe_nat < 1.0 else 1.0
+        # Binary binder (WB+SB) PPV of predictor B against predictor A under target prior
+        tp_p = float(joint[1:, 1:].sum())
+        fp_p = float(joint[0, 1:].sum())
+        ppv_p = tp_p / (tp_p + fp_p) if (tp_p + fp_p) > 0 else 0.0
+        return nat_ag, nat_k, ppv_p
+
+    nat_agree, nat_kappa, nat_ppv = prior_metrics(c_a, c_b)
+    rng = np.random.default_rng(42)
+    boot_ag = []
+    for _ in range(2000):
+        idx = rng.integers(0, n, size=n)
+        ag_i, _, _ = prior_metrics(c_a[idx], c_b[idx])
+        boot_ag.append(ag_i)
+    nat_ci = [round(float(np.percentile(boot_ag, 2.5)), 4), round(float(np.percentile(boot_ag, 97.5)), 4)]
 
     out = {
         "n": n,
         "col_a": args.col_a,
         "col_b": args.col_b,
+        "higher_is_better": higher,
         "spearman_rho": round(float(rho), 4),
         "spearman_p": float(pval),
         "three_class_agreement_balanced": round(agree_3, 4),
-        "cohens_kappa": round(float(kappa), 4),
-        "three_class_agreement_natural_prior": round(float(nat_agree), 4),
+        "cohens_kappa_balanced": round(float(kappa), 4),
+        "three_class_agreement_prior_reweighted": round(float(nat_agree), 4),
+        "three_class_agreement_prior_ci95": nat_ci,
+        "cohens_kappa_prior_reweighted": round(float(nat_kappa), 4),
+        "binary_binder_ppv_prior_reweighted": round(float(nat_ppv), 4),
         "binary_agreement_at_cutpoint": round(agree_bin, 4),
-        "aligned_col_b_cutpoint": round(best_thr, 2),
+        "aligned_col_b_cutpoint": round(best_thr, 4 if higher else 2),
         "aligned_binary_agreement": round(best_agree, 4),
-        "cutpoint_offset_ratio": round(best_thr / args.wb_cut, 2),
+        "cutpoint_offset_ratio": round(best_thr / args.wb_cut, 2) if args.wb_cut else None,
     }
     print(json.dumps(out, indent=2))
     return 0
@@ -109,9 +142,16 @@ def cmd_null(args: argparse.Namespace) -> int:
 
 
 def cmd_snapshot(args: argparse.Namespace) -> int:
+    pkgs = {}
+    for pkg in ("numpy", "scipy", "pandas", "scikit-learn", "torch", "keras", "mhcflurry"):
+        try:
+            pkgs[pkg] = importlib.metadata.version(pkg)
+        except importlib.metadata.PackageNotFoundError:
+            pass
     manifest = {
         "python": platform.python_version(),
         "platform": platform.platform(),
+        "packages": pkgs,
         "files": {},
     }
     for p_str in args.paths:
@@ -240,22 +280,23 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Peptide-MHC benchmark-hygiene & manuscript consistency CLI")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    p_cut = sub.add_parser("cutpoint", help="Box 1 items 3-4: rank correlation, cutpoint alignment & natural-prior agreement")
-    p_cut.add_argument("--csv", required=True, help="CSV with two percentile-rank columns")
+    p_cut = sub.add_parser("cutpoint", help="Table 3 items 3-4: rank correlation, cutpoint alignment, prior-reweighted agreement, kappa & PPV")
+    p_cut.add_argument("--csv", required=True, help="CSV with two score or percentile-rank columns")
     p_cut.add_argument("--col-a", required=True)
     p_cut.add_argument("--col-b", required=True)
     p_cut.add_argument("--sb-cut", type=float, default=0.5)
     p_cut.add_argument("--wb-cut", type=float, default=2.0)
+    p_cut.add_argument("--higher-is-better", action="store_true", help="Treat higher scores as stronger binding (e.g., probability models)")
     p_cut.add_argument("--prior-nb", type=float, default=0.932)
     p_cut.add_argument("--prior-wb", type=float, default=0.051)
     p_cut.add_argument("--prior-sb", type=float, default=0.017)
 
-    p_null = sub.add_parser("null", help="Box 1 item 1: verify random-label control against chance")
+    p_null = sub.add_parser("null", help="Table 3 item 1: verify random-label control against chance")
     p_null.add_argument("--accuracy", type=float, required=True)
     p_null.add_argument("--n", type=int, required=True)
     p_null.add_argument("--n-classes", type=int, default=3)
 
-    p_snap = sub.add_parser("snapshot", help="Box 1 item 2: record SHA-256 checksums for datasets/models")
+    p_snap = sub.add_parser("snapshot", help="Table 3 item 2: record SHA-256 checksums and package versions for datasets/models")
     p_snap.add_argument("paths", nargs="+")
 
     p_chk = sub.add_parser("check", help="Run config-driven manuscript consistency audit")

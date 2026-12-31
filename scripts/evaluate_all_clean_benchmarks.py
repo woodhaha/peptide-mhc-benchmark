@@ -22,7 +22,7 @@ Usage:
 import argparse, csv, json, sys
 from pathlib import Path
 import numpy as np
-from scipy.stats import fisher_exact
+from scipy.stats import fisher_exact, norm
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -31,10 +31,15 @@ from pmhcbenchmark.numpy_model import load_numpy_models
 
 AA_ORDER = "ARNDCQEGHILKMFPSTWYV"
 AA_LIST = list(AA_ORDER)
-AA_PROT = np.array([
-    0.086, 0.027, 0.013, 0.023, 0.059, 0.020, 0.041, 0.067, 0.033, 0.060,
-    0.077, 0.062, 0.032, 0.012, 0.033, 0.060, 0.058, 0.046, 0.033, 0.016,
-], dtype=np.float64)
+# UniProtKB/Swiss-Prot human reference proteome (UP000005640) amino-acid frequencies
+_HUMAN_PROTEOME_FREQ = {
+    "A": 0.0702, "R": 0.0564, "N": 0.0359, "D": 0.0474, "C": 0.0230,
+    "Q": 0.0477, "E": 0.0710, "G": 0.0658, "H": 0.0262, "I": 0.0434,
+    "L": 0.0996, "K": 0.0573, "M": 0.0213, "F": 0.0365, "P": 0.0631,
+    "S": 0.0833, "T": 0.0536, "W": 0.0122, "Y": 0.0266, "V": 0.0595,
+}
+assert abs(sum(_HUMAN_PROTEOME_FREQ.values()) - 1.0) < 1e-4
+AA_PROT = np.array([_HUMAN_PROTEOME_FREQ[a] for a in AA_LIST], dtype=np.float64)
 
 
 def is_canonical_unified(allele: str, pep: str) -> bool:
@@ -54,7 +59,7 @@ def is_canonical_unified(allele: str, pep: str) -> bool:
     raise ValueError(allele)
 
 
-def wilson(k: int, n: int, z: float = 1.96):
+def wilson(k: int, n: int, z: float = float(norm.ppf(0.975))):
     if n == 0:
         return (0.0, 0.0)
     p = k / n

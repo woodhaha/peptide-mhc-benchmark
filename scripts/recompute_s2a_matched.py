@@ -3,7 +3,7 @@
 
 Intersects all four predictors (Deep FFN, MHCflurry 2.2.1, MUNIS, BigMHC) on the exact same
 five-allele IEDB positives and stratifies them strictly by the manuscript's unified, symmetric
-five-allele canonical motif definition (is_canonical_unified, Box 1 Item 4), scoring Deep FFN
+five-allele canonical motif definition (is_canonical_unified, Table 3 Item 4), scoring Deep FFN
 with the pure-NumPy symmetric-BLOSUM62 per-allele models (pmhcbenchmark/data/pmhc_models.npz).
 """
 import csv, json, sys
@@ -12,6 +12,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+from scipy.stats import norm
 from pmhcbenchmark.numpy_model import load_numpy_models
 
 
@@ -30,7 +31,7 @@ def is_canonical_unified(allele: str, pep: str) -> bool:
     raise ValueError(allele)
 
 
-def wilson(k, n, z=1.96):
+def wilson(k, n, z=float(norm.ppf(0.975))):
     p = k / n
     d = 1 + z * z / n
     c = (p + z * z / (2 * n)) / d
@@ -85,6 +86,7 @@ def main():
 
     out = {
         "motif_definition": "unified_symmetric_5allele",
+        "alignment_mode": "per_allele_95pct_canonical",
         "n_total_matched": len(common_keys),
         "n_canonical_matched": len(canon_keys),
         "n_anchor_violating_matched": len(noncanon_keys),
@@ -96,25 +98,63 @@ def main():
             for a in sorted(by_allele)
         },
         "predictors": {},
+        "predictors_pooled_reference": {},
     }
 
+    alleles_sorted = sorted(by_allele)
     for name, (score_map, higher) in preds.items():
-        can = np.array([score_map[k] for k in canon_keys], dtype=float)
-        nc = np.array([score_map[k] for k in noncanon_keys], dtype=float)
-        thr = float(np.quantile(can, 0.05 if higher else 0.95))
-        can_hit = (can >= thr) if higher else (can <= thr)
-        nc_hit = (nc >= thr) if higher else (nc <= thr)
+        # Per-allele 95%-canonical sensitivity alignment (prevents cross-allele scale bias)
+        can_hits_all, nc_hits_all = [], []
+        per_allele_out = {}
+        macro_nc = []
+        for a in alleles_sorted:
+            c_keys_a = [k for k in canon_keys if k[0] == a]
+            nc_keys_a = [k for k in noncanon_keys if k[0] == a]
+            can_a = np.array([score_map[k] for k in c_keys_a], dtype=float)
+            nc_a = np.array([score_map[k] for k in nc_keys_a], dtype=float)
+            thr_a = float(np.quantile(can_a, 0.05 if higher else 0.95))
+            c_hit_a = (can_a >= thr_a) if higher else (can_a <= thr_a)
+            nc_hit_a = (nc_a >= thr_a) if higher else (nc_a <= thr_a)
+            can_hits_all.append(c_hit_a)
+            nc_hits_all.append(nc_hit_a)
+            k_a = int(nc_hit_a.sum())
+            sens_a = k_a / len(nc_a) if len(nc_a) else 0.0
+            macro_nc.append(sens_a)
+            per_allele_out[a] = {
+                "aligned_threshold": round(thr_a, 5),
+                "canonical_sens_achieved": round(float(c_hit_a.mean()), 4),
+                "anchor_violating_sens": round(sens_a, 4),
+                "anchor_violating_hits": k_a,
+                "anchor_violating_n": len(nc_a),
+                "anchor_violating_ci95": list(wilson(k_a, len(nc_a))),
+            }
+
+        can_hit = np.concatenate(can_hits_all)
+        nc_hit = np.concatenate(nc_hits_all)
         nc_k = int(nc_hit.sum())
-        nc_sens = nc_k / len(nc)
-        lo, hi = wilson(nc_k, len(nc))
+        nc_sens = nc_k / len(nc_hit)
+        lo, hi = wilson(nc_k, len(nc_hit))
         out["predictors"][name] = {
-            "aligned_threshold": round(thr, 5),
+            "alignment": "per_allele",
             "canonical_sens_achieved": round(float(can_hit.mean()), 4),
             "anchor_violating_sens": round(nc_sens, 4),
+            "anchor_violating_macro_sens": round(float(np.mean(macro_nc)), 4),
             "anchor_violating_hits": nc_k,
             "anchor_violating_ci95": [lo, hi],
+            "per_allele": per_allele_out,
         }
-        print(f"  {name:18s}: thr={thr:8.4f} | canon={can_hit.mean():.3f} | anchor-violating={nc_sens:.3f} ({nc_k}/{len(nc)}, 95% CI {lo:.3f}-{hi:.3f})")
+        print(f"  [per-allele] {name:16s}: canon={can_hit.mean():.4f} | micro-NC={nc_sens:.4f} ({nc_k}/{len(nc_hit)}, CI {lo:.3f}-{hi:.3f}) | macro-NC={np.mean(macro_nc):.4f}")
+
+        # Retain pooled-threshold reference for transparency
+        can_p = np.array([score_map[k] for k in canon_keys], dtype=float)
+        nc_p = np.array([score_map[k] for k in noncanon_keys], dtype=float)
+        thr_p = float(np.quantile(can_p, 0.05 if higher else 0.95))
+        nc_hit_p = (nc_p >= thr_p) if higher else (nc_p <= thr_p)
+        out["predictors_pooled_reference"][name] = {
+            "aligned_threshold": round(thr_p, 5),
+            "anchor_violating_sens": round(float(nc_hit_p.mean()), 4),
+            "anchor_violating_hits": int(nc_hit_p.sum()),
+        }
 
     out_path = ROOT / "02_Data/cleaned/s2a_matched_alignment.json"
     out_path.write_text(json.dumps(out, indent=2), encoding="utf-8")

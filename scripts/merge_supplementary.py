@@ -266,7 +266,7 @@ def plot_s2c_heatmap(ax):
         for j in range(mat.shape[1]):
             v = mat[i, j]
             txt_col = "white" if v >= 58 else "#1A1A1A"
-            ax.text(j, i, f"{v:.1f}", ha="center", va="center", fontsize=7.4, color=txt_col)
+            ax.text(j, i, f"{v + 1e-9:.1f}", ha="center", va="center", fontsize=7.4, color=txt_col)
     # Thin horizontal dividers grouping predictor families
     for ydiv in (0.5, 2.5, 4.5, 6.5):
         ax.axhline(ydiv, color="white", lw=1.0)
@@ -322,13 +322,13 @@ gs_top2 = fig2.add_gridspec(1, 2, left=0.08, right=0.985, top=0.885, bottom=0.56
 # Independent axes boxes for C, its colorbar, and D so colorbar label & D y-ticks never collide
 ax2a = fig2.add_subplot(gs_top2[0, 0]); plot_s2(ax2a)
 ax2b = fig2.add_subplot(gs_top2[0, 1]); plot_ms_eluted(ax2b)
-ax2c = fig2.add_axes([0.148, 0.075, 0.375, 0.365])
+ax2c = fig2.add_axes([0.145, 0.075, 0.365, 0.365])
 im2c = plot_s2c_heatmap(ax2c)
-cax2c = fig2.add_axes([0.533, 0.075, 0.015, 0.365])
+cax2c = fig2.add_axes([0.520, 0.075, 0.015, 0.365])
 cb2c = fig2.colorbar(im2c, cax=cax2c)
 cb2c.set_label("NC recall (%)", fontsize=7.4, labelpad=3)
 cb2c.ax.tick_params(labelsize=7.4)
-ax2d = fig2.add_axes([0.705, 0.075, 0.280, 0.365])
+ax2d = fig2.add_axes([0.730, 0.075, 0.255, 0.365])
 plot_s2d_contaminants(ax2d)
 fig2.text(0.012, 0.905, "A", fontweight="bold", fontsize=12, va="bottom", ha="left")
 fig2.text(0.435, 0.905, "B", fontweight="bold", fontsize=12, va="bottom", ha="left")
@@ -362,7 +362,7 @@ def plot_s3c(ax):
     conds = [("4.1b\nBA", cmp["nmp41"]["BA_Rank"]), ("4.1b\nEL", cmp["nmp41"]["EL_Rank"]),
              ("4.2f\nBA", cmp["nmp42"]["BA_Rank"]), ("4.2f\nEL", cmp["nmp42"]["EL_Rank"])]
     labels = [c[0] for c in conds]
-    default = [c[1]["3class_agreement_pct"] for c in conds]
+    default = [c[1]["binary_agreement_vs_mhcflurry2pct_pct"] for c in conds]
     aligned = [c[1]["best_aligned_agreement_pct"] for c in conds]
     thr = [c[1]["best_aligned_threshold_pct"] for c in conds]
     x = np.arange(len(conds)); w = 0.36
@@ -370,7 +370,7 @@ def plot_s3c(ax):
     ax.bar(x + w/2, aligned, w, color="#1B7837", label="Cutpoint-aligned")
     ax.set_xticks(x); ax.set_xticklabels([f"{l}\n@{t:.1f}%" for l, t in zip(labels, thr)], fontsize=7.2)
     ax.set_ylim(0, 122); ax.set_yticks([0, 20, 40, 60, 80, 100])
-    ax.set_ylabel("3-class agreement (%)", fontsize=7.8)
+    ax.set_ylabel("Binary binder agreement (%)", fontsize=7.8)
     ax.tick_params(axis="y", labelsize=7.4)
     ax.legend(loc="upper center", ncol=2, fontsize=7.4, frameon=False)
     for i in range(len(conds)):

@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Generate publication-grade GPB Figure 5 and Supplementary Figure S4 at exact print dimensions.
+"""Generate publication-grade Figure 5 and Supplementary Figure S4 at exact print dimensions.
 
-Designed directly at ~180 mm width so printed font sizes at COLUMN_MM = 146.6 mm remain >= 6.0 pt
-(passing scripts/audit_gpb_figures.py with 0 FAIL / 0 warn):
+Designed directly at ~180 mm width so printed font sizes at column width remain >= 6.0 pt:
   - Figure5_sequence_motif_rules.{pdf,svg,png}: 2x2 HLA-A*02:01 Pos/Neg/Pred SeqLogo, 20x9 log2(OR)+DMS
     heatmap, (P2, P9) experimental-vs-model matrix, and 7 concrete Pos/Neg/FP/FN/Mutant attribution strips.
   - FigureS4_five_allele_seqlogos.{pdf,svg,png}: 5-allele x 3-stratum SeqLogo atlas

@@ -4,8 +4,8 @@ Scores 9-mer peptides for five common HLA class I alleles using pure-NumPy
 inference (`pmhcbenchmark/data/pmhc_models.npz`). The score is
 P(weak binder) + P(strong binder); >= 0.5 is classified as a binder.
 
-Reference: "The Non-Canonical Frontier of Peptide-MHC-I Binding:
-A Benchmark-Hygiene Audit with Five-Allele Generalization" (Zhuang et al., 2026).
+Reference: "Benchmark Hygiene in Peptide-MHC-I Binding Prediction: Quantifying
+Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier" (Zhuang et al., 2026).
 """
 from .numpy_model import NumpyModel, load_numpy_models
 from .predictor import ALLELES, load_predictor, predict
